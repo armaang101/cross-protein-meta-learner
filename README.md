@@ -1,6 +1,6 @@
 # Cross-Protein Meta-Learners Outperform Model Scaling in Zero-Shot Variant Prediction
 
-Code, results and paper for Armaan Goyal's IMLO 2026 submission (The Bolles School).
+Code and results supporting Armaan Goyal's IMLO 2026 submission (The Bolles School).
 
 **Question.** On ProteinGym, does blending the zero-shot scores of many protein models, with a learner trained on *other proteins*, beat the best single model?
 
@@ -10,7 +10,6 @@ Code, results and paper for Armaan Goyal's IMLO 2026 submission (The Bolles Scho
 
 | path | what |
 |---|---|
-| `paper/IMLO_draft_formatted_v12.docx` | the manuscript |
 | `scripts/00-27` | the scaling, shared-error and few-label experiments (earlier stages) |
 | `scripts/28-30` | CPML: UniProt-grouped nested CV, ridge baselines A1/A2, boosted blend A3, ladder and theory-weight checks |
 | `scripts/31-33` | blend moments and reference-protein law |
