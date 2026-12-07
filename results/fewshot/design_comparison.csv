@@ -1,0 +1,11 @@
+row,mean_spearman,ci_lo,ci_hi,est_ci,ci_above_0
+random (mean of 20 draws),0.6234082438538826,0.6008645506621333,0.6450104071522164,"0.6234 [0.6009, 0.6450]",
+D-optimal,0.6082714410876617,0.5858591707734099,0.6302747762099563,"0.6083 [0.5859, 0.6303]",
+V-optimal,0.6233000584266523,0.6006679668540714,0.6447665370012807,"0.6233 [0.6007, 0.6448]",
+D-optimal - random,-0.015136802766220672,-0.021637593105967832,-0.00887500680896315,"-0.0151 [-0.0216, -0.0089]",False
+V-optimal - random,-0.00010818542723029279,-0.005099532827631346,0.004692106953723762,"-0.0001 [-0.0051, +0.0047]",False
+"median Mahalanobis (10 PCs) of D-selected / all variants, mean over assays",2.2304314668283842,,,,
+share of assays with c <= 0 under D-optimal labels,0.009302325581395349,,,,
+"median Mahalanobis (10 PCs) of V-selected / all variants, mean over assays",1.8715988335135672,,,,
+share of assays with c <= 0 under V-optimal labels,0.0,,,,
+"G8 (D or V beats random, CI > 0)",,,,False,

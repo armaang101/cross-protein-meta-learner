@@ -1,0 +1,11 @@
+rule,fold,t,w_650M,n_train_gated,n_test_gated,n_test
+T1 depth-gated blend,0,105.1,0.45,110,35,44
+T1 depth-gated blend,1,125.77,0.5,124,29,43
+T1 depth-gated blend,2,125.77,0.45,129,24,43
+T1 depth-gated blend,3,125.77,0.5,121,32,43
+T1 depth-gated blend,4,inf,0.55,173,43,43
+T2 viral-or-shallow gated blend,0,104.82,0.45,116,36,44
+T2 viral-or-shallow gated blend,1,104.82,0.45,121,31,43
+T2 viral-or-shallow gated blend,2,95.02,0.45,128,23,43
+T2 viral-or-shallow gated blend,3,104.82,0.5,120,32,43
+T2 viral-or-shallow gated blend,4,inf,0.55,173,43,43

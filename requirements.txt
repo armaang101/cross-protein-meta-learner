@@ -1,0 +1,7 @@
+# Python 3.13.5 (CPython, Windows 11, 64-bit) produced every result.
+# Versions read from that environment with `pip list`.
+# The stacker and its tests need numpy, pandas and scipy; matplotlib is needed only by the analysis scripts (figures).
+numpy==2.5.2
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.1

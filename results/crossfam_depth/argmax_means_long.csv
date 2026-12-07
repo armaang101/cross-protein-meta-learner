@@ -1,0 +1,113 @@
+family,group,quartile,checkpoint,params,mean_spearman,is_best,is_largest
+ESM-2,discovery,Q1 (shallowest),ESM2_8M,7501760,0.14994545454545455,False,False
+ESM-2,discovery,Q1 (shallowest),ESM2_35M,33485280,0.19050909090909088,False,False
+ESM-2,discovery,Q1 (shallowest),ESM2_150M,148118400,0.28820000000000007,False,False
+ESM-2,discovery,Q1 (shallowest),ESM2_650M,651000320,0.32096363636363634,False,False
+ESM-2,discovery,Q1 (shallowest),ESM2_3B,2838919680,0.3350181818181818,False,False
+ESM-2,discovery,Q1 (shallowest),ESM2_15B,15128929280,0.354490909090909,True,True
+ProGen2,replication,Q1 (shallowest),ProGen2_S,151083008,0.27569090909090904,False,False
+ProGen2,replication,Q1 (shallowest),ProGen2_Base,764705280,0.3224181818181818,False,False
+ProGen2,replication,Q1 (shallowest),ProGen2_M,764705280,0.3212727272727273,False,False
+ProGen2,replication,Q1 (shallowest),ProGen2_L,2517160960,0.3353090909090909,True,False
+ProGen2,replication,Q1 (shallowest),ProGen2_XL,6443376640,0.32772727272727276,False,True
+ProGen3,replication,Q1 (shallowest),ProGen3_112m,112105344,0.21332727272727267,False,False
+ProGen3,replication,Q1 (shallowest),ProGen3_219m,219209216,0.2429090909090909,False,False
+ProGen3,replication,Q1 (shallowest),ProGen3_339m,338777600,0.2524727272727273,False,False
+ProGen3,replication,Q1 (shallowest),ProGen3_762m,762183936,0.2999818181818182,False,False
+ProGen3,replication,Q1 (shallowest),ProGen3_1B,1354935296,0.3438,False,False
+ProGen3,replication,Q1 (shallowest),ProGen3_3B,2988750080,0.3487636363636363,True,True
+RITA,replication,Q1 (shallowest),RITA_S,85056000,0.27249090909090906,False,False
+RITA,replication,Q1 (shallowest),RITA_M,302311424,0.31270909090909105,False,False
+RITA,replication,Q1 (shallowest),RITA_L,679959552,0.3319454545454546,True,False
+RITA,replication,Q1 (shallowest),RITA_XL,1208602624,0.3298000000000001,False,True
+CARP,replication,Q1 (shallowest),CARP_600K,602368,0.08354545454545458,False,False
+CARP,replication,Q1 (shallowest),CARP_38M,37849088,0.1655818181818182,False,False
+CARP,replication,Q1 (shallowest),CARP_76M,75696128,0.20670909090909093,False,False
+CARP,replication,Q1 (shallowest),CARP_640M,642900480,0.30974545454545455,True,True
+Tranception-noR,replication,Q1 (shallowest),Tranception_S,85082112,0.24821818181818184,False,False
+Tranception-noR,replication,Q1 (shallowest),Tranception_M,302337024,0.30256363636363653,False,False
+Tranception-noR,replication,Q1 (shallowest),Tranception_L,708397056,0.3410181818181818,True,True
+ESM-2,discovery,Q2,ESM2_8M,7501760,0.1482075471698113,False,False
+ESM-2,discovery,Q2,ESM2_35M,33485280,0.25898113207547174,False,False
+ESM-2,discovery,Q2,ESM2_150M,148118400,0.3767735849056603,False,False
+ESM-2,discovery,Q2,ESM2_650M,651000320,0.44037735849056603,True,False
+ESM-2,discovery,Q2,ESM2_3B,2838919680,0.4396226415094342,False,False
+ESM-2,discovery,Q2,ESM2_15B,15128929280,0.4275094339622641,False,True
+ProGen2,replication,Q2,ProGen2_S,151083008,0.3125094339622641,False,False
+ProGen2,replication,Q2,ProGen2_Base,764705280,0.36954716981132085,False,False
+ProGen2,replication,Q2,ProGen2_M,764705280,0.37360377358490565,False,False
+ProGen2,replication,Q2,ProGen2_L,2517160960,0.3707169811320755,False,False
+ProGen2,replication,Q2,ProGen2_XL,6443376640,0.37762264150943403,True,True
+ProGen3,replication,Q2,ProGen3_112m,112105344,0.2655094339622642,False,False
+ProGen3,replication,Q2,ProGen3_219m,219209216,0.31330188679245285,False,False
+ProGen3,replication,Q2,ProGen3_339m,338777600,0.3384905660377358,False,False
+ProGen3,replication,Q2,ProGen3_762m,762183936,0.344490566037736,False,False
+ProGen3,replication,Q2,ProGen3_1B,1354935296,0.3758113207547169,True,False
+ProGen3,replication,Q2,ProGen3_3B,2988750080,0.3740943396226413,False,True
+RITA,replication,Q2,RITA_S,85056000,0.2913396226415094,False,False
+RITA,replication,Q2,RITA_M,302311424,0.3341509433962266,False,False
+RITA,replication,Q2,RITA_L,679959552,0.35013207547169817,False,False
+RITA,replication,Q2,RITA_XL,1208602624,0.35720754716981123,True,True
+CARP,replication,Q2,CARP_600K,602368,0.07218867924528301,False,False
+CARP,replication,Q2,CARP_38M,37849088,0.224433962264151,False,False
+CARP,replication,Q2,CARP_76M,75696128,0.299811320754717,False,False
+CARP,replication,Q2,CARP_640M,642900480,0.37735849056603765,True,True
+Tranception-noR,replication,Q2,Tranception_S,85082112,0.2807924528301887,False,False
+Tranception-noR,replication,Q2,Tranception_M,302337024,0.33288679245283015,False,False
+Tranception-noR,replication,Q2,Tranception_L,708397056,0.3392452830188679,True,True
+ESM-2,discovery,Q3,ESM2_8M,7501760,0.25887272727272725,False,False
+ESM-2,discovery,Q3,ESM2_35M,33485280,0.3924181818181818,False,False
+ESM-2,discovery,Q3,ESM2_150M,148118400,0.44770909090909083,False,False
+ESM-2,discovery,Q3,ESM2_650M,651000320,0.48059999999999986,True,False
+ESM-2,discovery,Q3,ESM2_3B,2838919680,0.47263636363636363,False,False
+ESM-2,discovery,Q3,ESM2_15B,15128929280,0.4562727272727271,False,True
+ProGen2,replication,Q3,ProGen2_S,151083008,0.41901818181818185,False,False
+ProGen2,replication,Q3,ProGen2_Base,764705280,0.458709090909091,False,False
+ProGen2,replication,Q3,ProGen2_M,764705280,0.4694545454545453,False,False
+ProGen2,replication,Q3,ProGen2_L,2517160960,0.46303636363636363,False,False
+ProGen2,replication,Q3,ProGen2_XL,6443376640,0.4845818181818183,True,True
+ProGen3,replication,Q3,ProGen3_112m,112105344,0.34363636363636363,False,False
+ProGen3,replication,Q3,ProGen3_219m,219209216,0.4008181818181818,False,False
+ProGen3,replication,Q3,ProGen3_339m,338777600,0.43820000000000003,False,False
+ProGen3,replication,Q3,ProGen3_762m,762183936,0.4551272727272726,False,False
+ProGen3,replication,Q3,ProGen3_1B,1354935296,0.46478181818181824,False,False
+ProGen3,replication,Q3,ProGen3_3B,2988750080,0.4735090909090909,True,True
+RITA,replication,Q3,RITA_S,85056000,0.3594909090909091,False,False
+RITA,replication,Q3,RITA_M,302311424,0.43299999999999994,False,False
+RITA,replication,Q3,RITA_L,679959552,0.44974545454545456,False,False
+RITA,replication,Q3,RITA_XL,1208602624,0.45634545454545433,True,True
+CARP,replication,Q3,CARP_600K,602368,0.12154545454545453,False,False
+CARP,replication,Q3,CARP_38M,37849088,0.35914545454545455,False,False
+CARP,replication,Q3,CARP_76M,75696128,0.4200181818181817,False,False
+CARP,replication,Q3,CARP_640M,642900480,0.44849090909090916,True,True
+Tranception-noR,replication,Q3,Tranception_S,85082112,0.36907272727272744,False,False
+Tranception-noR,replication,Q3,Tranception_M,302337024,0.4313999999999999,False,False
+Tranception-noR,replication,Q3,Tranception_L,708397056,0.4509636363636365,True,True
+ESM-2,discovery,Q4 (deepest),ESM2_8M,7501760,0.26405660377358486,False,False
+ESM-2,discovery,Q4 (deepest),ESM2_35M,33485280,0.43711320754716976,False,False
+ESM-2,discovery,Q4 (deepest),ESM2_150M,148118400,0.4945849056603773,False,False
+ESM-2,discovery,Q4 (deepest),ESM2_650M,651000320,0.5163207547169811,True,False
+ESM-2,discovery,Q4 (deepest),ESM2_3B,2838919680,0.48673584905660366,False,False
+ESM-2,discovery,Q4 (deepest),ESM2_15B,15128929280,0.4659245283018868,False,True
+ProGen2,replication,Q4 (deepest),ProGen2_S,151083008,0.37150943396226405,False,False
+ProGen2,replication,Q4 (deepest),ProGen2_Base,764705280,0.4079433962264151,False,False
+ProGen2,replication,Q4 (deepest),ProGen2_M,764705280,0.4060943396226415,False,False
+ProGen2,replication,Q4 (deepest),ProGen2_L,2517160960,0.4024150943396226,False,False
+ProGen2,replication,Q4 (deepest),ProGen2_XL,6443376640,0.43345283018867925,True,True
+ProGen3,replication,Q4 (deepest),ProGen3_112m,112105344,0.26733962264150946,False,False
+ProGen3,replication,Q4 (deepest),ProGen3_219m,219209216,0.31530188679245286,False,False
+ProGen3,replication,Q4 (deepest),ProGen3_339m,338777600,0.36815094339622645,False,False
+ProGen3,replication,Q4 (deepest),ProGen3_762m,762183936,0.4035849056603775,False,False
+ProGen3,replication,Q4 (deepest),ProGen3_1B,1354935296,0.4279811320754716,False,False
+ProGen3,replication,Q4 (deepest),ProGen3_3B,2988750080,0.44867924528301895,True,True
+RITA,replication,Q4 (deepest),RITA_S,85056000,0.3180943396226414,False,False
+RITA,replication,Q4 (deepest),RITA_M,302311424,0.3699622641509435,False,False
+RITA,replication,Q4 (deepest),RITA_L,679959552,0.37620754716981125,False,False
+RITA,replication,Q4 (deepest),RITA_XL,1208602624,0.39390566037735847,True,True
+CARP,replication,Q4 (deepest),CARP_600K,602368,0.09239622641509435,False,False
+CARP,replication,Q4 (deepest),CARP_38M,37849088,0.33888679245283015,False,False
+CARP,replication,Q4 (deepest),CARP_76M,75696128,0.3858867924528302,False,False
+CARP,replication,Q4 (deepest),CARP_640M,642900480,0.4276037735849055,True,True
+Tranception-noR,replication,Q4 (deepest),Tranception_S,85082112,0.3063207547169811,False,False
+Tranception-noR,replication,Q4 (deepest),Tranception_M,302337024,0.35973584905660383,False,False
+Tranception-noR,replication,Q4 (deepest),Tranception_L,708397056,0.41122641509433955,True,True

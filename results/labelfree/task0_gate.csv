@@ -1,0 +1,2 @@
+comparison,diff,lo,hi,CI_excludes_zero
+(c) spectral - (b) plain average,0.004659163130793552,0.002995517353683477,0.00654567540830685,True

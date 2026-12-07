@@ -1,0 +1,6 @@
+taxon,Activity,Binding,Expression,OrganismalFitness,Stability,All
+Eukaryote,11,2,2,8,17,40
+Human,20,8,15,30,23,96
+Prokaryote,10,1,0,18,20,49
+Virus,2,1,1,21,6,31
+All,43,12,18,77,66,216

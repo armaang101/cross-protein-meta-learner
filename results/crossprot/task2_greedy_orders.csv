@@ -1,0 +1,326 @@
+fold,order,step,added,family,n_models,train_spearman
+0,greedy models,1,VenusREM,VenusREM,1,0.5326847012688453
+0,greedy models,2,S3F_MSA,S2F/S3F,2,0.563015880199752
+0,greedy models,3,ProSST-4096,ProSST,3,0.5792351211487218
+0,greedy models,4,CARP_600K,CARP,4,0.5863761035926592
+0,greedy models,5,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",5,0.5930545778747678
+0,greedy models,6,ESCOTT,ESCOTT,6,0.5977253300113413
+0,greedy models,7,ProSST-20,ProSST,7,0.6018803488978375
+0,greedy models,8,SiteRM,MSA alignment-based,8,0.604549255957158
+0,greedy models,9,ProSST-1024,ProSST,9,0.6064153315572237
+0,greedy models,10,VESPA,VESPA,10,0.6080093306643197
+0,greedy models,11,ESM2_8M,ESM-2,11,0.6093161527619866
+0,greedy models,12,ProteinMPNN,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",12,0.610530342188376
+0,greedy models,13,ESM2_15B,ESM-2,13,0.6115772573471955
+0,greedy models,14,RSALOR,RSALOR,14,0.6124164077028296
+0,greedy models,15,SaProt_35M_AF2,SaProt,15,0.6131500745074255
+0,greedy models,16,Unirep,UniRep,16,0.613994466683203
+0,greedy models,17,PoET,PoET,17,0.6148121541810381
+0,greedy models,18,VespaG,VESPA,18,0.6155295727658364
+0,greedy models,19,xTrimoPGLM-1B-MLM,xTrimoPGLM,19,0.6161384110463686
+0,greedy models,20,SaProt_650M_AF2,SaProt,20,0.6169048322985636
+0,greedy models,21,Unirep_evotune,UniRep,21,0.617343414648004
+0,greedy models,22,ProSST-2048,ProSST,22,0.6176894350567714
+0,greedy models,23,Site_Independent,MSA alignment-based,23,0.6180007641973746
+0,greedy models,24,DeepSequence_ensemble,MSA alignment-based,24,0.6183139284804414
+0,greedy models,25,CARP_38M,CARP,25,0.6186272686907014
+0,greedy models,26,ESMC-300M,ESM3/ESM-C,26,0.6189338097361978
+0,greedy models,27,MULAN_small,MULAN,27,0.6192201921944779
+0,greedy models,28,Progen2_medium,ProGen2,28,0.6195056974585833
+0,greedy models,29,ESM1v_single,ESM-1,29,0.6197658092505186
+0,greedy models,30,ProSST-512,ProSST,30,0.6200003066118058
+0,greedy models,31,ESM1b,ESM-1,31,0.62022224487627
+0,greedy models,32,MSA_Transformer_single,MSA Transformer,32,0.6204513305654782
+0,greedy models,33,VESPAl,VESPA,33,0.6206604542865773
+0,greedy models,34,RITA_s,RITA,34,0.6208725464246806
+0,greedy models,35,xTrimoPGLM-100B-int4,xTrimoPGLM,35,0.6210783355959424
+0,greedy models,36,xTrimoPGLM-3B-MLM,xTrimoPGLM,36,0.6212554271413454
+0,greedy models,37,Tranception_M_no_retrieval,Tranception/TranceptEVE,37,0.6214359172276039
+0,greedy models,38,Tranception_S_no_retrieval,Tranception/TranceptEVE,38,0.6216231785150281
+0,greedy models,39,ESM2_35M,ESM-2,39,0.6217630185023795
+0,greedy models,40,GEMME,MSA alignment-based,40,0.6218878948777055
+0,greedy whole families,1,ProSST,ProSST,6,0.5505386864344962
+0,greedy whole families,2,MSA alignment-based,MSA alignment-based,14,0.5911569091432771
+0,greedy whole families,3,ESM-2,ESM-2,20,0.6020350997928188
+0,greedy whole families,4,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)","Inverse folding (ESM-IF1, ProteinMPNN, MIF)",24,0.6088818521543982
+0,greedy whole families,5,RSALOR,RSALOR,25,0.6109575213802813
+0,greedy whole families,6,UniRep,UniRep,27,0.6128421267214881
+0,greedy whole families,7,VESPA,VESPA,30,0.6149089277063978
+0,greedy whole families,8,CARP,CARP,34,0.6164392665748408
+0,greedy whole families,9,xTrimoPGLM,xTrimoPGLM,41,0.6177572469657933
+0,greedy whole families,10,SaProt,SaProt,43,0.619208897365847
+0,greedy whole families,11,ProGen2,ProGen2,48,0.620060146924442
+0,greedy whole families,12,ESM-1,ESM-1,51,0.6206513810542158
+0,greedy whole families,13,PoET,PoET,52,0.6212628448718651
+0,greedy whole families,14,ESCOTT,ESCOTT,53,0.6217899990139785
+0,greedy whole families,15,Tranception/TranceptEVE,Tranception/TranceptEVE,62,0.622355090331572
+0,greedy whole families,16,RITA,RITA,66,0.6228014519251869
+0,greedy whole families,17,ProtSSN,ProtSSN,76,0.6232539247655955
+0,greedy whole families,18,S2F/S3F,S2F/S3F,80,0.6236478130443824
+0,greedy whole families,19,ProGen3,ProGen3,86,0.6239961624213782
+0,greedy whole families,20,MULAN,MULAN,87,0.6242546007046055
+0,greedy whole families,21,ESM3/ESM-C,ESM3/ESM-C,90,0.624526866776078
+0,greedy whole families,22,MSA Transformer,MSA Transformer,92,0.6247079750822857
+0,greedy whole families,23,Wavenet,Wavenet,93,0.6248352210936308
+0,greedy whole families,24,VenusREM,VenusREM,94,0.6249546436692637
+0,greedy whole families,25,ProtGPT2,ProtGPT2,95,0.6250171016083346
+1,greedy models,1,VenusREM,VenusREM,1,0.5305100355241757
+1,greedy models,2,ESCOTT,ESCOTT,2,0.55873119169481
+1,greedy models,3,ProSST-4096,ProSST,3,0.577405186113527
+1,greedy models,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",4,0.5839093900006552
+1,greedy models,5,ESM2_8M,ESM-2,5,0.5908327621744197
+1,greedy models,6,SiteRM,MSA alignment-based,6,0.5954368357118892
+1,greedy models,7,ProSST-128,ProSST,7,0.5996424487239153
+1,greedy models,8,S3F_MSA,S2F/S3F,8,0.603177924288154
+1,greedy models,9,ProSST-1024,ProSST,9,0.6049890409126393
+1,greedy models,10,VESPA,VESPA,10,0.6063757686952299
+1,greedy models,11,SaProt_35M_AF2,SaProt,11,0.6076783604281855
+1,greedy models,12,SaProt_650M_AF2,SaProt,12,0.6090430641029821
+1,greedy models,13,Unirep,UniRep,13,0.6103237201108616
+1,greedy models,14,ProSST-20,ProSST,14,0.6115386581245515
+1,greedy models,15,ProteinMPNN,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",15,0.6125493495450332
+1,greedy models,16,CARP_600K,CARP,16,0.6134132326366839
+1,greedy models,17,PoET,PoET,17,0.6143111332673121
+1,greedy models,18,Site_Independent,MSA alignment-based,18,0.6150095699821644
+1,greedy models,19,RITA_s,RITA,19,0.6156711006000964
+1,greedy models,20,VespaG,VESPA,20,0.6162221719734107
+1,greedy models,21,RSALOR,RSALOR,21,0.6168822242294276
+1,greedy models,22,ProSST-2048,ProSST,22,0.6173169969616179
+1,greedy models,23,Progen2_medium,ProGen2,23,0.6177422515603503
+1,greedy models,24,xTrimoPGLM-3B-MLM,xTrimoPGLM,24,0.618208801495566
+1,greedy models,25,Progen3_762m,ProGen3,25,0.6186585099562166
+1,greedy models,26,Unirep_evotune,UniRep,26,0.6190665578647553
+1,greedy models,27,xTrimoPGLM-1B-MLM,xTrimoPGLM,27,0.6194268977761964
+1,greedy models,28,CARP_640M,CARP,28,0.6198337897443457
+1,greedy models,29,ESM1b,ESM-1,29,0.6201299511509728
+1,greedy models,30,ProSST-512,ProSST,30,0.6203833692610926
+1,greedy models,31,MULAN_small,MULAN,31,0.6206340837523155
+1,greedy models,32,Wavenet,Wavenet,32,0.6208256971617688
+1,greedy models,33,EVmutation,MSA alignment-based,33,0.6210551618627213
+1,greedy models,34,VESPAl,VESPA,34,0.6212866501671417
+1,greedy models,35,ESM1v_single,ESM-1,35,0.6214953340965202
+1,greedy models,36,CARP_38M,CARP,36,0.6216802001679316
+1,greedy models,37,ESM2_15B,ESM-2,37,0.6218913737791865
+1,greedy models,38,Progen3_112m,ProGen3,38,0.6220600283615316
+1,greedy models,39,S3F,S2F/S3F,39,0.6222173947612338
+1,greedy models,40,Progen2_small,ProGen2,40,0.6223569933330517
+1,greedy whole families,1,ProSST,ProSST,6,0.5496138666203889
+1,greedy whole families,2,MSA alignment-based,MSA alignment-based,14,0.5886170651881131
+1,greedy whole families,3,ESM-2,ESM-2,20,0.6013874892528148
+1,greedy whole families,4,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)","Inverse folding (ESM-IF1, ProteinMPNN, MIF)",24,0.6083833663479183
+1,greedy whole families,5,SaProt,SaProt,26,0.6104342578099947
+1,greedy whole families,6,UniRep,UniRep,28,0.6123660785122925
+1,greedy whole families,7,VESPA,VESPA,31,0.614211016552254
+1,greedy whole families,8,RSALOR,RSALOR,32,0.6160913485704558
+1,greedy whole families,9,CARP,CARP,36,0.6177358175376959
+1,greedy whole families,10,ProGen2,ProGen2,41,0.6189020050670188
+1,greedy whole families,11,xTrimoPGLM,xTrimoPGLM,48,0.6198311225348624
+1,greedy whole families,12,ProGen3,ProGen3,54,0.6207033527248484
+1,greedy whole families,13,PoET,PoET,55,0.6214003559627178
+1,greedy whole families,14,ESM-1,ESM-1,58,0.6221245690298427
+1,greedy whole families,15,ESCOTT,ESCOTT,59,0.6227303830701146
+1,greedy whole families,16,S2F/S3F,S2F/S3F,63,0.62316263597728
+1,greedy whole families,17,Tranception/TranceptEVE,Tranception/TranceptEVE,72,0.6235569969172757
+1,greedy whole families,18,ProtSSN,ProtSSN,82,0.6239505404996769
+1,greedy whole families,19,ESM3/ESM-C,ESM3/ESM-C,85,0.6242655557900194
+1,greedy whole families,20,Wavenet,Wavenet,86,0.62452465484585
+1,greedy whole families,21,MULAN,MULAN,87,0.62475633031588
+1,greedy whole families,22,RITA,RITA,91,0.6249726812613504
+1,greedy whole families,23,ProtGPT2,ProtGPT2,92,0.6251113516090738
+1,greedy whole families,24,VenusREM,VenusREM,93,0.6252459132382842
+1,greedy whole families,25,MSA Transformer,MSA Transformer,95,0.6253784766538169
+2,greedy models,1,VenusREM,VenusREM,1,0.5363316434583627
+2,greedy models,2,ESCOTT,ESCOTT,2,0.5658637428927937
+2,greedy models,3,ProSST-4096,ProSST,3,0.5845878222837794
+2,greedy models,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",4,0.5917886663379144
+2,greedy models,5,CARP_600K,CARP,5,0.5980656764127439
+2,greedy models,6,SiteRM,MSA alignment-based,6,0.603130893660843
+2,greedy models,7,ProSST-1024,ProSST,7,0.6067485967072794
+2,greedy models,8,xTrimoPGLM-3B-MLM,xTrimoPGLM,8,0.6093153539873319
+2,greedy models,9,RSALOR,RSALOR,9,0.6109968103064111
+2,greedy models,10,VESPAl,VESPA,10,0.612709347467048
+2,greedy models,11,ProSST-20,ProSST,11,0.6141426964160713
+2,greedy models,12,ESM2_8M,ESM-2,12,0.6154851224878001
+2,greedy models,13,ESM2_15B,ESM-2,13,0.6165331860299603
+2,greedy models,14,ProteinMPNN,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",14,0.6174910384910806
+2,greedy models,15,SaProt_35M_AF2,SaProt,15,0.6183588381246011
+2,greedy models,16,PoET,PoET,16,0.6191872253684536
+2,greedy models,17,ProSST-128,ProSST,17,0.6199091421457698
+2,greedy models,18,Unirep,UniRep,18,0.6205373937523204
+2,greedy models,19,DeepSequence_ensemble,MSA alignment-based,19,0.6211084944230917
+2,greedy models,20,VespaG,VESPA,20,0.6217384742711679
+2,greedy models,21,Unirep_evotune,UniRep,21,0.6224680756710681
+2,greedy models,22,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",22,0.6230565270093446
+2,greedy models,23,Site_Independent,MSA alignment-based,23,0.6235810632858038
+2,greedy models,24,Progen2_large,ProGen2,24,0.6240669777247067
+2,greedy models,25,xTrimoPGLM-7B-CLM,xTrimoPGLM,25,0.6244950365166669
+2,greedy models,26,xTrimoPGLM-1B-MLM,xTrimoPGLM,26,0.6249015255309023
+2,greedy models,27,SaProt_650M_AF2,SaProt,27,0.6254439064872165
+2,greedy models,28,CARP_640M,CARP,28,0.6257863326018634
+2,greedy models,29,MULAN_small,MULAN,29,0.6261701019166223
+2,greedy models,30,ESM1b,ESM-1,30,0.6264529826504882
+2,greedy models,31,ProSST-2048,ProSST,31,0.6267191916600058
+2,greedy models,32,Wavenet,Wavenet,32,0.6270055405891775
+2,greedy models,33,MIFST,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",33,0.6272416655643243
+2,greedy models,34,S3F,S2F/S3F,34,0.6275012851614065
+2,greedy models,35,Progen3_1b,ProGen3,35,0.627754861623555
+2,greedy models,36,Progen2_small,ProGen2,36,0.6279594329590915
+2,greedy models,37,ESM1v_single,ESM-1,37,0.6281710572491326
+2,greedy models,38,CARP_38M,CARP,38,0.6284348322653246
+2,greedy models,39,ProSST-512,ProSST,39,0.6286137340613492
+2,greedy models,40,xTrimoPGLM-100B-int4,xTrimoPGLM,40,0.6288059679877704
+2,greedy whole families,1,ProSST,ProSST,6,0.5543312894645392
+2,greedy whole families,2,MSA alignment-based,MSA alignment-based,14,0.596664230818382
+2,greedy whole families,3,ESM-2,ESM-2,20,0.6075082392816706
+2,greedy whole families,4,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)","Inverse folding (ESM-IF1, ProteinMPNN, MIF)",24,0.6152769043876645
+2,greedy whole families,5,UniRep,UniRep,26,0.6174804628866551
+2,greedy whole families,6,RSALOR,RSALOR,27,0.619396841471286
+2,greedy whole families,7,VESPA,VESPA,30,0.6214361843763333
+2,greedy whole families,8,xTrimoPGLM,xTrimoPGLM,37,0.6230285247334582
+2,greedy whole families,9,CARP,CARP,41,0.6246323002558536
+2,greedy whole families,10,SaProt,SaProt,43,0.6262487793740973
+2,greedy whole families,11,ProGen2,ProGen2,48,0.6274925723314329
+2,greedy whole families,12,ESM-1,ESM-1,51,0.6282344744863002
+2,greedy whole families,13,ProtSSN,ProtSSN,61,0.6289175400869178
+2,greedy whole families,14,PoET,PoET,62,0.6295823476334885
+2,greedy whole families,15,ProGen3,ProGen3,68,0.6301500796442066
+2,greedy whole families,16,Tranception/TranceptEVE,Tranception/TranceptEVE,77,0.6306034961549407
+2,greedy whole families,17,S2F/S3F,S2F/S3F,81,0.6310100297285984
+2,greedy whole families,18,ESCOTT,ESCOTT,82,0.631417721677427
+2,greedy whole families,19,RITA,RITA,86,0.6317468078514278
+2,greedy whole families,20,Wavenet,Wavenet,87,0.6320585091861723
+2,greedy whole families,21,MULAN,MULAN,88,0.632357294426378
+2,greedy whole families,22,MSA Transformer,MSA Transformer,90,0.6325421902624089
+2,greedy whole families,23,ESM3/ESM-C,ESM3/ESM-C,93,0.6327415983286888
+2,greedy whole families,24,ProtGPT2,ProtGPT2,94,0.6329308845541334
+2,greedy whole families,25,VenusREM,VenusREM,95,0.6329937207944207
+3,greedy models,1,VenusREM,VenusREM,1,0.5340012974760217
+3,greedy models,2,ESCOTT,ESCOTT,2,0.5617134647730361
+3,greedy models,3,ProSST-4096,ProSST,3,0.5811041470917757
+3,greedy models,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",4,0.5889473662186101
+3,greedy models,5,ESM2_8M,ESM-2,5,0.5954605449435719
+3,greedy models,6,PoET,PoET,6,0.6008186861174295
+3,greedy models,7,ProSST-1024,ProSST,7,0.605886487667577
+3,greedy models,8,SiteRM,MSA alignment-based,8,0.6094040157407914
+3,greedy models,9,ProSST-20,ProSST,9,0.6116823743071356
+3,greedy models,10,S3F_MSA,S2F/S3F,10,0.6132846650680349
+3,greedy models,11,VESPAl,VESPA,11,0.6144999070876047
+3,greedy models,12,CARP_600K,CARP,12,0.615623119646886
+3,greedy models,13,ProteinMPNN,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",13,0.6168092532587023
+3,greedy models,14,SaProt_35M_AF2,SaProt,14,0.6177932141254917
+3,greedy models,15,SaProt_650M_AF2,SaProt,15,0.6191830535031274
+3,greedy models,16,xTrimoPGLM-1B-MLM,xTrimoPGLM,16,0.619974292239471
+3,greedy models,17,VespaG,VESPA,17,0.620696043803889
+3,greedy models,18,Unirep_evotune,UniRep,18,0.6213615586322714
+3,greedy models,19,ProSST-128,ProSST,19,0.6219867848142172
+3,greedy models,20,Unirep,UniRep,20,0.6225823449710112
+3,greedy models,21,ESMC-300M,ESM3/ESM-C,21,0.6231756469788526
+3,greedy models,22,RSALOR,RSALOR,22,0.6236479642651729
+3,greedy models,23,xTrimoPGLM-3B-MLM,xTrimoPGLM,23,0.6240480457892031
+3,greedy models,24,Progen2_xlarge,ProGen2,24,0.6243502408924029
+3,greedy models,25,MULAN_small,MULAN,25,0.624647019259012
+3,greedy models,26,DeepSequence_ensemble,MSA alignment-based,26,0.6249394159674125
+3,greedy models,27,S3F,S2F/S3F,27,0.6252420103217686
+3,greedy models,28,ProtSSN_k10_h1280,ProtSSN,28,0.6255402029402548
+3,greedy models,29,ESM2_15B,ESM-2,29,0.6258379185482995
+3,greedy models,30,Site_Independent,MSA alignment-based,30,0.62610014333822
+3,greedy models,31,EVmutation,MSA alignment-based,31,0.6264009449513528
+3,greedy models,32,ProSST-512,ProSST,32,0.6266710097160934
+3,greedy models,33,RITA_s,RITA,33,0.6269054413644732
+3,greedy models,34,Progen2_medium,ProGen2,34,0.6271784937835057
+3,greedy models,35,CARP_76M,CARP,35,0.6274209353291961
+3,greedy models,36,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",36,0.627633963976559
+3,greedy models,37,Progen3_762m,ProGen3,37,0.6278493383016138
+3,greedy models,38,Wavenet,Wavenet,38,0.6280580337802311
+3,greedy models,39,ProtGPT2,ProtGPT2,39,0.62826737188278
+3,greedy models,40,Progen3_112m,ProGen3,40,0.6284876240331181
+3,greedy whole families,1,ProSST,ProSST,6,0.5562796847471233
+3,greedy whole families,2,MSA alignment-based,MSA alignment-based,14,0.5954763993249035
+3,greedy whole families,3,ESM-2,ESM-2,20,0.6074258665811778
+3,greedy whole families,4,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)","Inverse folding (ESM-IF1, ProteinMPNN, MIF)",24,0.615703675453704
+3,greedy whole families,5,VESPA,VESPA,27,0.6174984531999408
+3,greedy whole families,6,UniRep,UniRep,29,0.6194130878675557
+3,greedy whole families,7,SaProt,SaProt,31,0.621241680345215
+3,greedy whole families,8,CARP,CARP,35,0.6229847721562779
+3,greedy whole families,9,xTrimoPGLM,xTrimoPGLM,42,0.6245179509342862
+3,greedy whole families,10,RSALOR,RSALOR,43,0.6258655257868133
+3,greedy whole families,11,ProGen2,ProGen2,48,0.6270017315937143
+3,greedy whole families,12,ProGen3,ProGen3,54,0.6277515744905583
+3,greedy whole families,13,ProtSSN,ProtSSN,64,0.6283726166951057
+3,greedy whole families,14,PoET,PoET,65,0.6289913061727643
+3,greedy whole families,15,S2F/S3F,S2F/S3F,69,0.6294370335117787
+3,greedy whole families,16,ESCOTT,ESCOTT,70,0.6298270570369076
+3,greedy whole families,17,ESM-1,ESM-1,73,0.6301594208959233
+3,greedy whole families,18,RITA,RITA,77,0.6304522916808952
+3,greedy whole families,19,MULAN,MULAN,78,0.6307160335987414
+3,greedy whole families,20,ESM3/ESM-C,ESM3/ESM-C,81,0.6309946738231097
+3,greedy whole families,21,MSA Transformer,MSA Transformer,83,0.6312807336319022
+3,greedy whole families,22,Wavenet,Wavenet,84,0.6315345333545361
+3,greedy whole families,23,Tranception/TranceptEVE,Tranception/TranceptEVE,93,0.6317470584340877
+3,greedy whole families,24,ProtGPT2,ProtGPT2,94,0.6319037928009024
+3,greedy whole families,25,VenusREM,VenusREM,95,0.6320025697779595
+4,greedy models,1,VenusREM,VenusREM,1,0.5401062636883931
+4,greedy models,2,S3F_MSA,S2F/S3F,2,0.5683352630959
+4,greedy models,3,ProSST-1024,ProSST,3,0.5828745932450214
+4,greedy models,4,CARP_600K,CARP,4,0.5913974938015297
+4,greedy models,5,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",5,0.5965799739771207
+4,greedy models,6,SiteRM,MSA alignment-based,6,0.6007912544894315
+4,greedy models,7,ESCOTT,ESCOTT,7,0.6043582457467979
+4,greedy models,8,ProSST-4096,ProSST,8,0.6075984484293275
+4,greedy models,9,VESPA,VESPA,9,0.6093652652773142
+4,greedy models,10,ESM2_8M,ESM-2,10,0.6107383821642389
+4,greedy models,11,ProSST-20,ProSST,11,0.6122674099333296
+4,greedy models,12,PoET,PoET,12,0.6135455983378839
+4,greedy models,13,RSALOR,RSALOR,13,0.6144802671888377
+4,greedy models,14,Unirep,UniRep,14,0.6154231934294843
+4,greedy models,15,ProteinMPNN,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",15,0.6163579138831752
+4,greedy models,16,VespaG,VESPA,16,0.6173653037341494
+4,greedy models,17,SaProt_35M_AF2,SaProt,17,0.6182623985268924
+4,greedy models,18,SaProt_650M_AF2,SaProt,18,0.618991754316533
+4,greedy models,19,Unirep_evotune,UniRep,19,0.6197186300882522
+4,greedy models,20,ESM1v_single,ESM-1,20,0.6202976434641206
+4,greedy models,21,ProSST-2048,ProSST,21,0.6208798906781638
+4,greedy models,22,ProSST-512,ProSST,22,0.6214066870398816
+4,greedy models,23,Wavenet,Wavenet,23,0.6218164969735368
+4,greedy models,24,ESM2_15B,ESM-2,24,0.6222379989691361
+4,greedy models,25,CARP_38M,CARP,25,0.6226061802947016
+4,greedy models,26,Progen3_112m,ProGen3,26,0.6229223541994345
+4,greedy models,27,MULAN_small,MULAN,27,0.6232696223228521
+4,greedy models,28,Site_Independent,MSA alignment-based,28,0.6235922313333416
+4,greedy models,29,ESMC-600M,ESM3/ESM-C,29,0.6238944058157191
+4,greedy models,30,xTrimoPGLM-1B-MLM,xTrimoPGLM,30,0.6242247087419046
+4,greedy models,31,ProSST-128,ProSST,31,0.6244956367762317
+4,greedy models,32,ESM1b,ESM-1,32,0.6247424796549029
+4,greedy models,33,EVmutation,MSA alignment-based,33,0.6249532065606505
+4,greedy models,34,Progen3_3b,ProGen3,34,0.6251502800708146
+4,greedy models,35,RITA_s,RITA,35,0.6253634580603868
+4,greedy models,36,VESPAl,VESPA,36,0.6255414295134524
+4,greedy models,37,S3F,S2F/S3F,37,0.6257241844299506
+4,greedy models,38,ProtSSN_k10_h1280,ProtSSN,38,0.6258690491543607
+4,greedy models,39,ESM2_650M,ESM-2,39,0.6260663133205094
+4,greedy models,40,ProtGPT2,ProtGPT2,40,0.6262320011428524
+4,greedy whole families,1,ProSST,ProSST,6,0.5561385117866662
+4,greedy whole families,2,MSA alignment-based,MSA alignment-based,14,0.5941799662210726
+4,greedy whole families,3,ESM-2,ESM-2,20,0.6060819976414624
+4,greedy whole families,4,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)","Inverse folding (ESM-IF1, ProteinMPNN, MIF)",24,0.6119411164659324
+4,greedy whole families,5,RSALOR,RSALOR,25,0.6145460835760452
+4,greedy whole families,6,VESPA,VESPA,28,0.6168429984892564
+4,greedy whole families,7,UniRep,UniRep,30,0.6190633301698021
+4,greedy whole families,8,SaProt,SaProt,32,0.6203844921493472
+4,greedy whole families,9,CARP,CARP,36,0.6217340068030311
+4,greedy whole families,10,xTrimoPGLM,xTrimoPGLM,43,0.622649997060483
+4,greedy whole families,11,PoET,PoET,44,0.6234888306179663
+4,greedy whole families,12,ProGen2,ProGen2,49,0.6243469611364029
+4,greedy whole families,13,ESM-1,ESM-1,52,0.6251693619541695
+4,greedy whole families,14,ProGen3,ProGen3,58,0.6258499687828925
+4,greedy whole families,15,ESCOTT,ESCOTT,59,0.6263270138946698
+4,greedy whole families,16,Wavenet,Wavenet,60,0.6267412498797802
+4,greedy whole families,17,S2F/S3F,S2F/S3F,64,0.6271800898517118
+4,greedy whole families,18,ProtSSN,ProtSSN,74,0.6276022121948321
+4,greedy whole families,19,MULAN,MULAN,75,0.6279083399282092
+4,greedy whole families,20,ESM3/ESM-C,ESM3/ESM-C,78,0.6282096132819482
+4,greedy whole families,21,RITA,RITA,82,0.6284746826416298
+4,greedy whole families,22,Tranception/TranceptEVE,Tranception/TranceptEVE,91,0.628694689931721
+4,greedy whole families,23,ProtGPT2,ProtGPT2,92,0.6288624013186837
+4,greedy whole families,24,VenusREM,VenusREM,93,0.6290085254881264
+4,greedy whole families,25,MSA Transformer,MSA Transformer,95,0.6291622879895977

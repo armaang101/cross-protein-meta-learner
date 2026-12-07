@@ -1,0 +1,121 @@
+Task0 written 28
+T1             family best_checkpoint  best_mean  best_minus_largest  bml_ci_lo  bml_ci_hi verdict
+0            ESM-2       ESM2_650M   0.438212            0.012954  -0.001258   0.027353    FLAT
+1          ProGen2      ProGen2_XL   0.405613            0.000000   0.000000   0.000000    FLAT
+2          ProGen3      ProGen3_3B   0.410590            0.000000   0.000000   0.000000  RISING
+3             RITA         RITA_XL   0.383664            0.000000   0.000000   0.000000    FLAT
+4             CARP       CARP_640M   0.389512            0.000000   0.000000   0.000000  RISING
+5  Tranception-noR   Tranception_L   0.385313            0.000000   0.000000   0.000000  RISING
+single best model: ESM2_650M 0.4382119815668203 (np.float64(0.41173467741935477), np.float64(0.46561175115207415))
+G1 False other decliners: []
+T2
+                                              definition                                             subset  n_assays                ProGen2_S                ProGen2_M             ProGen2_Base                ProGen2_L               ProGen2_XL                        best  share_resamples_764M_best     ProGen2_Base-ProGen2_XL     ProGen2_Base-ProGen2_L        ProGen2_M-ProGen2_XL        ProGen2_L-ProGen2_XL
+0   N1 singles-only (no multi-mutants; edit distance 1)                                             narrow       148  0.3426 [0.3162, 0.3679]  0.3913 [0.3679, 0.4165]  0.3934 [0.3682, 0.4203]  0.3869 [0.3631, 0.4107]  0.3845 [0.3612, 0.4078]                ProGen2_Base                     0.8545    0.0089 [-0.0098, 0.0270]   0.0065 [-0.0009, 0.0147]    0.0068 [-0.0107, 0.0244]    0.0023 [-0.0160, 0.0201]
+1   N1 singles-only (no multi-mutants; edit distance 1)                                         complement        69  0.3478 [0.2917, 0.4022]  0.3930 [0.3392, 0.4469]  0.3792 [0.3261, 0.4361]  0.4039 [0.3589, 0.4536]  0.4508 [0.4105, 0.4916]                  ProGen2_XL                     0.0000  -0.0716 [-0.1151, -0.0317]  -0.0247 [-0.0572, 0.0023]  -0.0578 [-0.0947, -0.0230]  -0.0470 [-0.0728, -0.0236]
+2   N1 singles-only (no multi-mutants; edit distance 1)                                                all       217  0.3442 [0.3192, 0.3696]  0.3919 [0.3670, 0.4157]  0.3889 [0.3625, 0.4132]  0.3923 [0.3691, 0.4147]  0.4056 [0.3844, 0.4274]                  ProGen2_XL                     0.0455   -0.0167 [-0.0358, 0.0005]  -0.0034 [-0.0146, 0.0065]   -0.0137 [-0.0306, 0.0019]   -0.0133 [-0.0280, 0.0011]
+3   N1 singles-only (no multi-mutants; edit distance 1)  interaction (Base-XL)narrow - (Base-XL)complement       217                      NaN                      NaN                      NaN                      NaN                      NaN     0.0805 [0.0368, 0.1276]                        NaN                         NaN                        NaN                         NaN                         NaN
+4      N2 few mutated positions (n_single/19 <= median)                                             narrow       109  0.3235 [0.2844, 0.3620]  0.3684 [0.3304, 0.4063]  0.3672 [0.3264, 0.4084]  0.3777 [0.3430, 0.4115]  0.4139 [0.3806, 0.4473]                  ProGen2_XL                     0.0025  -0.0468 [-0.0805, -0.0168]  -0.0106 [-0.0312, 0.0087]  -0.0455 [-0.0732, -0.0203]  -0.0362 [-0.0587, -0.0150]
+5      N2 few mutated positions (n_single/19 <= median)                                         complement       108  0.3651 [0.3335, 0.3969]  0.4156 [0.3859, 0.4460]  0.4108 [0.3813, 0.4417]  0.4069 [0.3783, 0.4369]  0.3972 [0.3701, 0.4244]                   ProGen2_M                     0.9720    0.0136 [-0.0052, 0.0325]   0.0039 [-0.0036, 0.0114]    0.0183 [-0.0011, 0.0374]    0.0097 [-0.0089, 0.0297]
+6      N2 few mutated positions (n_single/19 <= median)                                                all       217  0.3442 [0.3192, 0.3696]  0.3919 [0.3670, 0.4157]  0.3889 [0.3625, 0.4132]  0.3923 [0.3691, 0.4147]  0.4056 [0.3844, 0.4274]                  ProGen2_XL                     0.0455   -0.0167 [-0.0358, 0.0005]  -0.0034 [-0.0146, 0.0065]   -0.0137 [-0.0306, 0.0019]   -0.0133 [-0.0280, 0.0011]
+7      N2 few mutated positions (n_single/19 <= median)  interaction (Base-XL)narrow - (Base-XL)complement       217                      NaN                      NaN                      NaN                      NaN                      NaN  -0.0604 [-0.0974, -0.0257]                        NaN                         NaN                        NaN                         NaN                         NaN
+8                                             N1 and N2                                             narrow        45  0.3023 [0.2536, 0.3504]  0.3508 [0.3085, 0.3940]  0.3675 [0.3174, 0.4181]  0.3529 [0.3118, 0.3945]  0.3700 [0.3263, 0.4152]                  ProGen2_XL                     0.4590   -0.0026 [-0.0424, 0.0396]   0.0145 [-0.0035, 0.0336]   -0.0193 [-0.0528, 0.0175]   -0.0171 [-0.0530, 0.0225]
+9                                             N1 and N2                                         complement       172  0.3552 [0.3270, 0.3838]  0.4026 [0.3753, 0.4307]  0.3945 [0.3656, 0.4231]  0.4026 [0.3757, 0.4296]  0.4149 [0.3904, 0.4394]                  ProGen2_XL                     0.0810  -0.0204 [-0.0424, -0.0013]  -0.0081 [-0.0212, 0.0031]   -0.0123 [-0.0319, 0.0057]   -0.0123 [-0.0289, 0.0027]
+10                                            N1 and N2                                                all       217  0.3442 [0.3192, 0.3696]  0.3919 [0.3670, 0.4157]  0.3889 [0.3625, 0.4132]  0.3923 [0.3691, 0.4147]  0.4056 [0.3844, 0.4274]                  ProGen2_XL                     0.0455   -0.0167 [-0.0358, 0.0005]  -0.0034 [-0.0146, 0.0065]   -0.0137 [-0.0306, 0.0019]   -0.0133 [-0.0280, 0.0011]
+11                                            N1 and N2  interaction (Base-XL)narrow - (Base-XL)complement       217                      NaN                      NaN                      NaN                      NaN                      NaN    0.0179 [-0.0270, 0.0624]                        NaN                         NaN                        NaN                         NaN                         NaN
+main fit {'lq': np.float64(-12.0), 'beta': np.float64(1.7717), 'ls': np.float64(0.6955), 'lc0:ESM-2': np.float64(7.0249), 'lc0:ProGen2': np.float64(7.475), 'lc0:ProGen3': np.float64(7.8566), 'lc0:RITA': np.float64(7.4028), 'lc0:CARP': np.float64(6.3436), 'lc0:Tranception-noR': np.float64(7.4978), 'lnA:ESM-2': np.float64(0.0901), 'lnA:ProGen2': np.float64(0.0214), 'lnA:ProGen3': np.float64(0.0504), 'lnA:RITA': np.float64(-0.0128), 'lnA:CARP': np.float64(-0.1508)} rmse 0.01557089735565449 starts within 0.1% 7 status 2
+boot main done 198 s
+                                                  param   estimate         ci_lo     ci_hi full_fit_at_bound  boot_frac_at_lower  boot_frac_at_upper
+0                                                    lq -12.000000 -1.200000e+01  0.651157              True              0.7430                 0.0
+1                                                  beta   1.771673  7.194924e-24  1.867474             False              0.1545                 0.0
+2                                                    ls   0.695463 -6.331754e-01  0.739851             False              0.0000                 0.0
+3                                             lc0:ESM-2   7.024914  6.922516e+00  7.135925             False              0.0000                 0.0
+4                                           lc0:ProGen2   7.475004  7.300058e+00  7.618592             False              0.0000                 0.0
+5                                           lc0:ProGen3   7.856595  7.735522e+00  7.968855             False              0.0000                 0.0
+6                                              lc0:RITA   7.402789  7.258625e+00  7.523477             False              0.0000                 0.0
+7                                              lc0:CARP   6.343592  6.178341e+00  7.372179             False              0.0000                 0.0
+8                                   lc0:Tranception-noR   7.497814  7.367966e+00  7.617167             False              0.0000                 0.0
+9                                             lnA:ESM-2   0.090052  3.799682e-02  0.120489             False              0.0000                 0.0
+10                                          lnA:ProGen2   0.021357 -1.876895e-02  0.037698             False              0.0000                 0.0
+11                                          lnA:ProGen3   0.050418  8.343602e-03  0.069267             False              0.0000                 0.0
+12                                             lnA:RITA  -0.012761 -6.124723e-02  0.009511             False              0.0000                 0.0
+13                                             lnA:CARP  -0.150782 -1.875959e-01  0.008497             False              0.0000                 0.0
+14                            RMSE (mean curve, 28 pts)   0.015571  1.231244e-02  0.018133               NaN                 NaN                 NaN
+15                   share resamples any param at bound   0.895000           NaN       NaN               NaN                 NaN                 NaN
+16  share resamples with a peak (q>0,beta>0, finite k*)   0.135500           NaN       NaN               NaN                 NaN                 NaN
+17                  full fit starts within 0.1% of best   7.000000           NaN       NaN               NaN                 NaN                 NaN
+            model                                                                      description  n_params  heldout_rmse_per_assay     ci_lo     ci_hi  heldout_rmse_fold_mean_curve  n_assays  share_resamples_a_better  share_assays_a_better
+0               a  shared law (q, beta, s shared; c0_f, A_f per family, geometric mean of A_f = 1)      14.0                0.188233  0.177221  0.199013                      0.050321     217.0                       NaN                    NaN
+1       a_noscale                                                 shared law without A_f (A_f = 1)       9.0                0.188127  0.177117  0.198835                      0.049912     217.0                       NaN                    NaN
+2         a_freeA                                      shared law, A_f fully free (A-s degenerate)      15.0                0.188206  0.177192  0.198985                      0.050218     217.0                       NaN                    NaN
+3               b                             per-family independent fits (c0, q, beta, s, A each)      30.0                0.187431  0.176412  0.198232                      0.047229     217.0                       NaN                    NaN
+4               c                           no-memorisation (q = 0; s shared; c0_f, A_f with gm 1)      12.0                0.188222  0.177207  0.198998                      0.050280     217.0                       NaN                    NaN
+5               d                                            log-linear per family (A + B log10 c)      12.0                0.188566  0.177510  0.199291                      0.051536     217.0                       NaN                    NaN
+6               e                                                              per-family constant       6.0                0.197770  0.186563  0.207991                      0.078849     217.0                       NaN                    NaN
+7   a - a_noscale                paired difference in held-out RMSE (negative = shared law better)       NaN                0.000106 -0.000257  0.000471                      0.000409       NaN                    0.2850               0.511521
+8     a - a_freeA                paired difference in held-out RMSE (negative = shared law better)       NaN                0.000027  0.000019  0.000036                      0.000103       NaN                    0.0000               0.341014
+9           a - b                paired difference in held-out RMSE (negative = shared law better)       NaN                0.000802  0.000564  0.001062                      0.003093       NaN                    0.0000               0.331797
+10          a - c                paired difference in held-out RMSE (negative = shared law better)       NaN                0.000011 -0.000001  0.000025                      0.000041       NaN                    0.0445               0.400922
+11          a - d                paired difference in held-out RMSE (negative = shared law better)       NaN               -0.000333 -0.000901  0.000207                     -0.001214       NaN                    0.8785               0.470046
+12          a - e                paired difference in held-out RMSE (negative = shared law better)       NaN               -0.009537 -0.011712 -0.007407                     -0.028528       NaN                    1.0000               0.700461
+G2 components: beats c False beats d False a-b 0.0008021308424679685 0.0005636417865931484 0.0010621571434186931
+                 variant      rmse    lq      beta        ls  log10_cstar:ESM-2  log10_cstar:ProGen2  log10_cstar:ProGen3  log10_cstar:RITA  log10_cstar:CARP  log10_cstar:Tranception-noR
+0            x1.0 (main)  0.015571 -12.0  1.771673  0.695463                inf                  inf                  inf               inf               inf                          inf
+1               x0.8 all  0.015571 -12.0  1.771673  0.695463                inf                  inf                  inf               inf               inf                          inf
+2               x1.2 all  0.015571 -12.0  1.771673  0.695463                inf                  inf                  inf               inf               inf                          inf
+3  ProGen3 active params  0.015571 -12.0  1.771673  0.695458                inf                  inf                  inf               inf               inf                          inf
+random perturbation: median/2.5/97.5
+            rmse         lq      beta        ls  log10_cstar:ESM-2  log10_cstar:ProGen2  log10_cstar:ProGen3  log10_cstar:RITA  log10_cstar:CARP  log10_cstar:Tranception-noR
+0.025  0.014542 -12.000000  0.071793  0.689626                NaN                  NaN                  NaN               NaN               NaN                          NaN
+0.500  0.015780 -12.000000  1.767973  0.695273                NaN                  NaN                  NaN               NaN               NaN                          NaN
+0.975  0.017156 -11.316341  1.862258  0.700750                NaN                  NaN                  NaN               NaN               NaN                          NaN
+boot lofo done 6115 s
+                   family  n_heldout  actual_last_step  lc0_fit_two_smallest  A_assumed                    rmse_law dir_ok_law                   rmse_law2 dir_ok_law2                  rmse_ll dir_ok_ll  share_resamples_law_better
+0                   ESM-2        4.0              -1.0              6.884760        1.0     0.0434 [0.0224, 0.1859]      False     0.0529 [0.0251, 0.1469]       False  0.2171 [0.1550, 0.2816]     False                         NaN
+1                 ProGen2        3.0               1.0              7.368723        1.0     0.0094 [0.0031, 0.0170]       True     0.0056 [0.0030, 0.0137]        True  0.0346 [0.0206, 0.0487]      True                         NaN
+2                 ProGen3        4.0               1.0              7.752128        1.0     0.0193 [0.0080, 0.0261]       True     0.0246 [0.0068, 0.0449]        True  0.0477 [0.0205, 0.0799]      True                         NaN
+3                    RITA        2.0               1.0              7.442791        1.0     0.0046 [0.0011, 0.0233]       True     0.0025 [0.0008, 0.0150]        True  0.0279 [0.0107, 0.0445]      True                         NaN
+4                    CARP        2.0               1.0              7.288740        1.0     0.0067 [0.0015, 0.0205]       True     0.0871 [0.0707, 0.1044]        True  0.0187 [0.0136, 0.0335]      True                         NaN
+5         Tranception-noR        1.0               1.0              7.497840        1.0     0.0058 [0.0003, 0.0179]       True     0.0143 [0.0014, 0.0307]        True  0.0077 [0.0004, 0.0238]      True                         NaN
+6              POOLED law       16.0               NaN                   NaN        NaN     0.0243 [0.0147, 0.0935]        5/6                         NaN         NaN                      NaN       NaN                         NaN
+7             POOLED law2       16.0               NaN                   NaN        NaN                         NaN        NaN     0.0426 [0.0321, 0.0830]         5/6                      NaN       NaN                         NaN
+8               POOLED ll       16.0               NaN                   NaN        NaN                         NaN        NaN                         NaN         NaN  0.1128 [0.0837, 0.1454]       5/6                         NaN
+9    DIFF law - loglinear        NaN               NaN                   NaN        NaN  -0.0885 [-0.1222, -0.0169]        NaN                         NaN         NaN                      NaN       NaN                       0.991
+10  DIFF law2 - loglinear        NaN               NaN                   NaN        NaN                         NaN        NaN  -0.0702 [-0.1111, -0.0169]         NaN                      NaN       NaN                       0.993
+G3 True {'law': np.float64(0.024315871781965488), 'law2': np.float64(0.04263225461779842), 'll': np.float64(0.11281019395375849)} {'law': 5, 'law2': 5, 'll': 5}
+            family        log10_c0_ci  log10_cstar  log10_cstar_ci_lo  log10_cstar_ci_hi                                   location  share_resamples_peak_inside
+0            ESM-2  7.02 [6.92, 7.14]          inf           9.466184                NaN  BEYOND largest checkpoint (EXTRAPOLATION)                        0.066
+1          ProGen2  7.48 [7.30, 7.62]          inf           9.856302                NaN  BEYOND largest checkpoint (EXTRAPOLATION)                        0.018
+2          ProGen3  7.86 [7.74, 7.97]          inf          10.301036                NaN  BEYOND largest checkpoint (EXTRAPOLATION)                        0.000
+3             RITA  7.40 [7.26, 7.52]          inf           9.833193                NaN  BEYOND largest checkpoint (EXTRAPOLATION)                        0.000
+4             CARP  6.34 [6.18, 7.37]          inf           9.664323                NaN  BEYOND largest checkpoint (EXTRAPOLATION)                        0.000
+5  Tranception-noR  7.50 [7.37, 7.62]          inf           9.905386                NaN  BEYOND largest checkpoint (EXTRAPOLATION)                        0.000
+ln k* = inf
+boot depth done 11653 s
+                                                              item                estimate                                                                                 ci
+0                      s Q1 (median N=0.59, n=55, edges 0.02-2.15)                8.219986                                                           8.2200 [3.1200, 10.9405]
+1                        s Q2 (median N=16, n=53, edges 2.15-30.6)                5.736837                                                            5.7368 [1.5313, 6.9775]
+2                       s Q3 (median N=77.5, n=55, edges 30.6-165)                3.298745                                                            3.2987 [0.0001, 3.9935]
+3                    s Q4 (median N=299, n=53, edges 165-1.24e+04)                 4.04301                                                            4.0430 [0.0001, 4.9991]
+4                     s strictly decreasing Q1>Q2>Q3>Q4 (full fit)                   False                                                 share of resamples monotone: 0.106
+5                               eta (OLS of ln s_Q on ln median N)                0.135309                                                               0.135 [0.082, 1.422]
+6   in-sample RMSE restricted (s per quartile; 18 params, 112 pts)                0.027669                                                            0.0277 [0.0251, 0.0364]
+7         in-sample RMSE full (all params per quartile; 60 params)                0.015332                                                            0.0153 [0.0136, 0.0188]
+8                           in-sample RMSE none (one s; 15 params)                0.059471                                                            0.0595 [0.0465, 0.0779]
+9                                                restricted - full                0.012337                                                            0.0123 [0.0088, 0.0206]
+10                                               restricted - none               -0.031802                                                         -0.0318 [-0.0478, -0.0161]
+11                           CV held-out per-assay RMSE restricted                0.181037                                                            0.1810 [0.1700, 0.1929]
+12                                 CV held-out per-assay RMSE full                0.180512                                                            0.1805 [0.1696, 0.1925]
+13                                 CV held-out per-assay RMSE none                0.186468                                                            0.1865 [0.1753, 0.1981]
+14                                                        CV r - f                0.000526                           0.0005 [-0.0004, 0.0015]; share resamples r better 0.126
+15                                                        CV r - n                -0.00543                         -0.0054 [-0.0110, -0.0000]; share resamples r better 0.976
+16                                          family ESM-2: s Q1..Q4  9.77, 5.55, 3.78, 3.24   eta=0.183 [0.119, 1.535]; monotone full fit=True; share resamples monotone=0.766
+17                                        family ProGen2: s Q1..Q4   7.65, 5.7, 3.21, 4.38  eta=0.115 [0.062, 0.906]; monotone full fit=False; share resamples monotone=0.033
+18                                        family ProGen3: s Q1..Q4  8.03, 5.63, 3.16, 4.38  eta=0.124 [0.071, 0.893]; monotone full fit=False; share resamples monotone=0.015
+19                                           family RITA: s Q1..Q4  6.68, 5.75, 3.24, 4.67  eta=0.084 [0.027, 0.798]; monotone full fit=False; share resamples monotone=0.024
+20                                           family CARP: s Q1..Q4   11.4, 6.3, 2.98, 3.54  eta=0.213 [0.133, 1.998]; monotone full fit=False; share resamples monotone=0.178
+21                                family Tranception-noR: s Q1..Q4      6.9, 6, 3.18, 4.51  eta=0.096 [0.040, 0.837]; monotone full fit=False; share resamples monotone=0.020
+  gate  passed                                                                                                                                                                                                                  key
+0   G1   False                                                                                                                                 ESM-2 best(ESM2_650M)-15B = 0.0130 [-0.0013, 0.0274]; other families declining: none
+1   G2   False  a - a_noscale: 0.0001 [-0.0003, 0.0005]; a - a_freeA: 0.0000 [0.0000, 0.0000]; a - b: 0.0008 [0.0006, 0.0011]; a - c: 0.0000 [-0.0000, 0.0000]; a - d: -0.0003 [-0.0009, 0.0002]; a - e: -0.0095 [-0.0117, -0.0074]
+2   G3    True                                                                                                                                                 -0.0885 [-0.1222, -0.0169]; direction correct law 5/6, loglinear 5/6
+total 11880 s

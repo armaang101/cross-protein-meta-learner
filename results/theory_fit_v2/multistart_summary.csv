@@ -1,0 +1,7 @@
+model,tol,full_fit,boot_median,boot_min,boot_frac_lt_5
+main,1pct,50,50.0,1.0,0.038
+main,0.1pct,48,48.0,1.0,0.1265
+sq,1pct,43,48.0,1.0,0.0005
+sq,0.1pct,42,47.0,1.0,0.001
+len,1pct,48,49.0,0.0,0.274
+len,0.1pct,48,4.0,0.0,0.505

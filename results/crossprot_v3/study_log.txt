@@ -1,0 +1,8 @@
+study folds: assays [64, 38, 38, 38, 38] groups [1, 26, 26, 27, 27] studies [1, 29, 31, 30, 32]
+[study_fold0] train 152 / test 64 assays, 256s; A1 inner=0.5590; A2 inner=0.5612; A3 inner=0.5629
+[study_fold1] train 178 / test 38 assays, 570s; A1 inner=0.5938; A2 inner=0.6097; A3 inner=0.6011
+[study_fold2] train 178 / test 38 assays, 813s; A1 inner=0.5822; A2 inner=0.5918; A3 inner=0.5861
+[study_fold3] train 178 / test 38 assays, 597s; A1 inner=0.5960; A2 inner=0.6142; A3 inner=0.6031
+[study_fold4] train 178 / test 38 assays, 554s; A1 inner=0.5886; A2 inner=0.5977; A3 inner=0.5929
+[train_only_Tsuboyama] train 64 / test 152 assays, 630s; A1 inner=0.7469; A2 inner=0.7478; A3 inner=0.7909
+study done (3419s)

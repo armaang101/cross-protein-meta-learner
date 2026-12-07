@@ -1,0 +1,52 @@
+capped rows 611844, features 199, load 3s
+fold 0: A1 lg=31.6228 inner=0.5920 | A2 lg=31.6228 lt=10 inner=0.6067  (28s)
+  fold 0 inner 0 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 52s
+  fold 0 inner 0 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 102s
+  fold 0 inner 1 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 48s
+  fold 0 inner 1 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 98s
+  fold 0 inner 2 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 51s
+  fold 0 inner 2 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 94s
+fold 0: A3 {'max_leaf_nodes': 63, 'min_samples_leaf': 1000} iters=100 inner=0.6195  (474s)
+fold 1: A1 lg=10 inner=0.5969 | A2 lg=31.6228 lt=10 inner=0.6114  (498s)
+  fold 1 inner 0 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 47s
+  fold 1 inner 0 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 109s
+  fold 1 inner 1 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 56s
+  fold 1 inner 1 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 100s
+  fold 1 inner 2 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 52s
+  fold 1 inner 2 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 101s
+fold 1: A3 {'max_leaf_nodes': 15, 'min_samples_leaf': 200} iters=300 inner=0.6235  (963s)
+fold 2: A1 lg=10 inner=0.6032 | A2 lg=10 lt=10 inner=0.6166  (990s)
+  fold 2 inner 0 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 56s
+  fold 2 inner 0 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 106s
+  fold 2 inner 1 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 55s
+  fold 2 inner 1 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 108s
+  fold 2 inner 2 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 55s
+  fold 2 inner 2 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 107s
+fold 2: A3 {'max_leaf_nodes': 63, 'min_samples_leaf': 1000} iters=200 inner=0.6268  (1478s)
+fold 3: A1 lg=10 inner=0.6006 | A2 lg=10 lt=10 inner=0.6144  (1503s)
+  fold 3 inner 0 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 51s
+  fold 3 inner 0 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 102s
+  fold 3 inner 1 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 53s
+  fold 3 inner 1 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 99s
+  fold 3 inner 2 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 53s
+  fold 3 inner 2 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 99s
+fold 3: A3 {'max_leaf_nodes': 63, 'min_samples_leaf': 1000} iters=200 inner=0.6289  (1959s)
+fold 4: A1 lg=31.6228 inner=0.5997 | A2 lg=31.6228 lt=10 inner=0.6131  (1985s)
+  fold 4 inner 0 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 54s
+  fold 4 inner 0 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 106s
+  fold 4 inner 1 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 53s
+  fold 4 inner 1 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 108s
+  fold 4 inner 2 cfg {'max_leaf_nodes': 15, 'min_samples_leaf': 200}: fit+eval 52s
+  fold 4 inner 2 cfg {'max_leaf_nodes': 63, 'min_samples_leaf': 1000}: fit+eval 85s
+fold 4: A3 {'max_leaf_nodes': 63, 'min_samples_leaf': 1000} iters=100 inner=0.6250  (2444s)
+method
+A1    0.598476
+A2    0.612456
+A3    0.624732 
+HEADLINE = A3 (decided from inner CV only; no test fold has been scored)
+outer refit fold 0 done (2483s)
+outer refit fold 1 done (2537s)
+outer refit fold 2 done (2612s)
+outer refit fold 3 done (2682s)
+outer refit fold 4 done (2724s)
+inner done

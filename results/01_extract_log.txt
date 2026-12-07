@@ -1,0 +1,42 @@
+               column  present  non_null  n_assays  n_unique
+           MSA_Neff_L     True       217       217       185
+            MSA_N_eff     True       217       217       192
+         MSA_num_seqs     True       217       217       191
+  MSA_Neff_L_category     True       217       217         3
+                taxon     True       217       217         4
+      source_organism     True       217       217        56
+              seq_len     True       217       217       142
+              MSA_len     True       217       217       141
+coarse_selection_type     True       217       217         5
+       selection_type     True       198       217        36
+           UniProt_ID     True       217       217       186
+
+taxon counts:
+ taxon
+Human         96
+Prokaryote    50
+Eukaryote     40
+Virus         31
+
+MSA_Neff_L_category counts:
+ MSA_Neff_L_category
+Medium    109
+High       72
+Low        36
+
+assay files in zip: 217  total variants: 2465767
+assays with any missing model column: 0
+ESM2_8M          assays fully scored: 217/217  total non-null: 2465767
+ESM2_35M         assays fully scored: 217/217  total non-null: 2465767
+ESM2_150M        assays fully scored: 217/217  total non-null: 2465767
+ESM2_650M        assays fully scored: 217/217  total non-null: 2465767
+ESM2_3B          assays fully scored: 217/217  total non-null: 2465767
+ESM2_15B         assays fully scored: 217/217  total non-null: 2465767
+Progen2_small    assays fully scored: 217/217  total non-null: 2465767
+Progen2_medium   assays fully scored: 217/217  total non-null: 2465767
+Progen2_base     assays fully scored: 217/217  total non-null: 2465767
+Progen2_large    assays fully scored: 217/217  total non-null: 2465767
+Progen2_xlarge   assays fully scored: 217/217  total non-null: 2465767
+ref ids not in zip: []
+zip ids not in ref: []
+subset size (bytes): 119594125

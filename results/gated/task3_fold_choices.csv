@@ -1,0 +1,6 @@
+fold,cross_M,cross_w,three_M,three_w1_15B,three_w2_PG
+0,xlarge,0.85,xlarge,0.7,0.9
+1,xlarge,0.8,xlarge,0.6,0.9
+2,xlarge,0.85,xlarge,0.7,0.9
+3,xlarge,0.7,xlarge,0.6,0.7
+4,xlarge,0.8,xlarge,0.7,0.9

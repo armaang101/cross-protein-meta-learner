@@ -1,0 +1,6 @@
+fold,t,M,w,n_train_gated,n_test_gated
+0,320.33,xlarge,0.95,151,41
+1,191.76,xlarge,1.1,140,34
+2,190.77,xlarge,1.0,145,28
+3,125.77,xlarge,1.0,121,32
+4,320.33,xlarge,0.95,153,39

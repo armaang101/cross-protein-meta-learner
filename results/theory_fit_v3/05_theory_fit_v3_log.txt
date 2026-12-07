@@ -1,0 +1,114 @@
+{'v3': (array([ 0.145,  0.146, 16.878, -8.631,  1.798,  0.537]), np.float64(0.1933), (47, 46)), 'eta0': (array([ 3.5800e-01,  1.7637e+01, -3.5362e+01,  1.3120e+00,  1.4000e-02]), np.float64(0.1989), (50, 48)), 'g0': (array([ 0.179, 16.35 , -2.993,  1.864,  0.18 ]), np.float64(0.194), (44, 43)), 'sq': (array([ 0.149, 16.905, -6.476,  0.394,  1.933,  1.426,  1.064,  0.939]), np.float64(0.1929), (43, 42))} 2s
+boot done 196s
+cv-refit boot done 2277s
+dropped (MSA_Neff_L<=0): ['SPG1_STRSG_Olson_2014']  n_assays: 216
+model   param  estimate  lsq_status  full_fit_starts_within_1pct  full_fit_starts_within_0.1pct       lo      hi  boot_frac_le_0  boot_frac_at_bound  boot_frac_ge_1
+   v3   gamma    0.1449           2                           47                             46   0.0464  0.2413           0.003              0.0000             NaN
+   v3     eta    0.1459           2                           47                             46   0.0874  0.3060           0.000              0.0000             NaN
+   v3   ln_c0   16.8776           2                           47                             46  16.3909 17.4185             NaN              0.0000             NaN
+   v3    ln_q   -8.6309           2                           47                             46 -31.5942  0.3946             NaN              0.0005             NaN
+   v3   ln_s0    1.7983           2                           47                             46   1.4401  2.0691             NaN              0.0000             NaN
+   v3    beta    0.5374           2                           47                             46   0.0227  2.0000             NaN              0.1800          0.2335
+   v3    rmse    0.1933           2                           47                             46   0.1794  0.2045             NaN                 NaN             NaN
+ eta0   gamma    0.3579           2                           50                             48      NaN     NaN             NaN                 NaN             NaN
+ eta0   ln_c0   17.6369           2                           50                             48      NaN     NaN             NaN                 NaN             NaN
+ eta0    ln_q  -35.3623           2                           50                             48      NaN     NaN             NaN                 NaN             NaN
+ eta0   ln_s0    1.3123           2                           50                             48      NaN     NaN             NaN                 NaN             NaN
+ eta0    beta    0.0137           2                           50                             48      NaN     NaN             NaN                 NaN             NaN
+ eta0    rmse    0.1989           2                           50                             48      NaN     NaN             NaN                 NaN             NaN
+   g0     eta    0.1792           2                           44                             43      NaN     NaN             NaN                 NaN             NaN
+   g0   ln_c0   16.3504           2                           44                             43      NaN     NaN             NaN                 NaN             NaN
+   g0    ln_q   -2.9932           2                           44                             43      NaN     NaN             NaN                 NaN             NaN
+   g0   ln_s0    1.8637           2                           44                             43      NaN     NaN             NaN                 NaN             NaN
+   g0    beta    0.1805           2                           44                             43      NaN     NaN             NaN                 NaN             NaN
+   g0    rmse    0.1940           2                           44                             43      NaN     NaN             NaN                 NaN             NaN
+   sq   gamma    0.1488           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+   sq   ln_c0   16.9047           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+   sq    ln_q   -6.4764           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+   sq    beta    0.3943           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+   sq ln_s_Q1    1.9328           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+   sq ln_s_Q2    1.4257           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+   sq ln_s_Q3    1.0638           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+   sq ln_s_Q4    0.9386           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+   sq    rmse    0.1929           2                           43                             42      NaN     NaN             NaN                 NaN             NaN
+                                        0
+boot_frac_any_param_at_bound       0.1805
+status_counts                 {2.0: 2000}
+boot_median_within_1pct              46.0
+boot_median_within_0.1pct            44.0
+boot_frac_lt5_within_0.1pct        0.0015
+rmse_v1_main                       0.1989
+rmse_v2_sq                       0.192878
+rmse_v2_sq_lo                    0.177782
+rmse_v2_sq_hi                     0.20431
+gamma    0.0000
+eta      0.0000
+ln_c0    0.0000
+ln_q     0.0005
+ln_s0    0.0000
+beta     0.1800
+      group             stratum  n_assays   N_lo     N_hi  median_N        cstar     cstar_lo     cstar_hi  boot_frac_cstar_in_8M_15B pred_nearest  obs_best obs_best_boot_range  boot_frac_pred_nearest_eq_obs_best  boot_frac_obs_best_eq_pred_nearest obs_best_stratified_peaks_summary
+   quartile  Q1 (lowest Neff/L)        55   0.02     2.15     0.590 4.932850e+09 2.185225e+09 1.890334e+10                     0.9455      ESM2_3B  ESM2_15B              3B-15B                              0.3720                              0.0130                          ESM2_15B
+   quartile                  Q2        53   2.75    30.52    16.000 2.426069e+09 9.782971e+08 9.273869e+09                     0.9960      ESM2_3B ESM2_650M             650M-3B                              0.0955                              0.4585                         ESM2_650M
+   quartile                  Q3        55  30.76   165.48    77.510 1.728131e+09 6.405369e+08 6.707398e+09                     0.9970      ESM2_3B ESM2_650M             650M-3B                              0.3190                              0.1110                         ESM2_650M
+   quartile Q4 (highest Neff/L)        53 168.82 12395.25   298.650 1.293122e+09 4.408631e+08 5.166777e+09                     0.9970    ESM2_650M ESM2_650M           150M-650M                              0.5250                              0.9295                         ESM2_650M
+depth_bin_8                  B1        27   0.02     0.58     0.370 5.453528e+09 2.438730e+09 2.106819e+10                     0.9195      ESM2_3B  ESM2_15B            650M-15B                              0.4390                              0.3875                               NaN
+depth_bin_8                  B2        28   0.59     2.15     1.380 4.109050e+09 1.818289e+09 1.601959e+10                     0.9700      ESM2_3B  ESM2_15B             15B-15B                              0.2770                              0.0000                               NaN
+depth_bin_8                  B3        26   2.75    15.93     5.845 3.012574e+09 1.277798e+09 1.154461e+10                     0.9935      ESM2_3B ESM2_650M             650M-3B                              0.0390                              0.3640                               NaN
+depth_bin_8                  B4        27  16.00    30.52    25.980 2.185949e+09 8.531851e+08 8.416110e+09                     0.9970      ESM2_3B   ESM2_3B            650M-15B                              0.7625                              0.4045                               NaN
+depth_bin_8                  B5        27  30.76    70.70    47.170 1.922866e+09 7.244508e+08 7.451681e+09                     0.9970      ESM2_3B ESM2_650M            650M-15B                              0.2400                              0.0945                               NaN
+depth_bin_8                  B6        28  77.51   165.48   116.480 1.583239e+09 5.749495e+08 6.156884e+09                     0.9970      ESM2_3B ESM2_650M             650M-3B                              0.3840                              0.1195                               NaN
+depth_bin_8                  B7        26 168.82   287.66   201.380 1.407446e+09 4.890412e+08 5.544501e+09                     0.9970      ESM2_3B ESM2_650M           650M-650M                              0.4720                              0.0045                               NaN
+depth_bin_8                  B8        27 298.65 12395.25   713.670 1.072287e+09 3.389506e+08 4.455808e+09                     0.9970    ESM2_650M ESM2_650M           150M-650M                              0.6085                              0.6650                               NaN
+    model  heldout_rmse       lo       hi  refit_lo  refit_hi  frac_assays_v3_better  refit_frac_v3_better
+       v3       0.19571  0.18252  0.20827   0.18279   0.21075                    NaN                   NaN
+     eta0       0.20083  0.18765  0.21306   0.18824   0.21567                    NaN                   NaN
+       g0       0.19647  0.18320  0.20889   0.18331   0.21088                    NaN                   NaN
+       sq       0.19678  0.18280  0.21019   0.18286   0.21297                    NaN                   NaN
+v3 - eta0      -0.00512 -0.00979 -0.00086  -0.01200  -0.00015                0.61574                 0.977
+  v3 - g0      -0.00076 -0.00175  0.00023  -0.00196   0.00072                0.57407                 0.784
+  v3 - sq      -0.00107 -0.00380  0.00184  -0.00644   0.00328                0.45833                 0.744
+ fold  threshold_Neff_L shallow_size deep_size  gamma_v3  eta_v3  ln_c0_v3  ln_q_v3  ln_s0_v3  beta_v3
+    0            25.685     ESM2_15B ESM2_650M     0.145   0.150    16.843   -9.411     1.861    0.573
+    1            25.439     ESM2_15B ESM2_650M     0.154   0.255    17.060   -0.209     1.789    0.049
+    2             2.432     ESM2_15B ESM2_650M     0.122   0.141    16.830  -25.571     1.757    1.699
+    3             1.720     ESM2_15B ESM2_650M     0.149   0.135    16.850   -7.386     1.710    0.433
+    4            25.439     ESM2_15B ESM2_650M     0.134   0.135    16.842   -7.045     1.767    0.423
+  scope  n_assays                   rule  mean_heldout_spearman     lo     hi  diff_vs_650M  diff_lo  diff_hi  mean_params  n_8M  n_35M  n_150M  n_650M  n_3B  n_15B
+    all       216         (a) always 15B                 0.4256 0.4022 0.4503       -0.0132  -0.0264   0.0011 1.500000e+10     0      0       0       0     0    216
+    all       216        (b) always 650M                 0.4388 0.4122 0.4641        0.0000   0.0000   0.0000 6.500000e+08     0      0       0     216     0      0
+    all       216        (c) v3 model c*                 0.4399 0.4136 0.4653        0.0011  -0.0080   0.0113 3.297917e+09     0      0       1      48   152     15
+    all       216 (d) v2 depth threshold                 0.4442 0.4186 0.4694        0.0054  -0.0033   0.0151 5.699074e+09     0      0       0     140     0     76
+    all       216             (e) oracle                 0.4890 0.4641 0.5125        0.0501   0.0410   0.0607 5.195500e+09     6     18      37      60    29     66
+Q1 only        55         (a) always 15B                 0.3545 0.3040 0.4011        0.0335   0.0018   0.0655 1.500000e+10     0      0       0       0     0     55
+Q1 only        55        (b) always 650M                 0.3210 0.2621 0.3791        0.0000   0.0000   0.0000 6.500000e+08     0      0       0      55     0      0
+Q1 only        55        (c) v3 model c*                 0.3354 0.2793 0.3882        0.0145  -0.0089   0.0385 5.836364e+09     0      0       0       0    42     13
+Q1 only        55 (d) v2 depth threshold                 0.3487 0.2963 0.3976        0.0277  -0.0018   0.0589 1.473909e+10     0      0       0       1     0     54
+Q1 only        55             (e) oracle                 0.4030 0.3492 0.4559        0.0820   0.0608   0.1059 8.032709e+09     3      5       5       9     5     28
+           quartile model_size  obs_mean  obs_lo  obs_hi  pred_v3
+ Q1 (lowest Neff/L)    ESM2_8M     0.150   0.099   0.202    0.096
+ Q1 (lowest Neff/L)   ESM2_35M     0.191   0.134   0.251    0.219
+ Q1 (lowest Neff/L)  ESM2_150M     0.288   0.230   0.347    0.307
+ Q1 (lowest Neff/L)  ESM2_650M     0.321   0.264   0.379    0.338
+ Q1 (lowest Neff/L)    ESM2_3B     0.335   0.282   0.390    0.346
+ Q1 (lowest Neff/L)   ESM2_15B     0.354   0.304   0.406    0.344
+                 Q2    ESM2_8M     0.148   0.107   0.189    0.162
+                 Q2   ESM2_35M     0.259   0.213   0.303    0.312
+                 Q2  ESM2_150M     0.377   0.330   0.422    0.391
+                 Q2  ESM2_650M     0.440   0.401   0.479    0.415
+                 Q2    ESM2_3B     0.440   0.400   0.477    0.419
+                 Q2   ESM2_15B     0.428   0.385   0.467    0.410
+                 Q3    ESM2_8M     0.259   0.201   0.314    0.214
+                 Q3   ESM2_35M     0.392   0.336   0.448    0.372
+                 Q3  ESM2_150M     0.448   0.389   0.500    0.443
+                 Q3  ESM2_650M     0.481   0.423   0.532    0.462
+                 Q3    ESM2_3B     0.473   0.418   0.523    0.464
+                 Q3   ESM2_15B     0.456   0.406   0.501    0.448
+Q4 (highest Neff/L)    ESM2_8M     0.264   0.203   0.324    0.277
+Q4 (highest Neff/L)   ESM2_35M     0.437   0.378   0.495    0.434
+Q4 (highest Neff/L)  ESM2_150M     0.495   0.443   0.544    0.495
+Q4 (highest Neff/L)  ESM2_650M     0.516   0.472   0.559    0.511
+Q4 (highest Neff/L)    ESM2_3B     0.487   0.442   0.529    0.509
+Q4 (highest Neff/L)   ESM2_15B     0.466   0.420   0.512    0.480
+{'n_outside_obs_CI_of_24': 2, 'rmse_vs_quartile_means': np.float64(0.023223512797115292)}
+done 2289s

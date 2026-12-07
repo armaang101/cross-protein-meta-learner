@@ -1,0 +1,7 @@
+size,rule_c_picks,oracle_picks
+ESM2_8M,0,6
+ESM2_35M,0,18
+ESM2_150M,0,37
+ESM2_650M,0,60
+ESM2_3B,0,29
+ESM2_15B,216,66

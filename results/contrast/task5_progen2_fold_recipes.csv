@@ -1,0 +1,6 @@
+fold,w,pair,lambda,S,g_w
+0,0.3,base-small (from 650M-8M),0.0,base (from 650M),0.45
+1,0.3,base-small (from 650M-8M),0.0,base (from 650M),0.45
+2,0.3,base-small (from 650M-8M),0.05,base (from 650M),0.45
+3,0.3,base-small (from 650M-8M),0.0,base (from 650M),0.4
+4,0.25,base-small (from 650M-8M),0.0,base (from 650M),0.45

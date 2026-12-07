@@ -1,0 +1,406 @@
+subset,k,test_fold,step,model,family,selection_train_mean
+unrestricted,16,0,1,VenusREM,VenusREM,0.5037152405256453
+unrestricted,16,0,2,ProSST-4096,ProSST,0.5357949520076761
+unrestricted,16,0,3,ESCOTT,ESCOTT,0.5628112589282351
+unrestricted,16,0,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.5690834949804469
+unrestricted,16,0,5,ProSST-1024,ProSST,0.5737428249029749
+unrestricted,16,0,6,PoET,PoET,0.5784891708959891
+unrestricted,16,0,7,RSALOR,RSALOR,0.5799584754244891
+unrestricted,16,0,8,ProSST-128,ProSST,0.5820597281910181
+unrestricted,16,0,9,ESM3,ESM3/ESM-C,0.5827753579548154
+unrestricted,16,0,10,ProSST-512,ProSST,0.5834356459035098
+unrestricted,16,0,11,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.5843503892295873
+unrestricted,16,0,12,ProSST-2048,ProSST,0.5850336026956654
+unrestricted,16,1,1,VenusREM,VenusREM,0.5100127036585541
+unrestricted,16,1,2,ProSST-1024,ProSST,0.5414583105243168
+unrestricted,16,1,3,S3F_MSA,S2F/S3F,0.560953900503394
+unrestricted,16,1,4,ProSST-4096,ProSST,0.5676578716607186
+unrestricted,16,1,5,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.573039949976998
+unrestricted,16,1,6,ESCOTT,ESCOTT,0.5776258940181543
+unrestricted,16,1,7,ProSST-128,ProSST,0.5792975474420576
+unrestricted,16,1,8,ESMC-300M,ESM3/ESM-C,0.5804107051328313
+unrestricted,16,1,9,ProSST-2048,ProSST,0.5808981116348243
+unrestricted,16,1,10,RSALOR,RSALOR,0.5817825752812986
+unrestricted,16,1,11,ESM3,ESM3/ESM-C,0.5825054228509383
+unrestricted,16,1,12,ProSST-512,ProSST,0.5833497751726201
+unrestricted,16,2,1,VenusREM,VenusREM,0.5144555817514833
+unrestricted,16,2,2,ProSST-4096,ProSST,0.5448074906187486
+unrestricted,16,2,3,ESCOTT,ESCOTT,0.5708702155411255
+unrestricted,16,2,4,ProSST-1024,ProSST,0.5755556427948657
+unrestricted,16,2,5,S3F_MSA,S2F/S3F,0.5795913038808262
+unrestricted,16,2,6,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.5824128327350047
+unrestricted,16,2,7,ProSST-128,ProSST,0.5829024607741365
+unrestricted,16,2,8,RSALOR,RSALOR,0.5842734691055119
+unrestricted,16,2,9,ProSST-2048,ProSST,0.5853853084159581
+unrestricted,16,2,10,RITA_xl,RITA,0.5864324138123931
+unrestricted,16,2,11,ProSST-512,ProSST,0.5866938599850069
+unrestricted,16,2,12,ESM2_15B,ESM-2,0.5873412325782906
+unrestricted,16,3,1,VenusREM,VenusREM,0.5079074846015106
+unrestricted,16,3,2,ProSST-1024,ProSST,0.535967475460098
+unrestricted,16,3,3,S3F_MSA,S2F/S3F,0.5591826792858479
+unrestricted,16,3,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.5653605544978508
+unrestricted,16,3,5,ProSST-4096,ProSST,0.570256094945142
+unrestricted,16,3,6,ESCOTT,ESCOTT,0.5756938328590077
+unrestricted,16,3,7,ProSST-128,ProSST,0.5765614262444534
+unrestricted,16,3,8,RSALOR,RSALOR,0.577915442984451
+unrestricted,16,3,9,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.5790095373785586
+unrestricted,16,3,10,ProSST-2048,ProSST,0.5801324477164203
+unrestricted,16,3,11,ESM3,ESM3/ESM-C,0.5809697821793015
+unrestricted,16,3,12,ProSST-512,ProSST,0.5815841963078168
+unrestricted,16,4,1,VenusREM,VenusREM,0.5096451003607697
+unrestricted,16,4,2,ProSST-4096,ProSST,0.5398966328117646
+unrestricted,16,4,3,ESCOTT,ESCOTT,0.5642282453867299
+unrestricted,16,4,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.5696542980768402
+unrestricted,16,4,5,ProSST-1024,ProSST,0.5739961018686563
+unrestricted,16,4,6,PoET,PoET,0.5782119384234726
+unrestricted,16,4,7,RSALOR,RSALOR,0.5790701972720927
+unrestricted,16,4,8,ProSST-128,ProSST,0.5809509079554314
+unrestricted,16,4,9,SaProt_650M_AF2,SaProt,0.5822973864943158
+unrestricted,16,4,10,ProSST-2048,ProSST,0.5835959041479327
+unrestricted,16,4,11,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.5841501603278545
+unrestricted,16,4,12,ProSST-512,ProSST,0.5849300912803054
+unrestricted,48,0,1,VenusREM,VenusREM,0.5262599214734567
+unrestricted,48,0,2,S3F_MSA,S2F/S3F,0.5639293650929403
+unrestricted,48,0,3,ProSST-4096,ProSST,0.5867801392556837
+unrestricted,48,0,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.5930971372771644
+unrestricted,48,0,5,ESCOTT,ESCOTT,0.5999781704540745
+unrestricted,48,0,6,ProSST-1024,ProSST,0.6054321877891252
+unrestricted,48,0,7,ESM2_8M,ESM-2,0.6083423716168637
+unrestricted,48,0,8,PoET,PoET,0.610839182276112
+unrestricted,48,0,9,ProSST-20,ProSST,0.6134777624898634
+unrestricted,48,0,10,SaProt_650M_AF2,SaProt,0.6152274049475622
+unrestricted,48,0,11,RSALOR,RSALOR,0.6168735783319875
+unrestricted,48,0,12,ProSST-512,ProSST,0.618688094081101
+unrestricted,48,1,1,VenusREM,VenusREM,0.5292923117682583
+unrestricted,48,1,2,S3F_MSA,S2F/S3F,0.5588036216442762
+unrestricted,48,1,3,ProSST-1024,ProSST,0.5810870639717693
+unrestricted,48,1,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.587546726143509
+unrestricted,48,1,5,ProSST-4096,ProSST,0.5931129039538678
+unrestricted,48,1,6,ESCOTT,ESCOTT,0.5994997316654096
+unrestricted,48,1,7,xTrimoPGLM-3B-MLM,xTrimoPGLM,0.6019745317521956
+unrestricted,48,1,8,ProSST-128,ProSST,0.6041557568109032
+unrestricted,48,1,9,ESM2_8M,ESM-2,0.6070562961279209
+unrestricted,48,1,10,ProSST-20,ProSST,0.6085822610931
+unrestricted,48,1,11,SaProt_650M_AF2,SaProt,0.6101432707240362
+unrestricted,48,1,12,RSALOR,RSALOR,0.6115772939602796
+unrestricted,48,2,1,VenusREM,VenusREM,0.52979169742311
+unrestricted,48,2,2,ESCOTT,ESCOTT,0.5635369918992025
+unrestricted,48,2,3,ProSST-4096,ProSST,0.5874608472992202
+unrestricted,48,2,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.5942239075397979
+unrestricted,48,2,5,ProSST-1024,ProSST,0.5991778936959763
+unrestricted,48,2,6,xTrimoPGLM-3B-MLM,xTrimoPGLM,0.604985327407479
+unrestricted,48,2,7,Progen3_112m,ProGen3,0.6072179101878272
+unrestricted,48,2,8,RSALOR,RSALOR,0.6094471334468539
+unrestricted,48,2,9,ProSST-128,ProSST,0.6116419104378042
+unrestricted,48,2,10,SaProt_650M_AF2,SaProt,0.6129384819712214
+unrestricted,48,2,11,SiteRM,MSA alignment-based,0.6142072467924635
+unrestricted,48,2,12,ProSST-20,ProSST,0.6155853820114439
+unrestricted,48,3,1,VenusREM,VenusREM,0.5287296998352653
+unrestricted,48,3,2,S3F_MSA,S2F/S3F,0.5633350788923644
+unrestricted,48,3,3,ProSST-4096,ProSST,0.5835732665934308
+unrestricted,48,3,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.5908852706669762
+unrestricted,48,3,5,ESCOTT,ESCOTT,0.5968995891920138
+unrestricted,48,3,6,ProSST-1024,ProSST,0.6028649186774523
+unrestricted,48,3,7,xTrimoPGLM-10B-MLM,xTrimoPGLM,0.6057055304626093
+unrestricted,48,3,8,Progen3_112m,ProGen3,0.6086064716796047
+unrestricted,48,3,9,ProSST-20,ProSST,0.6108673933769546
+unrestricted,48,3,10,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6126987858847722
+unrestricted,48,3,11,RSALOR,RSALOR,0.6144690023559581
+unrestricted,48,3,12,ESM2_8M,ESM-2,0.6159973427567501
+unrestricted,48,4,1,VenusREM,VenusREM,0.5319465485852787
+unrestricted,48,4,2,S3F_MSA,S2F/S3F,0.5645463272989864
+unrestricted,48,4,3,ProSST-4096,ProSST,0.5864008048677164
+unrestricted,48,4,4,ESCOTT,ESCOTT,0.5924027832719304
+unrestricted,48,4,5,ProSST-1024,ProSST,0.5988634860029534
+unrestricted,48,4,6,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6039673291427542
+unrestricted,48,4,7,xTrimoPGLM-10B-MLM,xTrimoPGLM,0.606618059097778
+unrestricted,48,4,8,Progen3_112m,ProGen3,0.60909013414624
+unrestricted,48,4,9,ProSST-20,ProSST,0.6114168726410325
+unrestricted,48,4,10,RSALOR,RSALOR,0.6135083399222975
+unrestricted,48,4,11,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6149854624486607
+unrestricted,48,4,12,ProSST-2048,ProSST,0.6164151959952957
+unrestricted,96,0,1,VenusREM,VenusREM,0.5206915596740814
+unrestricted,96,0,2,ESCOTT,ESCOTT,0.5586213551567673
+unrestricted,96,0,3,ProSST-1024,ProSST,0.5818159802574717
+unrestricted,96,0,4,ProtSSN_k10_h1280,ProtSSN,0.5959488004442312
+unrestricted,96,0,5,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6043477137429981
+unrestricted,96,0,6,MSA_Transformer_ensemble,MSA Transformer,0.6097345570208802
+unrestricted,96,0,7,ProSST-512,ProSST,0.6142420376984764
+unrestricted,96,0,8,ESM2_35M,ESM-2,0.618575182400718
+unrestricted,96,0,9,SaProt_650M_AF2,SaProt,0.6214041442167733
+unrestricted,96,0,10,CARP_600K,CARP,0.6250546672488846
+unrestricted,96,0,11,ProSST-128,ProSST,0.628397474710697
+unrestricted,96,0,12,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6313243545340914
+unrestricted,96,1,1,VenusREM,VenusREM,0.5378154558962269
+unrestricted,96,1,2,S3F_MSA,S2F/S3F,0.5692936190306774
+unrestricted,96,1,3,ProSST-1024,ProSST,0.5924464952356104
+unrestricted,96,1,4,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6024401005053122
+unrestricted,96,1,5,ESCOTT,ESCOTT,0.6090108163066954
+unrestricted,96,1,6,ProSST-4096,ProSST,0.6142540782688735
+unrestricted,96,1,7,Unirep,UniRep,0.6190099637116974
+unrestricted,96,1,8,xTrimoPGLM-3B-MLM,xTrimoPGLM,0.6232716207555735
+unrestricted,96,1,9,ProSST-128,ProSST,0.6263216872909302
+unrestricted,96,1,10,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6285741163352976
+unrestricted,96,1,11,Progen2_large,ProGen2,0.630855211761427
+unrestricted,96,1,12,RSALOR,RSALOR,0.632819412543275
+unrestricted,96,2,1,VenusREM,VenusREM,0.5264459625908312
+unrestricted,96,2,2,ESCOTT,ESCOTT,0.562245115283338
+unrestricted,96,2,3,ProSST-1024,ProSST,0.5855197473912639
+unrestricted,96,2,4,ProtSSN_k10_h1280,ProtSSN,0.5989650366569245
+unrestricted,96,2,5,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6071787920240618
+unrestricted,96,2,6,MSA_Transformer_ensemble,MSA Transformer,0.6116546725192953
+unrestricted,96,2,7,ProSST-512,ProSST,0.6155411519741647
+unrestricted,96,2,8,Progen3_339m,ProGen3,0.6195319902092894
+unrestricted,96,2,9,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6235512625403025
+unrestricted,96,2,10,ESMC-300M,ESM3/ESM-C,0.6260375740088694
+unrestricted,96,2,11,ESM2_8M,ESM-2,0.6289044743075077
+unrestricted,96,2,12,ProSST-128,ProSST,0.6315938411660104
+unrestricted,96,3,1,VenusREM,VenusREM,0.5247636821096222
+unrestricted,96,3,2,ESCOTT,ESCOTT,0.5600377981553247
+unrestricted,96,3,3,ProSST-1024,ProSST,0.5819477556932078
+unrestricted,96,3,4,ProtSSN_k10_h1280,ProtSSN,0.5962595683572013
+unrestricted,96,3,5,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6051434142633497
+unrestricted,96,3,6,MSA_Transformer_ensemble,MSA Transformer,0.6104477386157101
+unrestricted,96,3,7,ESM2_35M,ESM-2,0.6146225403818341
+unrestricted,96,3,8,ProSST-128,ProSST,0.6197127225894509
+unrestricted,96,3,9,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.6234198630896516
+unrestricted,96,3,10,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6272845400634474
+unrestricted,96,3,11,ProSST-20,ProSST,0.629845226223415
+unrestricted,96,3,12,SaProt_650M_AF2,SaProt,0.6324962605804846
+unrestricted,96,4,1,VenusREM,VenusREM,0.5291962513300418
+unrestricted,96,4,2,ESCOTT,ESCOTT,0.5626395512821575
+unrestricted,96,4,3,ProSST-1024,ProSST,0.5848507168760505
+unrestricted,96,4,4,ProtSSN_k10_h1280,ProtSSN,0.5985754560517473
+unrestricted,96,4,5,MIF,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6062936892896216
+unrestricted,96,4,6,ESM2_35M,ESM-2,0.61061160377584
+unrestricted,96,4,7,ProSST-128,ProSST,0.6150162849569214
+unrestricted,96,4,8,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.6201951713831168
+unrestricted,96,4,9,SaProt_650M_AF2,SaProt,0.6237885528625834
+unrestricted,96,4,10,ESM-IF1,"Inverse folding (ESM-IF1, ProteinMPNN, MIF)",0.6268385085893089
+unrestricted,96,4,11,ProSST-20,ProSST,0.6295666559076802
+unrestricted,96,4,12,CARP_600K,CARP,0.6323196123960803
+family: MSA alignment-based,48,0,1,GEMME,MSA alignment-based,0.46790239230539343
+family: MSA alignment-based,48,0,2,DeepSequence_ensemble,MSA alignment-based,0.4866418575075296
+family: MSA alignment-based,48,0,3,SiteRM,MSA alignment-based,0.4917024258768934
+family: MSA alignment-based,48,0,4,EVE_ensemble,MSA alignment-based,0.4914468605624639
+family: MSA alignment-based,48,0,5,Site_Independent,MSA alignment-based,0.4908334841677875
+family: MSA alignment-based,48,1,1,GEMME,MSA alignment-based,0.45559433301383
+family: MSA alignment-based,48,1,2,EVE_ensemble,MSA alignment-based,0.47570283362761195
+family: MSA alignment-based,48,1,3,SiteRM,MSA alignment-based,0.47619424924852355
+family: MSA alignment-based,48,1,4,DeepSequence_ensemble,MSA alignment-based,0.4779157706488697
+family: MSA alignment-based,48,1,5,EVmutation,MSA alignment-based,0.47786774840028273
+family: MSA alignment-based,48,2,1,GEMME,MSA alignment-based,0.4685217923132366
+family: MSA alignment-based,48,2,2,DeepSequence_ensemble,MSA alignment-based,0.481726370540661
+family: MSA alignment-based,48,2,3,SiteRM,MSA alignment-based,0.48477125461187515
+family: MSA alignment-based,48,2,4,EVE_ensemble,MSA alignment-based,0.4842163784531848
+family: MSA alignment-based,48,2,5,EVmutation,MSA alignment-based,0.4835753463119251
+family: MSA alignment-based,48,3,1,GEMME,MSA alignment-based,0.47206224366203053
+family: MSA alignment-based,48,3,2,DeepSequence_ensemble,MSA alignment-based,0.48766832383725567
+family: MSA alignment-based,48,3,3,SiteRM,MSA alignment-based,0.4897208178560116
+family: MSA alignment-based,48,3,4,EVE_ensemble,MSA alignment-based,0.48890453158112357
+family: MSA alignment-based,48,3,5,EVmutation,MSA alignment-based,0.4880741940739934
+family: MSA alignment-based,48,4,1,GEMME,MSA alignment-based,0.4714249669663675
+family: MSA alignment-based,48,4,2,DeepSequence_ensemble,MSA alignment-based,0.48677725729622545
+family: MSA alignment-based,48,4,3,SiteRM,MSA alignment-based,0.48881394724478777
+family: MSA alignment-based,48,4,4,EVmutation,MSA alignment-based,0.4889376752752749
+family: MSA alignment-based,48,4,5,EVE_ensemble,MSA alignment-based,0.48846004894921913
+family: Tranception/TranceptEVE,48,0,1,TranceptEVE_L,Tranception/TranceptEVE,0.47130495888851326
+family: Tranception/TranceptEVE,48,0,2,TranceptEVE_S,Tranception/TranceptEVE,0.4766373852668627
+family: Tranception/TranceptEVE,48,0,3,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.48013519427467216
+family: Tranception/TranceptEVE,48,0,4,TranceptEVE_M,Tranception/TranceptEVE,0.4823177765263222
+family: Tranception/TranceptEVE,48,0,5,Tranception_S_no_retrieval,Tranception/TranceptEVE,0.4843063157626055
+family: Tranception/TranceptEVE,48,1,1,TranceptEVE_L,Tranception/TranceptEVE,0.46184070155723855
+family: Tranception/TranceptEVE,48,1,2,TranceptEVE_M,Tranception/TranceptEVE,0.4667617975078061
+family: Tranception/TranceptEVE,48,1,3,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.4699590123714753
+family: Tranception/TranceptEVE,48,1,4,TranceptEVE_S,Tranception/TranceptEVE,0.4729516158604289
+family: Tranception/TranceptEVE,48,1,5,Tranception_M_no_retrieval,Tranception/TranceptEVE,0.47403315993773615
+family: Tranception/TranceptEVE,48,2,1,TranceptEVE_L,Tranception/TranceptEVE,0.46803127980152226
+family: Tranception/TranceptEVE,48,2,2,TranceptEVE_S,Tranception/TranceptEVE,0.4730802076864909
+family: Tranception/TranceptEVE,48,2,3,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.4772299548032566
+family: Tranception/TranceptEVE,48,2,4,TranceptEVE_M,Tranception/TranceptEVE,0.4799511039717197
+family: Tranception/TranceptEVE,48,2,5,Tranception_S_no_retrieval,Tranception/TranceptEVE,0.4813658816861592
+family: Tranception/TranceptEVE,48,3,1,TranceptEVE_L,Tranception/TranceptEVE,0.47043966943727117
+family: Tranception/TranceptEVE,48,3,2,TranceptEVE_S,Tranception/TranceptEVE,0.4752406442600989
+family: Tranception/TranceptEVE,48,3,3,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.4821294561494041
+family: Tranception/TranceptEVE,48,3,4,TranceptEVE_M,Tranception/TranceptEVE,0.48410302079957596
+family: Tranception/TranceptEVE,48,3,5,Tranception_S_no_retrieval,Tranception/TranceptEVE,0.4857666357083134
+family: Tranception/TranceptEVE,48,4,1,TranceptEVE_M,Tranception/TranceptEVE,0.4666508954502644
+family: Tranception/TranceptEVE,48,4,2,Tranception_L_no_retrieval,Tranception/TranceptEVE,0.47135407810137414
+family: Tranception/TranceptEVE,48,4,3,TranceptEVE_S,Tranception/TranceptEVE,0.47988733263344074
+family: Tranception/TranceptEVE,48,4,4,TranceptEVE_L,Tranception/TranceptEVE,0.4804753526210795
+family: Tranception/TranceptEVE,48,4,5,Tranception_S_no_retrieval,Tranception/TranceptEVE,0.48236558827704845
+family: ESM-2,48,0,1,ESM2_650M,ESM-2,0.43187555595544824
+family: ESM-2,48,0,2,ESM2_15B,ESM-2,0.45751518128730206
+family: ESM-2,48,0,3,ESM2_35M,ESM-2,0.46611548192455066
+family: ESM-2,48,0,4,ESM2_3B,ESM-2,0.46918007867790795
+family: ESM-2,48,0,5,ESM2_150M,ESM-2,0.47145643151504174
+family: ESM-2,48,1,1,ESM2_650M,ESM-2,0.42187374149413803
+family: ESM-2,48,1,2,ESM2_15B,ESM-2,0.44824972170331345
+family: ESM-2,48,1,3,ESM2_35M,ESM-2,0.4583999626900949
+family: ESM-2,48,1,4,ESM2_3B,ESM-2,0.4612808594426982
+family: ESM-2,48,1,5,ESM2_150M,ESM-2,0.4638580682682453
+family: ESM-2,48,2,1,ESM2_650M,ESM-2,0.43638773842446893
+family: ESM-2,48,2,2,ESM2_15B,ESM-2,0.46427425520438786
+family: ESM-2,48,2,3,ESM2_35M,ESM-2,0.4743729160951905
+family: ESM-2,48,2,4,ESM2_3B,ESM-2,0.478140427178741
+family: ESM-2,48,2,5,ESM2_150M,ESM-2,0.4808432701505491
+family: ESM-2,48,3,1,ESM2_650M,ESM-2,0.44441740519824957
+family: ESM-2,48,3,2,ESM2_15B,ESM-2,0.4674957384139988
+family: ESM-2,48,3,3,ESM2_35M,ESM-2,0.47912414107316365
+family: ESM-2,48,3,4,ESM2_3B,ESM-2,0.48184324652225374
+family: ESM-2,48,3,5,ESM2_150M,ESM-2,0.48468297527831655
+family: ESM-2,48,4,1,ESM2_650M,ESM-2,0.42924000957797287
+family: ESM-2,48,4,2,ESM2_15B,ESM-2,0.45808540013101384
+family: ESM-2,48,4,3,ESM2_150M,ESM-2,0.46877372676985984
+family: ESM-2,48,4,4,ESM2_3B,ESM-2,0.4713368928448818
+family: ESM-2,48,4,5,ESM2_8M,ESM-2,0.4749928877851656
+family: ProGen2,48,0,1,Progen2_xlarge,ProGen2,0.39341484877044247
+family: ProGen2,48,0,2,Progen2_base,ProGen2,0.42240894743618523
+family: ProGen2,48,0,3,Progen2_small,ProGen2,0.43111198474249496
+family: ProGen2,48,0,4,Progen2_medium,ProGen2,0.4332752800554139
+family: ProGen2,48,0,5,Progen2_large,ProGen2,0.43432447070201363
+family: ProGen2,48,1,1,Progen2_xlarge,ProGen2,0.3885532987689331
+family: ProGen2,48,1,2,Progen2_small,ProGen2,0.4163978788020937
+family: ProGen2,48,1,3,Progen2_base,ProGen2,0.42547614925682925
+family: ProGen2,48,1,4,Progen2_medium,ProGen2,0.4273945595296941
+family: ProGen2,48,1,5,Progen2_large,ProGen2,0.4286986467088268
+family: ProGen2,48,2,1,Progen2_xlarge,ProGen2,0.3962841478084656
+family: ProGen2,48,2,2,Progen2_small,ProGen2,0.42815742738472784
+family: ProGen2,48,2,3,Progen2_base,ProGen2,0.43733215546945176
+family: ProGen2,48,2,4,Progen2_medium,ProGen2,0.43842113267580707
+family: ProGen2,48,2,5,Progen2_large,ProGen2,0.43918198223070554
+family: ProGen2,48,3,1,Progen2_xlarge,ProGen2,0.40005968756390803
+family: ProGen2,48,3,2,Progen2_base,ProGen2,0.4323980497239126
+family: ProGen2,48,3,3,Progen2_small,ProGen2,0.44067710298864277
+family: ProGen2,48,3,4,Progen2_large,ProGen2,0.44244998051248735
+family: ProGen2,48,3,5,Progen2_medium,ProGen2,0.4433230358927069
+family: ProGen2,48,4,1,Progen2_xlarge,ProGen2,0.3912591809093197
+family: ProGen2,48,4,2,Progen2_small,ProGen2,0.42321938554129374
+family: ProGen2,48,4,3,Progen2_base,ProGen2,0.4321037357447694
+family: ProGen2,48,4,4,Progen2_large,ProGen2,0.4336865165598898
+family: ProGen2,48,4,5,Progen2_medium,ProGen2,0.4346799324434849
+family: ProGen3,48,0,1,Progen3_3b,ProGen3,0.4009574589380868
+family: ProGen3,48,0,2,Progen3_339m,ProGen3,0.41789246713684153
+family: ProGen3,48,0,3,Progen3_1b,ProGen3,0.4224090102601814
+family: ProGen3,48,0,4,Progen3_112m,ProGen3,0.4246972685698944
+family: ProGen3,48,0,5,Progen3_762m,ProGen3,0.4262673137309363
+family: ProGen3,48,1,1,Progen3_3b,ProGen3,0.39857719723739143
+family: ProGen3,48,1,2,Progen3_339m,ProGen3,0.412379340652279
+family: ProGen3,48,1,3,Progen3_1b,ProGen3,0.4164156326227679
+family: ProGen3,48,1,4,Progen3_762m,ProGen3,0.41714865792130085
+family: ProGen3,48,1,5,Progen3_219m,ProGen3,0.4176271604201789
+family: ProGen3,48,2,1,Progen3_3b,ProGen3,0.40500027747251777
+family: ProGen3,48,2,2,Progen3_339m,ProGen3,0.42468007443351113
+family: ProGen3,48,2,3,Progen3_1b,ProGen3,0.4283432942368432
+family: ProGen3,48,2,4,Progen3_219m,ProGen3,0.42966496139313964
+family: ProGen3,48,2,5,Progen3_762m,ProGen3,0.4306577284398945
+family: ProGen3,48,3,1,Progen3_3b,ProGen3,0.40734024619615955
+family: ProGen3,48,3,2,Progen3_339m,ProGen3,0.42371822605558745
+family: ProGen3,48,3,3,Progen3_1b,ProGen3,0.42890285823877045
+family: ProGen3,48,3,4,Progen3_762m,ProGen3,0.43016883076106927
+family: ProGen3,48,3,5,Progen3_112m,ProGen3,0.4317882955579462
+family: ProGen3,48,4,1,Progen3_3b,ProGen3,0.3956000409745771
+family: ProGen3,48,4,2,Progen3_339m,ProGen3,0.4143441221779552
+family: ProGen3,48,4,3,Progen3_1b,ProGen3,0.4181050718633541
+family: ProGen3,48,4,4,Progen3_112m,ProGen3,0.4214738641191182
+family: ProGen3,48,4,5,Progen3_762m,ProGen3,0.4228927748460284
+family: xTrimoPGLM,48,0,1,xTrimoPGLM-3B-MLM,xTrimoPGLM,0.4217976475046415
+family: xTrimoPGLM,48,0,2,xTrimoPGLM-1B-CLM,xTrimoPGLM,0.44324189821989685
+family: xTrimoPGLM,48,0,3,xTrimoPGLM-100B-int4,xTrimoPGLM,0.4558266792591618
+family: xTrimoPGLM,48,0,4,xTrimoPGLM-1B-MLM,xTrimoPGLM,0.4656114653571483
+family: xTrimoPGLM,48,0,5,xTrimoPGLM-10B-MLM,xTrimoPGLM,0.4696213527492561
+family: xTrimoPGLM,48,1,1,xTrimoPGLM-3B-MLM,xTrimoPGLM,0.4072857388324914
+family: xTrimoPGLM,48,1,2,xTrimoPGLM-1B-CLM,xTrimoPGLM,0.43240868876866617
+family: xTrimoPGLM,48,1,3,xTrimoPGLM-100B-int4,xTrimoPGLM,0.4517084317758334
+family: xTrimoPGLM,48,1,4,xTrimoPGLM-1B-MLM,xTrimoPGLM,0.46054850050176627
+family: xTrimoPGLM,48,1,5,xTrimoPGLM-10B-MLM,xTrimoPGLM,0.46330485160972723
+family: xTrimoPGLM,48,2,1,xTrimoPGLM-3B-MLM,xTrimoPGLM,0.4153113633593556
+family: xTrimoPGLM,48,2,2,xTrimoPGLM-1B-CLM,xTrimoPGLM,0.43879459879750166
+family: xTrimoPGLM,48,2,3,xTrimoPGLM-100B-int4,xTrimoPGLM,0.459167281038724
+family: xTrimoPGLM,48,2,4,xTrimoPGLM-1B-MLM,xTrimoPGLM,0.4685307020086292
+family: xTrimoPGLM,48,2,5,xTrimoPGLM-10B-MLM,xTrimoPGLM,0.47215166730597463
+family: xTrimoPGLM,48,3,1,xTrimoPGLM-10B-MLM,xTrimoPGLM,0.42600310607148933
+family: xTrimoPGLM,48,3,2,xTrimoPGLM-1B-CLM,xTrimoPGLM,0.4455161299667276
+family: xTrimoPGLM,48,3,3,xTrimoPGLM-100B-int4,xTrimoPGLM,0.46222636695360825
+family: xTrimoPGLM,48,3,4,xTrimoPGLM-3B-MLM,xTrimoPGLM,0.4719791806840595
+family: xTrimoPGLM,48,3,5,xTrimoPGLM-1B-MLM,xTrimoPGLM,0.4773195868390861
+family: xTrimoPGLM,48,4,1,xTrimoPGLM-3B-MLM,xTrimoPGLM,0.41827372962817294
+family: xTrimoPGLM,48,4,2,xTrimoPGLM-100B-int4,xTrimoPGLM,0.43976332285229436
+family: xTrimoPGLM,48,4,3,xTrimoPGLM-1B-MLM,xTrimoPGLM,0.4563476203662453
+family: xTrimoPGLM,48,4,4,xTrimoPGLM-1B-CLM,xTrimoPGLM,0.4659968148152101
+family: xTrimoPGLM,48,4,5,xTrimoPGLM-10B-MLM,xTrimoPGLM,0.46963350540583687
+family: ProtSSN,48,0,1,ProtSSN_ensemble,ProtSSN,0.4692537404716926
+family: ProtSSN,48,0,2,ProtSSN_k20_h512,ProtSSN,0.4689777812339518
+family: ProtSSN,48,0,3,ProtSSN_k30_h1280,ProtSSN,0.47126872741268755
+family: ProtSSN,48,0,4,ProtSSN_k20_h1280,ProtSSN,0.4720465957038093
+family: ProtSSN,48,0,5,ProtSSN_k20_h768,ProtSSN,0.47237945334738485
+family: ProtSSN,48,1,1,ProtSSN_ensemble,ProtSSN,0.4588823128238676
+family: ProtSSN,48,1,2,ProtSSN_k20_h512,ProtSSN,0.4588308906936711
+family: ProtSSN,48,1,3,ProtSSN_k30_h1280,ProtSSN,0.4614350936517357
+family: ProtSSN,48,1,4,ProtSSN_k20_h1280,ProtSSN,0.46250731361968334
+family: ProtSSN,48,1,5,ProtSSN_k20_h768,ProtSSN,0.46263640105411746
+family: ProtSSN,48,2,1,ProtSSN_ensemble,ProtSSN,0.4638920815214248
+family: ProtSSN,48,2,2,ProtSSN_k30_h1280,ProtSSN,0.46398675276558754
+family: ProtSSN,48,2,3,ProtSSN_k20_h512,ProtSSN,0.4664690179718925
+family: ProtSSN,48,2,4,ProtSSN_k20_h1280,ProtSSN,0.4672576514958173
+family: ProtSSN,48,2,5,ProtSSN_k10_h512,ProtSSN,0.4676015400865246
+family: ProtSSN,48,3,1,ProtSSN_ensemble,ProtSSN,0.4732565247784371
+family: ProtSSN,48,3,2,ProtSSN_k20_h1280,ProtSSN,0.47281645029951674
+family: ProtSSN,48,3,3,ProtSSN_k30_h1280,ProtSSN,0.47495836264170266
+family: ProtSSN,48,3,4,ProtSSN_k20_h512,ProtSSN,0.47607739484821393
+family: ProtSSN,48,3,5,ProtSSN_k10_h512,ProtSSN,0.47672294724310305
+family: ProtSSN,48,4,1,ProtSSN_ensemble,ProtSSN,0.4669944132332326
+family: ProtSSN,48,4,2,ProtSSN_k30_h1280,ProtSSN,0.46756355545629447
+family: ProtSSN,48,4,3,ProtSSN_k20_h512,ProtSSN,0.4693866375011741
+family: ProtSSN,48,4,4,ProtSSN_k20_h1280,ProtSSN,0.46970079386087027
+family: ProtSSN,48,4,5,ProtSSN_k10_h512,ProtSSN,0.47022822021356314
+family: ProSST,48,0,1,ProSST-2048,ProSST,0.5104353044747163
+family: ProSST,48,0,2,ProSST-4096,ProSST,0.545836758898653
+family: ProSST,48,0,3,ProSST-1024,ProSST,0.5497248594995893
+family: ProSST,48,0,4,ProSST-128,ProSST,0.5496014833710012
+family: ProSST,48,0,5,ProSST-20,ProSST,0.5489185158659118
+family: ProSST,48,1,1,ProSST-2048,ProSST,0.5167688829815568
+family: ProSST,48,1,2,ProSST-4096,ProSST,0.5474181992922934
+family: ProSST,48,1,3,ProSST-1024,ProSST,0.5529582390885432
+family: ProSST,48,1,4,ProSST-128,ProSST,0.5534191187082218
+family: ProSST,48,1,5,ProSST-20,ProSST,0.5524803209210685
+family: ProSST,48,2,1,ProSST-2048,ProSST,0.5144350384119202
+family: ProSST,48,2,2,ProSST-4096,ProSST,0.5472417293317707
+family: ProSST,48,2,3,ProSST-1024,ProSST,0.5515216459542136
+family: ProSST,48,2,4,ProSST-128,ProSST,0.5511058227489979
+family: ProSST,48,2,5,ProSST-20,ProSST,0.5495064602949942
+family: ProSST,48,3,1,ProSST-2048,ProSST,0.5135979553136317
+family: ProSST,48,3,2,ProSST-4096,ProSST,0.5438569211284879
+family: ProSST,48,3,3,ProSST-1024,ProSST,0.5477062289117737
+family: ProSST,48,3,4,ProSST-128,ProSST,0.5475049678265136
+family: ProSST,48,3,5,ProSST-20,ProSST,0.5463364143564141
+family: ProSST,48,4,1,ProSST-2048,ProSST,0.5151090167880897
+family: ProSST,48,4,2,ProSST-4096,ProSST,0.5478283329207334
+family: ProSST,48,4,3,ProSST-1024,ProSST,0.5514294530242282
+family: ProSST,48,4,4,ProSST-128,ProSST,0.5507809900944751
+family: ProSST,48,4,5,ProSST-20,ProSST,0.5494245064739298
+(d) best-in-big-family + 4 nearest,48,0,1,ProSST-2048,ProSST,0.5185153879796779
+(d) best-in-big-family + 4 nearest,48,0,2,ProSST-4096,ProSST,0.5108749724530961
+(d) best-in-big-family + 4 nearest,48,0,3,ProSST-1024,ProSST,0.4997184158975035
+(d) best-in-big-family + 4 nearest,48,0,4,ProSST-512,ProSST,0.4887920714595945
+(d) best-in-big-family + 4 nearest,48,0,5,ProSST-128,ProSST,0.48258264026368636
+(d) best-in-big-family + 4 nearest,48,1,1,ProSST-2048,ProSST,0.5247131512175042
+(d) best-in-big-family + 4 nearest,48,1,2,ProSST-4096,ProSST,0.5151936286984639
+(d) best-in-big-family + 4 nearest,48,1,3,ProSST-1024,ProSST,0.5100998019345867
+(d) best-in-big-family + 4 nearest,48,1,4,ProSST-512,ProSST,0.4943587253511957
+(d) best-in-big-family + 4 nearest,48,1,5,ProSST-128,ProSST,0.4907127989438884
+(d) best-in-big-family + 4 nearest,48,2,1,ProSST-2048,ProSST,0.5209050530496261
+(d) best-in-big-family + 4 nearest,48,2,2,ProSST-4096,ProSST,0.5122355859942174
+(d) best-in-big-family + 4 nearest,48,2,3,ProSST-1024,ProSST,0.5042913178621041
+(d) best-in-big-family + 4 nearest,48,2,4,ProSST-512,ProSST,0.4864772832715695
+(d) best-in-big-family + 4 nearest,48,2,5,ProSST-128,ProSST,0.482892566725618
+(d) best-in-big-family + 4 nearest,48,3,1,ProSST-2048,ProSST,0.5210549971546985
+(d) best-in-big-family + 4 nearest,48,3,2,ProSST-4096,ProSST,0.5065954127238418
+(d) best-in-big-family + 4 nearest,48,3,3,ProSST-1024,ProSST,0.4974564389213017
+(d) best-in-big-family + 4 nearest,48,3,4,ProSST-512,ProSST,0.4830048727352777
+(d) best-in-big-family + 4 nearest,48,3,5,ProSST-128,ProSST,0.47999981160685623
+(d) best-in-big-family + 4 nearest,48,4,1,ProSST-2048,ProSST,0.5222927741331662
+(d) best-in-big-family + 4 nearest,48,4,2,ProSST-4096,ProSST,0.510669516276449
+(d) best-in-big-family + 4 nearest,48,4,3,ProSST-1024,ProSST,0.5004248381565713
+(d) best-in-big-family + 4 nearest,48,4,4,ProSST-512,ProSST,0.48452288553881534
+(d) best-in-big-family + 4 nearest,48,4,5,ProSST-128,ProSST,0.48117501414607305

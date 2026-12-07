@@ -1,0 +1,4 @@
+rule,script25,script13,abs_diff,pass_0.002
+"B0 (a) best single, training folds",0.5348570042215796,0.5348570042215796,0.0,True
+spectral (c),0.5266590025920725,0.5266590025920725,0.0,True
+family-aware (d),0.5288374414582903,0.5288374414582903,0.0,True

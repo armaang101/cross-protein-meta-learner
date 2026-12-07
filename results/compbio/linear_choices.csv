@@ -1,0 +1,11 @@
+fold,model,lambda,lambda_shift
+0,plain,10.0,inf
+0,with floppy,10.0,10.0
+1,plain,10.0,inf
+1,with floppy,10.0,inf
+2,plain,10.0,inf
+2,with floppy,10.0,inf
+3,plain,10.0,inf
+3,with floppy,10.0,inf
+4,plain,10.0,inf
+4,with floppy,10.0,10.0

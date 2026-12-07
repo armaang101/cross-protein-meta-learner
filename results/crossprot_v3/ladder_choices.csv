@@ -1,0 +1,66 @@
+split,method,lg,lt,inner,cfg,stage,fixed
+uniprot_fold0,A2|a ESM-2 (6 sizes),1.0,10.0,0.4659798239071085,,,
+uniprot_fold0,A2|b all sequence-only PLMs,10.0,10.0,0.5399881405541722,,,
+uniprot_fold0,A2|c b + MSA-based,10.0,10.0,0.5506443664446169,,,
+uniprot_fold0,A2|d c + structure-aware / inverse folding,31.622776601683793,10.0,0.6059543471754814,,,
+uniprot_fold0,A2|e all 95,31.622776601683793,10.0,0.6066702892887578,,,
+uniprot_fold0,A3|a ESM-2 (6 sizes),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold0,A3|b all sequence-only PLMs,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold0,A3|c b + MSA-based,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold0,A3|d c + structure-aware / inverse folding,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold0,A3abl|scores only (z + rho_hat),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold0,A3abl|scores + meta,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold0,A3abl|scores + variant,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold0,A3abl|variant + meta only (no model scores),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold1,A2|a ESM-2 (6 sizes),0.01,10.0,0.4655382153159768,,,
+uniprot_fold1,A2|b all sequence-only PLMs,10.0,10.0,0.537695631460494,,,
+uniprot_fold1,A2|c b + MSA-based,31.622776601683793,10.0,0.5494289491896871,,,
+uniprot_fold1,A2|d c + structure-aware / inverse folding,10.0,10.0,0.6100760179328061,,,
+uniprot_fold1,A2|e all 95,31.622776601683793,10.0,0.6114281518344257,,,
+uniprot_fold1,A3|a ESM-2 (6 sizes),,,,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",300.0,True
+uniprot_fold1,A3|b all sequence-only PLMs,,,,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",300.0,True
+uniprot_fold1,A3|c b + MSA-based,,,,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",300.0,True
+uniprot_fold1,A3|d c + structure-aware / inverse folding,,,,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",300.0,True
+uniprot_fold1,A3abl|scores only (z + rho_hat),,,,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",300.0,True
+uniprot_fold1,A3abl|scores + meta,,,,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",300.0,True
+uniprot_fold1,A3abl|scores + variant,,,,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",300.0,True
+uniprot_fold1,A3abl|variant + meta only (no model scores),,,,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",300.0,True
+uniprot_fold2,A2|a ESM-2 (6 sizes),0.31622776601683794,10.0,0.47279145182306126,,,
+uniprot_fold2,A2|b all sequence-only PLMs,3.1622776601683795,10.0,0.5481743091660899,,,
+uniprot_fold2,A2|c b + MSA-based,10.0,10.0,0.560456980356321,,,
+uniprot_fold2,A2|d c + structure-aware / inverse folding,10.0,10.0,0.6147499428619632,,,
+uniprot_fold2,A2|e all 95,10.0,10.0,0.6166365404343184,,,
+uniprot_fold2,A3|a ESM-2 (6 sizes),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold2,A3|b all sequence-only PLMs,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold2,A3|c b + MSA-based,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold2,A3|d c + structure-aware / inverse folding,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold2,A3abl|scores only (z + rho_hat),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold2,A3abl|scores + meta,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold2,A3abl|scores + variant,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold2,A3abl|variant + meta only (no model scores),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold3,A2|a ESM-2 (6 sizes),0.31622776601683794,100.0,0.4705378375744432,,,
+uniprot_fold3,A2|b all sequence-only PLMs,3.1622776601683795,10.0,0.5482366224962338,,,
+uniprot_fold3,A2|c b + MSA-based,10.0,10.0,0.5580766285119062,,,
+uniprot_fold3,A2|d c + structure-aware / inverse folding,10.0,10.0,0.6134921948285926,,,
+uniprot_fold3,A2|e all 95,10.0,10.0,0.6144366274013172,,,
+uniprot_fold3,A3|a ESM-2 (6 sizes),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold3,A3|b all sequence-only PLMs,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold3,A3|c b + MSA-based,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold3,A3|d c + structure-aware / inverse folding,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold3,A3abl|scores only (z + rho_hat),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold3,A3abl|scores + meta,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold3,A3abl|scores + variant,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold3,A3abl|variant + meta only (no model scores),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,True
+uniprot_fold4,A2|a ESM-2 (6 sizes),1.0,10.0,0.47206321639928944,,,
+uniprot_fold4,A2|b all sequence-only PLMs,31.622776601683793,10.0,0.5458677523449834,,,
+uniprot_fold4,A2|c b + MSA-based,31.622776601683793,10.0,0.5579565126379655,,,
+uniprot_fold4,A2|d c + structure-aware / inverse folding,31.622776601683793,10.0,0.6119892376289902,,,
+uniprot_fold4,A2|e all 95,31.622776601683793,10.0,0.6131089038822494,,,
+uniprot_fold4,A3|a ESM-2 (6 sizes),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold4,A3|b all sequence-only PLMs,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold4,A3|c b + MSA-based,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold4,A3|d c + structure-aware / inverse folding,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold4,A3abl|scores only (z + rho_hat),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold4,A3abl|scores + meta,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold4,A3abl|scores + variant,,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True
+uniprot_fold4,A3abl|variant + meta only (no model scores),,,,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,True

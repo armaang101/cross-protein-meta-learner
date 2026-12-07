@@ -1,0 +1,6 @@
+contrast,diff
+c + VenusREM only - c (as before),"+0.0266 [+0.0204, +0.0334]"
+d minus VenusREM - c (as before),"+0.0547 [+0.0456, +0.0642]"
+d (v3) - c + VenusREM only,"+0.0281 [+0.0228, +0.0336]"
+d (v3) - d minus VenusREM,"-0.0000 [-0.0002, +0.0002]"
+"e (v3, = v2 A2) - e minus VenusREM","+0.0002 [-0.0002, +0.0005]"

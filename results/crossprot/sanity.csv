@@ -1,0 +1,9 @@
+check,value,reference
+v2 folds: proteins spanning >1 fold,21,must be 0 -> re-split
+new folds: proteins spanning >1 fold,0,0
+new folds: assays per fold,44;43;43;43;43,
+new folds: proteins per fold,38;37;37;37;37,
+B0 model per new fold,VenusREM;VenusREM;VenusREM;VenusREM;VenusREM,VenusREM
+B0 held-out mean (new folds),0.5349,0.5349
+plain average mean,0.522,0.522
+assays with any unparsed variant feature,0,

@@ -1,0 +1,83 @@
+                                   model          term    coef      lo      hi  boot_frac_gt_0     R2
+                               g ~ viral     intercept -0.0267 -0.0394 -0.0130          0.0000 0.0930
+                               g ~ viral         viral  0.0940  0.0448  0.1489          1.0000 0.0930
+                g ~ log10 Neff_L + viral     intercept  0.0003 -0.0193  0.0213          0.4995 0.1380
+                g ~ log10 Neff_L + viral  log10_Neff_L -0.0201 -0.0326 -0.0090          0.0000 0.1380
+                g ~ log10 Neff_L + viral         viral  0.0918  0.0450  0.1445          1.0000 0.1380
+g ~ log10 Neff_L + viral + log10 seq_len     intercept  0.0273 -0.0739  0.1331          0.7105 0.1392
+g ~ log10 Neff_L + viral + log10 seq_len  log10_Neff_L -0.0228 -0.0393 -0.0068          0.0020 0.1392
+g ~ log10 Neff_L + viral + log10 seq_len         viral  0.0946  0.0453  0.1513          1.0000 0.1392
+g ~ log10 Neff_L + viral + log10 seq_len log10_seq_len -0.0102 -0.0491  0.0251          0.2925 0.1392
+                                                  group  n_assays Neff_L_range  median_Neff_L  mean_g      lo      hi bin_counts_nonviral  boot_frac_gt_0
+                                                  viral      31.0 0.26-9091.45          16.01  0.0673  0.0223  0.1205                 NaN             NaN
+                   non-viral, Neff_L within viral range     176.0 0.26-5215.65          41.25 -0.0291 -0.0431 -0.0148                 NaN             NaN
+non-viral in range, reweighted to viral depth quartiles     176.0                         NaN -0.0234 -0.0368 -0.0096    [29, 31, 52, 64]             NaN
+                       difference viral - range-matched       NaN          NaN            NaN  0.0965  0.0504  0.1503                 NaN             1.0
+                          difference viral - reweighted       NaN          NaN            NaN  0.0908  0.0425  0.1458                 NaN             1.0
+                                            0                                    1            2              3
+rule                      optimum (in-sample)  Q1 boundary (15B if Neff_L <= 2.15)  always 650M     always 15B
+threshold_Neff_L                      25.4394                               2.4316          0.0            inf
+thr_lo                                 1.6263                                  NaN          NaN            NaN
+thr_hi                                56.6349                                  NaN          NaN            NaN
+n_assays_15B                               94                                   55            0            216
+mean_spearman                          0.4477                               0.4474       0.4388         0.4256
+lo                                     0.4237                               0.4234       0.4127         0.4024
+hi                                     0.4727                               0.4724       0.4659          0.449
+diff_vs_650M                           0.0089                               0.0085          0.0        -0.0132
+d650_lo                               -0.0014                               0.0008          0.0        -0.0269
+d650_hi                                0.0201                               0.0176          0.0         0.0007
+diff_vs_15B                             0.022                               0.0217       0.0132            0.0
+d15_lo                                 0.0133                               0.0102      -0.0007            0.0
+d15_hi                                 0.0316                               0.0327       0.0269            0.0
+mean_params                   6894907407.4074                      4303935185.1852  650000000.0  15000000000.0
+boot_frac_thr_le_Q1_edge               0.2515                                  NaN          NaN            NaN
+boot_median_thr                        15.965                                  NaN          NaN            NaN
+                                0
+rule           held-out threshold
+mean_spearman              0.4442
+lo                         0.4197
+hi                         0.4698
+diff_vs_650M               0.0054
+d650_lo                   -0.0033
+d650_hi                    0.0152
+diff_vs_15B                0.0186
+d15_lo                     0.0078
+d15_hi                     0.0291
+n_assays_15B                   76
+mean_params       5699074074.0741
+ fold  n_test  threshold_Neff_L  train_mean_spearman  n_test_15B
+    0      44            25.685                0.449          21
+    1      43            25.439                0.443          21
+    2      43             2.432                0.450           7
+    3      43             1.720                0.456           8
+    4      43            25.439                0.442          19
+             group  n_assays                        size  mean_spearman      lo     hi  step_vs_prev  step_lo  step_hi  boot_frac_step_gt_0  share_best_8M  share_best_35M  share_best_150M  share_best_650M  share_best_3B  share_best_15B
+             Virus        31                          8M         0.0896  0.0342 0.1549           NaN      NaN      NaN                  NaN            NaN             NaN              NaN              NaN            NaN             NaN
+             Virus        31                         35M         0.1178  0.0531 0.1922        0.0282   0.0105   0.0496               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+             Virus        31                        150M         0.1563  0.0873 0.2328        0.0385   0.0140   0.0639               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+             Virus        31                        650M         0.2687  0.1903 0.3492        0.1124   0.0698   0.1595               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+             Virus        31                          3B         0.2995  0.2193 0.3744        0.0308  -0.0043   0.0718               0.9520            NaN             NaN              NaN              NaN            NaN             NaN
+             Virus        31                         15B         0.3360  0.2630 0.4077        0.0365   0.0128   0.0620               0.9995            NaN             NaN              NaN              NaN            NaN             NaN
+             Virus        31 best size (bootstrap share)            NaN     NaN    NaN           NaN      NaN      NaN                  NaN            0.0             0.0              0.0           0.0015         0.0005           0.998
+Q1 (lowest Neff/L)        55                          8M         0.1499  0.0996 0.2004           NaN      NaN      NaN                  NaN            NaN             NaN              NaN              NaN            NaN             NaN
+Q1 (lowest Neff/L)        55                         35M         0.1905  0.1330 0.2447        0.0406   0.0244   0.0599               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+Q1 (lowest Neff/L)        55                        150M         0.2882  0.2295 0.3466        0.0977   0.0581   0.1409               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+Q1 (lowest Neff/L)        55                        650M         0.3210  0.2630 0.3793        0.0327   0.0132   0.0541               0.9995            NaN             NaN              NaN              NaN            NaN             NaN
+Q1 (lowest Neff/L)        55                          3B         0.3351  0.2817 0.3891        0.0141  -0.0067   0.0370               0.9045            NaN             NaN              NaN              NaN            NaN             NaN
+Q1 (lowest Neff/L)        55                         15B         0.3545  0.3046 0.4034        0.0194   0.0021   0.0384               0.9870            NaN             NaN              NaN              NaN            NaN             NaN
+Q1 (lowest Neff/L)        55 best size (bootstrap share)            NaN     NaN    NaN           NaN      NaN      NaN                  NaN            0.0             0.0              0.0           0.0170         0.0090           0.974
+      Virus and Q1        12                          8M         0.0079 -0.0319 0.0623           NaN      NaN      NaN                  NaN            NaN             NaN              NaN              NaN            NaN             NaN
+      Virus and Q1        12                         35M         0.0219 -0.0156 0.0789        0.0140   0.0045   0.0239               0.9985            NaN             NaN              NaN              NaN            NaN             NaN
+      Virus and Q1        12                        150M         0.0564  0.0160 0.1008        0.0345  -0.0051   0.0815               0.9490            NaN             NaN              NaN              NaN            NaN             NaN
+      Virus and Q1        12                        650M         0.1411  0.0723 0.2148        0.0847   0.0375   0.1371               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+      Virus and Q1        12                          3B         0.2017  0.1024 0.3016        0.0606   0.0036   0.1295               0.9800            NaN             NaN              NaN              NaN            NaN             NaN
+      Virus and Q1        12                         15B         0.2748  0.1714 0.3746        0.0731   0.0320   0.1250               0.9995            NaN             NaN              NaN              NaN            NaN             NaN
+      Virus and Q1        12 best size (bootstrap share)            NaN     NaN    NaN           NaN      NaN      NaN                  NaN            0.0             0.0              0.0           0.0020         0.0000           0.998
+               all       216                          8M         0.2053  0.1776 0.2319           NaN      NaN      NaN                  NaN            NaN             NaN              NaN              NaN            NaN             NaN
+               all       216                         35M         0.3192  0.2893 0.3500        0.1140   0.0940   0.1372               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+               all       216                        150M         0.4012  0.3727 0.4287        0.0819   0.0646   0.0996               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+               all       216                        650M         0.4388  0.4136 0.4654        0.0377   0.0261   0.0504               1.0000            NaN             NaN              NaN              NaN            NaN             NaN
+               all       216                          3B         0.4330  0.4087 0.4575       -0.0058  -0.0159   0.0041               0.1235            NaN             NaN              NaN              NaN            NaN             NaN
+               all       216                         15B         0.4256  0.4031 0.4484       -0.0074  -0.0167   0.0014               0.0465            NaN             NaN              NaN              NaN            NaN             NaN
+               all       216 best size (bootstrap share)            NaN     NaN    NaN           NaN      NaN      NaN                  NaN            0.0             0.0              0.0           0.8695         0.1155           0.015
+done

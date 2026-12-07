@@ -1,0 +1,8 @@
+HEADLINE (from inner CV): A3
+greedy orders fold 0 done (166s): first 5 = ['VenusREM', 'S3F_MSA', 'ProSST-4096', 'CARP_600K', 'ESM-IF1']; families: ['ProSST', 'MSA alignment-based', 'ESM-2']
+greedy orders fold 1 done (166s): first 5 = ['VenusREM', 'ESCOTT', 'ProSST-4096', 'ESM-IF1', 'ESM2_8M']; families: ['ProSST', 'MSA alignment-based', 'ESM-2']
+greedy orders fold 2 done (166s): first 5 = ['VenusREM', 'ESCOTT', 'ProSST-4096', 'ESM-IF1', 'CARP_600K']; families: ['ProSST', 'MSA alignment-based', 'ESM-2']
+greedy orders fold 3 done (166s): first 5 = ['VenusREM', 'ESCOTT', 'ProSST-4096', 'ESM-IF1', 'ESM2_8M']; families: ['ProSST', 'MSA alignment-based', 'ESM-2']
+greedy orders fold 4 done (166s): first 5 = ['VenusREM', 'S3F_MSA', 'ProSST-1024', 'CARP_600K', 'ESM-IF1']; families: ['ProSST', 'MSA alignment-based', 'ESM-2']
+weights built: 353 columns (169s)
+test done (596s)

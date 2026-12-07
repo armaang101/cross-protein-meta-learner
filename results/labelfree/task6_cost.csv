@@ -1,0 +1,11 @@
+rule,models_run_per_protein_mean,models_run_min,models_run_max
+(a) best single model (chosen on training folds),1.0,1.0,1.0
+(b) plain average of all models,95.0,95.0,95.0
+(c) spectral weights (label-free),95.0,95.0,95.0
+(d) family-aware spectral (label-free),95.0,95.0,95.0
+"(f) top-k of (c), k on training folds",20.0,20.0,20.0
+"(f) top-k families of (d), k on training folds",82.20833333333333,73.0,90.0
+"(e) oracle weights [USES LABELS, upper bound]",95.0,95.0,95.0
+project: 650M + w*ProGen2-xlarge (results/gated),2.0,2.0,2.0
+project: 650M + 15B + ProGen2-xlarge (results/gated),3.0,3.0,3.0
+official best single model: AIDO Protein-RAG (16B),1.0,1.0,1.0

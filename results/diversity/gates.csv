@@ -1,0 +1,4 @@
+gate,passed,key
+G9,False,"rho5 0.5951 vs rho95-0.015 0.6087; rho5-B0 +0.0615 [+0.0536, +0.0701]"
+G10,True,"(a) - best single family (per fold: ProSST;ProSST;ProSST;ProSST;ProSST) +0.0452 [+0.0342, +0.0565]"
+G11,True,"blocked B2 - B0 +0.0464 [+0.0373, +0.0562] on 212 assays"

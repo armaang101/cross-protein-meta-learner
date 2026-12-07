@@ -1,0 +1,108 @@
+                                      scope                 assays method                    mean           uniprot_v2_cv minus_B0_uniprot_clustered   minus_B0_study_clustered                v2_minus_B0    B0_model
+                   study-held-out 5-fold CV                all 216     B0 0.5131 [0.4922, 0.5345] 0.5349 [0.5137, 0.5577]                        NaN                        NaN                        NaN         NaN
+                   study-held-out 5-fold CV                all 216     A1 0.5882 [0.5665, 0.6099] 0.5989 [0.5767, 0.6212] +0.0751 [+0.0653, +0.0850] +0.0751 [+0.0589, +0.0857] +0.0640 [+0.0549, +0.0732]         NaN
+                   study-held-out 5-fold CV                all 216     A2 0.5911 [0.5698, 0.6127] 0.6136 [0.5909, 0.6359] +0.0780 [+0.0676, +0.0885] +0.0780 [+0.0631, +0.0877] +0.0788 [+0.0687, +0.0890]         NaN
+                   study-held-out 5-fold CV                all 216     A3 0.5956 [0.5744, 0.6168] 0.6266 [0.6026, 0.6502] +0.0824 [+0.0727, +0.0925] +0.0824 [+0.0683, +0.0917] +0.0917 [+0.0806, +0.1033]         NaN
+                   study-held-out 5-fold CV          Activity (43)     A1                  0.5705                     NaN +0.0663 [+0.0474, +0.0874] +0.0663 [+0.0439, +0.0880] +0.0683 [+0.0488, +0.0900]         NaN
+                   study-held-out 5-fold CV          Activity (43)     A2                  0.5751                     NaN +0.0708 [+0.0524, +0.0905] +0.0708 [+0.0496, +0.0908] +0.0754 [+0.0557, +0.0958]         NaN
+                   study-held-out 5-fold CV          Activity (43)     A3                  0.5759                     NaN +0.0716 [+0.0530, +0.0919] +0.0716 [+0.0497, +0.0930] +0.0732 [+0.0522, +0.0965]         NaN
+                   study-held-out 5-fold CV           Binding (12)     A1                  0.4827                     NaN +0.0490 [+0.0098, +0.0818] +0.0490 [+0.0098, +0.0818] +0.0452 [+0.0023, +0.0787]         NaN
+                   study-held-out 5-fold CV           Binding (12)     A2                  0.4612                     NaN +0.0276 [-0.0010, +0.0513] +0.0276 [-0.0010, +0.0513] +0.0280 [-0.0071, +0.0545]         NaN
+                   study-held-out 5-fold CV           Binding (12)     A3                  0.4812                     NaN +0.0475 [+0.0028, +0.0926] +0.0475 [+0.0028, +0.0926] +0.0461 [+0.0095, +0.0822]         NaN
+                   study-held-out 5-fold CV        Expression (18)     A1                  0.5823                     NaN +0.0495 [+0.0315, +0.0670] +0.0495 [+0.0316, +0.0686] +0.0479 [+0.0289, +0.0654]         NaN
+                   study-held-out 5-fold CV        Expression (18)     A2                  0.5835                     NaN +0.0506 [+0.0311, +0.0686] +0.0506 [+0.0314, +0.0693] +0.0531 [+0.0328, +0.0710]         NaN
+                   study-held-out 5-fold CV        Expression (18)     A3                  0.5880                     NaN +0.0552 [+0.0373, +0.0703] +0.0552 [+0.0375, +0.0705] +0.0486 [+0.0310, +0.0638]         NaN
+                   study-held-out 5-fold CV OrganismalFitness (77)     A1                  0.5424                     NaN +0.0732 [+0.0558, +0.0898] +0.0732 [+0.0541, +0.0904] +0.0754 [+0.0585, +0.0914]         NaN
+                   study-held-out 5-fold CV OrganismalFitness (77)     A2                  0.5548                     NaN +0.0855 [+0.0659, +0.1047] +0.0855 [+0.0640, +0.1056] +0.0870 [+0.0680, +0.1054]         NaN
+                   study-held-out 5-fold CV OrganismalFitness (77)     A3                  0.5597                     NaN +0.0905 [+0.0734, +0.1071] +0.0905 [+0.0706, +0.1085] +0.0934 [+0.0745, +0.1126]         NaN
+                   study-held-out 5-fold CV         Stability (66)     A1                  0.6741                     NaN +0.0949 [+0.0797, +0.1115] +0.0949 [+0.0604, +0.2383] +0.0559 [+0.0438, +0.0690]         NaN
+                   study-held-out 5-fold CV         Stability (66)     A2                  0.6696                     NaN +0.0904 [+0.0749, +0.1074] +0.0904 [-0.0337, +0.2550] +0.0876 [+0.0720, +0.1054]         NaN
+                   study-held-out 5-fold CV         Stability (66)     A3                  0.6730                     NaN +0.0938 [+0.0780, +0.1102] +0.0938 [+0.0096, +0.2203] +0.1218 [+0.1053, +0.1400]         NaN
+train without Tsuboyama, test its 64 assays          all test (64)     B0 0.5853 [0.5512, 0.6170]                     NaN                        NaN                        NaN                        NaN     S3F_MSA
+train without Tsuboyama, test its 64 assays          all test (64)     A1 0.6785 [0.6501, 0.7062]                     NaN +0.0932 [+0.0784, +0.1096]                        NaN                        NaN     S3F_MSA
+train without Tsuboyama, test its 64 assays          all test (64)     A2 0.6751 [0.6465, 0.7031]                     NaN +0.0897 [+0.0749, +0.1065]                        NaN                        NaN     S3F_MSA
+train without Tsuboyama, test its 64 assays          all test (64)     A3 0.6785 [0.6502, 0.7061]                     NaN +0.0932 [+0.0770, +0.1101]                        NaN                        NaN     S3F_MSA
+train only on Tsuboyama, test the other 152         all test (152)     B0 0.4628 [0.4358, 0.4910]                     NaN                        NaN                        NaN                        NaN ProSST-2048
+train only on Tsuboyama, test the other 152         all test (152)     A1 0.4792 [0.4473, 0.5100]                     NaN +0.0165 [+0.0012, +0.0318]                        NaN                        NaN ProSST-2048
+train only on Tsuboyama, test the other 152         all test (152)     A2 0.4855 [0.4539, 0.5165]                     NaN +0.0227 [+0.0078, +0.0379]                        NaN                        NaN ProSST-2048
+train only on Tsuboyama, test the other 152         all test (152)     A3 0.4479 [0.4198, 0.4748]                     NaN -0.0149 [-0.0311, +0.0020]                        NaN                        NaN ProSST-2048
+train only on Tsuboyama, test the other 152          Activity (43)     A1                  0.5080                     NaN +0.0218 [-0.0022, +0.0483]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152          Activity (43)     A2                  0.5176                     NaN +0.0314 [+0.0096, +0.0558]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152          Activity (43)     A3                  0.4676                     NaN -0.0186 [-0.0474, +0.0112]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152           Binding (12)     A1                  0.4360                     NaN +0.0118 [-0.0340, +0.0528]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152           Binding (12)     A2                  0.4372                     NaN +0.0131 [-0.0351, +0.0535]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152           Binding (12)     A3                  0.3965                     NaN -0.0277 [-0.0681, +0.0131]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152        Expression (18)     A1                  0.5619                     NaN +0.0317 [+0.0129, +0.0506]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152        Expression (18)     A2                  0.5679                     NaN +0.0377 [+0.0200, +0.0558]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152        Expression (18)     A3                  0.5138                     NaN -0.0165 [-0.0466, +0.0084]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152 OrganismalFitness (77)     A1                  0.4505                     NaN +0.0085 [-0.0163, +0.0303]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152 OrganismalFitness (77)     A2                  0.4557                     NaN +0.0138 [-0.0109, +0.0361]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152 OrganismalFitness (77)     A3                  0.4299                     NaN -0.0121 [-0.0375, +0.0110]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152          Stability (2)     A1                  0.4827                     NaN +0.0989 [-0.0690, +0.2669]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152          Stability (2)     A2                  0.4886                     NaN +0.1048 [-0.0548, +0.2645]                        NaN                        NaN         NaN
+train only on Tsuboyama, test the other 152          Stability (2)     A3                  0.4300                     NaN +0.0462 [-0.0869, +0.1793]                        NaN                        NaN         NaN 
+
+                  cv method              plain_mean      official_aggregate             plain_minus_B0          official_minus_B0
+    v2 UniProt folds     B0 0.5349 [0.5137, 0.5577] 0.5141 [0.4880, 0.5378]                        NaN                        NaN
+    v2 UniProt folds     A1 0.5989 [0.5767, 0.6212] 0.5730 [0.5439, 0.5998] +0.0640 [+0.0549, +0.0732] +0.0589 [+0.0480, +0.0693]
+    v2 UniProt folds     A2 0.6136 [0.5909, 0.6359] 0.5808 [0.5512, 0.6080] +0.0788 [+0.0687, +0.0890] +0.0667 [+0.0559, +0.0764]
+    v2 UniProt folds     A3 0.6266 [0.6026, 0.6502] 0.5915 [0.5642, 0.6173] +0.0917 [+0.0806, +0.1033] +0.0774 [+0.0667, +0.0888]
+study-held-out folds     B0 0.5131 [0.4922, 0.5345] 0.4999 [0.4747, 0.5238]                        NaN                        NaN
+study-held-out folds     A1 0.5882 [0.5665, 0.6099] 0.5669 [0.5381, 0.5933] +0.0751 [+0.0653, +0.0850] +0.0670 [+0.0560, +0.0773]
+study-held-out folds     A2 0.5911 [0.5698, 0.6127] 0.5654 [0.5368, 0.5919] +0.0780 [+0.0676, +0.0885] +0.0655 [+0.0552, +0.0752]
+study-held-out folds     A3 0.5956 [0.5744, 0.6168] 0.5722 [0.5433, 0.5993] +0.0824 [+0.0727, +0.0925] +0.0723 [+0.0603, +0.0851] 
+
+                                   rung  n_models  n_families                 A2_mean                A2_minus_B0                 A3_mean                A3_minus_B0
+                      a ESM-2 (6 sizes)         6           1 0.4688 [0.4416, 0.4950] -0.0660 [-0.0893, -0.0451] 0.5303 [0.5041, 0.5547] -0.0046 [-0.0201, +0.0111]
+               b all sequence-only PLMs        45          12 0.5465 [0.5238, 0.5689] +0.0116 [-0.0028, +0.0250] 0.5754 [0.5503, 0.6002] +0.0406 [+0.0256, +0.0548]
+                        c b + MSA-based        65          16 0.5576 [0.5353, 0.5804] +0.0228 [+0.0079, +0.0365] 0.5856 [0.5615, 0.6100] +0.0508 [+0.0360, +0.0653]
+d c + structure-aware / inverse folding        91          24 0.6123 [0.5898, 0.6346] +0.0775 [+0.0677, +0.0877] 0.6249 [0.6013, 0.6483] +0.0901 [+0.0792, +0.1009]
+                               e all 95        95          25 0.6136 [0.5909, 0.6359] +0.0788 [+0.0687, +0.0890] 0.6266 [0.6026, 0.6502] +0.0917 [+0.0806, +0.1033] 
+
+                             features  n_features                    mean                   minus_B0              minus_full_A3
+            scores only (z + rho_hat)         190 0.6120 [0.5896, 0.6344] +0.0771 [+0.0676, +0.0876] -0.0146 [-0.0194, -0.0101]
+                        scores + meta         194 0.6160 [0.5933, 0.6382] +0.0812 [+0.0716, +0.0914] -0.0105 [-0.0147, -0.0065]
+                     scores + variant         195 0.6217 [0.5981, 0.6448] +0.0869 [+0.0765, +0.0978] -0.0048 [-0.0074, -0.0025]
+variant + meta only (no model scores)           9 0.3595 [0.3356, 0.3824] -0.1753 [-0.1932, -0.1565] -0.2670 [-0.2821, -0.2516]
+                         full A3 (v2)         199 0.6266 [0.6026, 0.6502] +0.0917 [+0.0806, +0.1033]                            
+
+                     model                  family  rho_mean_spearman  mean_corr_with_VenusREM  A1_weight  A1_weight_min_fold  A1_weight_max_fold  negative_in_all_folds
+                 CARP_600K                    CARP             0.0926                   0.2639    -0.0346             -0.0365             -0.0317                   True
+                   ESM2_8M                   ESM-2             0.2053                   0.4611    -0.0276             -0.0300             -0.0240                   True
+          Site_Independent     MSA alignment-based             0.3694                   0.5738    -0.0187             -0.0207             -0.0168                   True
+         xTrimoPGLM-1B-MLM              xTrimoPGLM             0.3981                   0.6407    -0.0183             -0.0249             -0.0137                   True
+            SaProt_35M_AF2                  SaProt             0.4131                   0.7349    -0.0163             -0.0240             -0.0083                   True
+            Progen2_medium                 ProGen2             0.3926                   0.5988    -0.0144             -0.0192             -0.0109                   True
+              ESM1v_single                   ESM-1             0.3975                   0.6396    -0.0136             -0.0190             -0.0055                   True
+         ProtSSN_k10_h1280                 ProtSSN             0.4554                   0.7097    -0.0119             -0.0175             -0.0088                   True
+                    VESPAl                   VESPA             0.4228                   0.6472    -0.0102             -0.0134             -0.0059                   True
+                   Wavenet                 Wavenet             0.3901                   0.5902    -0.0099             -0.0128             -0.0052                   True
+            Unirep_evotune                  UniRep             0.3550                   0.5260    -0.0095             -0.0134             -0.0067                   True
+                     ESM1b                   ESM-1             0.4201                   0.6631    -0.0093             -0.0131             -0.0059                   True
+                    Unirep                  UniRep             0.1784                   0.3713    -0.0086             -0.0112             -0.0055                   True
+             Progen2_large                 ProGen2             0.3930                   0.5933    -0.0073             -0.0090             -0.0060                   True
+                    RITA_s                    RITA             0.3104                   0.5209    -0.0069             -0.0099             -0.0033                   True
+                    SiteRM     MSA alignment-based             0.4406                   0.6850    -0.0063             -0.0137              0.0001                  False
+         ProtSSN_k20_h1280                 ProtSSN             0.4660                   0.7200    -0.0061             -0.0088             -0.0045                   True
+              Progen3_112m                 ProGen3             0.2725                   0.4548    -0.0056             -0.0094             -0.0029                   True
+         xTrimoPGLM-7B-CLM              xTrimoPGLM             0.0876                   0.0713    -0.0053             -0.0062             -0.0046                   True
+Tranception_L_no_retrieval Tranception/TranceptEVE             0.3858                   0.5800    -0.0051             -0.0078              0.0001                  False
+                  ESM2_35M                   ESM-2             0.3192                   0.5995    -0.0047             -0.0080             -0.0026                   True
+    MSA_Transformer_single         MSA Transformer             0.4403                   0.6605    -0.0046             -0.0073             -0.0027                   True
+          ProtSSN_k10_h768                 ProtSSN             0.4481                   0.6896    -0.0046             -0.0078             -0.0011                   True
+            Progen2_xlarge                 ProGen2             0.4059                   0.5983    -0.0045             -0.0067             -0.0023                   True
+             Tranception_M Tranception/TranceptEVE             0.4424                   0.6871    -0.0043             -0.0068             -0.0003                   True
+                 ESM2_150M                   ESM-2             0.4012                   0.6910    -0.0038             -0.0075              0.0008                  False
+                       S2F                 S2F/S3F             0.4747                   0.7273    -0.0036             -0.0089              0.0016                  False
+               MULAN_small                   MULAN             0.3038                   0.5231    -0.0034             -0.0072              0.0001                  False
+Tranception_S_no_retrieval Tranception/TranceptEVE             0.3013                   0.5169    -0.0033             -0.0061              0.0008                  False
+             Tranception_S Tranception/TranceptEVE             0.4303                   0.6805    -0.0032             -0.0071              0.0010                  False
+                 ESMC-600M              ESM3/ESM-C             0.4347                   0.6765    -0.0031             -0.0087              0.0026                  False
+      xTrimoPGLM-100B-int4              xTrimoPGLM             0.3849                   0.5523    -0.0023             -0.0031             -0.0013                   True
+          ProtSSN_k20_h768                 ProtSSN             0.4653                   0.7207    -0.0022             -0.0044             -0.0012                   True
+          ProtSSN_ensemble                 ProtSSN             0.4731                   0.7320    -0.0021             -0.0031             -0.0011                   True
+          ProtSSN_k30_h512                 ProtSSN             0.4620                   0.7172    -0.0019             -0.0042             -0.0006                   True
+             TranceptEVE_L Tranception/TranceptEVE             0.4753                   0.6986    -0.0010             -0.0028              0.0020                  False
+              Progen2_base                 ProGen2             0.3897                   0.5830    -0.0007             -0.0031              0.0037                  False
+negative weights: 37/95; Pearson(weight, rho) = 0.491; Pearson(weight, corr with VenusREM) = 0.421
+report done

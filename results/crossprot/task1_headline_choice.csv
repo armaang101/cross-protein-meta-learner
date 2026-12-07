@@ -1,0 +1,4 @@
+method,mean_inner_cv_over_5_outer_folds,headline
+A1,0.5984757803178539,False
+A2,0.6124561025682137,False
+A3,0.6247324165015204,True

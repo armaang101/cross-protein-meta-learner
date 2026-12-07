@@ -1,0 +1,174 @@
+                           model                     term    coef      lo      hi  boot_frac_gt_0  adj_R2  heldout_MAE  MAE_lo  MAE_hi  MAE_minus_Neff_L_model  dMAE_lo  dMAE_hi
+                  intercept only                intercept -0.0132 -0.0269  0.0007          0.0325  0.0000       0.0775  0.0677  0.0878                 -0.0002  -0.0036   0.0031
+                      viral only                intercept -0.0267 -0.0394 -0.0130          0.0000  0.0888       0.0755  0.0665  0.0852                 -0.0023  -0.0072   0.0029
+                      viral only                    viral  0.0940  0.0448  0.1489          1.0000  0.0888       0.0755  0.0665  0.0852                 -0.0023  -0.0072   0.0029
+              log10 MSA_num_seqs                intercept  0.0712  0.0004  0.1449          0.9770  0.0157       0.0779  0.0680  0.0883                  0.0002  -0.0017   0.0021
+              log10 MSA_num_seqs       log10 MSA_num_seqs -0.0186 -0.0345 -0.0035          0.0110  0.0157       0.0779  0.0680  0.0883                  0.0002  -0.0017   0.0021
+      log10 MSA_num_seqs + viral                intercept  0.0562 -0.0188  0.1339          0.9340  0.1043       0.0760  0.0672  0.0859                 -0.0017  -0.0059   0.0025
+      log10 MSA_num_seqs + viral       log10 MSA_num_seqs -0.0183 -0.0346 -0.0026          0.0125  0.1043       0.0760  0.0672  0.0859                 -0.0017  -0.0059   0.0025
+      log10 MSA_num_seqs + viral                    viral  0.0936  0.0431  0.1502          1.0000  0.1043       0.0760  0.0672  0.0859                 -0.0017  -0.0059   0.0025
+                 log10 MSA_N_eff                intercept  0.0663  0.0122  0.1288          0.9910  0.0304       0.0784  0.0685  0.0887                  0.0007  -0.0006   0.0020
+                 log10 MSA_N_eff          log10 MSA_N_eff -0.0219 -0.0381 -0.0078          0.0005  0.0304       0.0784  0.0685  0.0887                  0.0007  -0.0006   0.0020
+         log10 MSA_N_eff + viral                intercept  0.0588  0.0061  0.1155          0.9850  0.1255       0.0768  0.0678  0.0866                 -0.0010  -0.0051   0.0030
+         log10 MSA_N_eff + viral          log10 MSA_N_eff -0.0236 -0.0391 -0.0093          0.0000  0.1255       0.0768  0.0678  0.0866                 -0.0010  -0.0051   0.0030
+         log10 MSA_N_eff + viral                    viral  0.0970  0.0480  0.1500          1.0000  0.1255       0.0768  0.0678  0.0866                 -0.0010  -0.0051   0.0030
+                log10 MSA_Neff_L                intercept  0.0147 -0.0067  0.0393          0.9005  0.0450       0.0777  0.0679  0.0879                  0.0000   0.0000   0.0000
+                log10 MSA_Neff_L         log10 MSA_Neff_L -0.0211 -0.0346 -0.0102          0.0000  0.0450       0.0777  0.0679  0.0879                  0.0000   0.0000   0.0000
+        log10 MSA_Neff_L + viral                intercept  0.0003 -0.0193  0.0213          0.4995  0.1299       0.0759  0.0671  0.0858                 -0.0018  -0.0057   0.0019
+        log10 MSA_Neff_L + viral         log10 MSA_Neff_L -0.0201 -0.0326 -0.0090          0.0000  0.1299       0.0759  0.0671  0.0858                 -0.0018  -0.0057   0.0019
+        log10 MSA_Neff_L + viral                    viral  0.0918  0.0450  0.1445          1.0000  0.1299       0.0759  0.0671  0.0858                 -0.0018  -0.0057   0.0019
+        log10 (num_seqs / N_eff)                intercept -0.0446 -0.0911 -0.0031          0.0150  0.0132       0.0788  0.0687  0.0892                  0.0011  -0.0020   0.0043
+        log10 (num_seqs / N_eff) log10 (num_seqs / N_eff)  0.0351 -0.0121  0.0890          0.9130  0.0132       0.0788  0.0687  0.0892                  0.0011  -0.0020   0.0043
+log10 (num_seqs / N_eff) + viral                intercept -0.0687 -0.1103 -0.0247          0.0000  0.1146       0.0783  0.0693  0.0881                  0.0006  -0.0041   0.0053
+log10 (num_seqs / N_eff) + viral log10 (num_seqs / N_eff)  0.0459  0.0010  0.0900          0.9785  0.1146       0.0783  0.0693  0.0881                  0.0006  -0.0041   0.0053
+log10 (num_seqs / N_eff) + viral                    viral  0.1007  0.0511  0.1474          1.0000  0.1146       0.0783  0.0693  0.0881                  0.0006  -0.0041   0.0053
+coarse_selection_type  Activity  Binding  Expression  OrganismalFitness  Stability  All
+taxon                                                                                  
+Eukaryote                    11        2           2                  8         17   40
+Human                        20        8          15                 30         23   96
+Prokaryote                   10        1           0                 18         20   49
+Virus                         2        1           1                 21          6   31
+All                          43       12          18                 77         66  216
+                                                                             model             term    coef      lo      hi  boot_frac_gt_0  adj_R2  heldout_MAE  MAE_lo  MAE_hi
+                log10 Neff_L + viral + selection dummies (ref = OrganismalFitness)        intercept  0.0043 -0.0208  0.0313          0.6225  0.1153       0.0787  0.0695  0.0887
+                log10 Neff_L + viral + selection dummies (ref = OrganismalFitness) log10 MSA_Neff_L -0.0197 -0.0346 -0.0065          0.0010  0.1153       0.0787  0.0695  0.0887
+                log10 Neff_L + viral + selection dummies (ref = OrganismalFitness)            viral  0.0895  0.0425  0.1413          1.0000  0.1153       0.0787  0.0695  0.0887
+                log10 Neff_L + viral + selection dummies (ref = OrganismalFitness)    sel: Activity -0.0057 -0.0433  0.0289          0.3795  0.1153       0.0787  0.0695  0.0887
+                log10 Neff_L + viral + selection dummies (ref = OrganismalFitness)     sel: Binding -0.0196 -0.0816  0.0388          0.2410  0.1153       0.0787  0.0695  0.0887
+                log10 Neff_L + viral + selection dummies (ref = OrganismalFitness)  sel: Expression  0.0007 -0.0439  0.0455          0.5035  0.1153       0.0787  0.0695  0.0887
+                log10 Neff_L + viral + selection dummies (ref = OrganismalFitness)   sel: Stability -0.0071 -0.0463  0.0354          0.3805  0.1153       0.0787  0.0695  0.0887
+log10 Neff_L + viral + selection dummies + log10 seq_len (ref = OrganismalFitness)        intercept  0.0806 -0.0525  0.2188          0.8955  0.1156       0.0787  0.0695  0.0885
+log10 Neff_L + viral + selection dummies + log10 seq_len (ref = OrganismalFitness) log10 MSA_Neff_L -0.0237 -0.0406 -0.0076          0.0010  0.1156       0.0787  0.0695  0.0885
+log10 Neff_L + viral + selection dummies + log10 seq_len (ref = OrganismalFitness)            viral  0.0950  0.0449  0.1529          1.0000  0.1156       0.0787  0.0695  0.0885
+log10 Neff_L + viral + selection dummies + log10 seq_len (ref = OrganismalFitness)    sel: Activity -0.0067 -0.0455  0.0278          0.3540  0.1156       0.0787  0.0695  0.0885
+log10 Neff_L + viral + selection dummies + log10 seq_len (ref = OrganismalFitness)     sel: Binding -0.0197 -0.0817  0.0385          0.2405  0.1156       0.0787  0.0695  0.0885
+log10 Neff_L + viral + selection dummies + log10 seq_len (ref = OrganismalFitness)  sel: Expression -0.0002 -0.0445  0.0435          0.4795  0.1156       0.0787  0.0695  0.0885
+log10 Neff_L + viral + selection dummies + log10 seq_len (ref = OrganismalFitness)   sel: Stability -0.0255 -0.0739  0.0239          0.1550  0.1156       0.0787  0.0695  0.0885
+log10 Neff_L + viral + selection dummies + log10 seq_len (ref = OrganismalFitness)    log10 seq_len -0.0281 -0.0763  0.0203          0.1110  0.1156       0.0787  0.0695  0.0885
+   selection_type  n_assays  n_viral  mean_g      lo      hi  mean_g_viral  mean_g_nonviral  viral_lo  viral_hi  nonviral_lo  nonviral_hi
+         Activity        43        2 -0.0198 -0.0454  0.0060        0.0135          -0.0214   -0.0407    0.0676      -0.0477       0.0066
+          Binding        12        1 -0.0182 -0.0753  0.0368        0.0564          -0.0250       NaN       NaN      -0.0826       0.0343
+       Expression        18        1 -0.0099 -0.0498  0.0306        0.0605          -0.0140       NaN       NaN      -0.0535       0.0275
+OrganismalFitness        77       21  0.0099 -0.0172  0.0390        0.1088          -0.0273    0.0495    0.1704      -0.0529      -0.0039
+        Stability        66        6 -0.0357 -0.0578 -0.0127       -0.0570          -0.0336   -0.0999   -0.0046      -0.0573      -0.0076
+          variable  n  pearson_r      lo      hi  spearman_rho    s_lo    s_hi
+  log10 MSA_Neff_L 31    -0.3885 -0.6509 -0.0672       -0.4210 -0.7060 -0.0576
+     log10 seq_len 31     0.3229  0.0672  0.6320        0.4331  0.0899  0.6996
+log10 MSA_num_seqs 31     0.2742 -0.1596  0.5930        0.1847 -0.2078  0.5637
+n                                31.0000
+mean_g                            0.0673
+lo                                0.0219
+hi                                0.1148
+median_g                          0.0564
+median_lo                         0.0208
+median_hi                         0.0825
+n_g_gt_0                         21.0000
+mean_g_drop_top3                  0.0315
+mean_g_drop_top5                  0.0193
+share_of_total_gain_from_top3     0.5769
+drop_top3_lo                     -0.0043
+drop_top3_hi                      0.0795
+drop_top5_lo                     -0.0156
+drop_top5_hi                      0.0609
+mean_g_nonviral                  -0.0267
+                            DMS_id  g_15B_minus_650M  rho_650M  rho_15B  MSA_Neff_L  MSA_num_seqs  seq_len    selection_type  progen2_gain_xlarge_minus_base
+             R1AB_SARS2_Flynn_2022             0.473     0.105    0.577        1.14        182169      306 OrganismalFitness                           0.021
+             NRAM_I33A0_Jiang_2016             0.414     0.161    0.575       15.93         47174      453 OrganismalFitness                           0.027
+                  PA_I34A1_Wu_2015             0.318     0.038    0.356        1.75         26750      716 OrganismalFitness                          -0.006
+       POLG_DEN26_Suphatrakul_2023             0.212     0.153    0.366        0.55         10676      900 OrganismalFitness                          -0.031
+                RDRP_I33A0_Li_2023             0.170     0.322    0.491        1.52         26589      757 OrganismalFitness                           0.071
+   A0A140D2T1_ZIKV_Sourisseau_2019             0.162     0.213    0.375        1.63         16501     3423 OrganismalFitness                          -0.036
+          Q2N0S5_9HIV1_Haddox_2018             0.123     0.044    0.168       42.86         75014      860 OrganismalFitness                          -0.039
+             A4D664_9INFA_Soh_2019             0.121     0.149    0.270        1.70         26683      759 OrganismalFitness                           0.045
+             ENV_HV1BR_Haddox_2016             0.114     0.046    0.160       43.39         74844      861 OrganismalFitness                           0.003
+      A0A192B1T2_9HIV1_Haddox_2018             0.084     0.080    0.164       42.81         74854      852 OrganismalFitness                           0.022
+       ENV_HV1B9_DuenasDecamp_2016             0.083     0.012    0.095       47.92         87271      853 OrganismalFitness                          -0.027
+              NCAP_I34A1_Doud_2015             0.080     0.028    0.107        2.15         15390      498 OrganismalFitness                           0.244
+            I6TAH8_I68A0_Doud_2015             0.073     0.020    0.094        2.15         15390      498 OrganismalFitness                           0.205
+ RPC1_LAMBD_Li_2019_low-expression             0.068     0.523    0.591      121.45        100755      237          Activity                           0.241
+ SPIKE_SARS2_Starr_2020_expression             0.061     0.012    0.072        1.06         36931     1273        Expression                           0.006
+    SPIKE_SARS2_Starr_2020_binding             0.056    -0.018    0.038        1.06         36931     1273           Binding                           0.004
+    RCRO_LAMBD_Tsuboyama_2023_1ORC             0.043     0.596    0.639      803.73        392895       63         Stability                           0.580
+          REV_HV1H2_Fernandes_2016             0.033     0.240    0.274      104.82         15839      116 OrganismalFitness                           0.094
+      POLG_CXB3N_Mattenberger_2021             0.032     0.395    0.426        1.79          7909     2185 OrganismalFitness                           0.009
+          TAT_HV1BR_Fernandes_2016             0.026     0.017    0.044      115.56         12155       86 OrganismalFitness                           0.087
+          A0A2Z5U3Z0_9INFA_Wu_2014             0.021     0.464    0.485       16.01         57581      565 OrganismalFitness                          -0.007
+    VG08_BPP22_Tsuboyama_2023_2GP8            -0.002     0.655    0.653     1177.87        102464       40         Stability                           0.105
+        A0A2Z5U3Z0_9INFA_Doud_2016            -0.006     0.507    0.501       16.01         57581      565 OrganismalFitness                          -0.009
+                POLG_HCVJF_Qi_2014            -0.038     0.116    0.078       41.97         16556     3033 OrganismalFitness                           0.197
+RPC1_LAMBD_Li_2019_high-expression            -0.041     0.549    0.509      121.45        100755      237          Activity                           0.144
+             C6KNH7_9INFA_Lee_2018            -0.057     0.483    0.426       16.00         57453      566 OrganismalFitness                          -0.058
+     POLG_PESV_Tsuboyama_2023_2MXD            -0.076     0.160    0.084      262.74         20190       53         Stability                           0.162
+    RPC1_BP434_Tsuboyama_2023_1R69            -0.078     0.708    0.630     9091.45        820224       61         Stability                          -0.057
+     HCP_LAMBD_Tsuboyama_2023_2L6Q            -0.109     0.686    0.577       30.76          2128       55         Stability                           0.305
+     VRPI_BPT7_Tsuboyama_2023_2WNM            -0.120     0.587    0.468       81.19          6266       56         Stability                           0.159
+            CAPSD_AAV2S_Sinai_2021            -0.152     0.277    0.124        0.26           604      735 OrganismalFitness                           0.133
+                                        model                     term    coef      lo      hi  boot_frac_gt_0  adj_R2  heldout_MAE  MAE_lo  MAE_hi
+      log10 MSA_num_seqs + 4 taxon intercepts       log10 MSA_num_seqs -0.0178 -0.0344 -0.0016          0.0165  0.0981       0.0768  0.0679  0.0869
+      log10 MSA_num_seqs + 4 taxon intercepts             taxon: Human  0.0531 -0.0257  0.1318          0.9095  0.0981       0.0768  0.0679  0.0869
+      log10 MSA_num_seqs + 4 taxon intercepts         taxon: Eukaryote  0.0638 -0.0077  0.1410          0.9590  0.0981       0.0768  0.0679  0.0869
+      log10 MSA_num_seqs + 4 taxon intercepts        taxon: Prokaryote  0.0480 -0.0334  0.1276          0.8910  0.0981       0.0768  0.0679  0.0869
+      log10 MSA_num_seqs + 4 taxon intercepts             taxon: Virus  0.1477  0.0607  0.2420          1.0000  0.0981       0.0768  0.0679  0.0869
+         log10 MSA_N_eff + 4 taxon intercepts          log10 MSA_N_eff -0.0238 -0.0395 -0.0095          0.0000  0.1189       0.0773  0.0682  0.0871
+         log10 MSA_N_eff + 4 taxon intercepts             taxon: Human  0.0557  0.0008  0.1141          0.9770  0.1189       0.0773  0.0682  0.0871
+         log10 MSA_N_eff + 4 taxon intercepts         taxon: Eukaryote  0.0678  0.0143  0.1276          0.9930  0.1189       0.0773  0.0682  0.0871
+         log10 MSA_N_eff + 4 taxon intercepts        taxon: Prokaryote  0.0593 -0.0008  0.1253          0.9720  0.1189       0.0773  0.0682  0.0871
+         log10 MSA_N_eff + 4 taxon intercepts             taxon: Virus  0.1563  0.0776  0.2402          1.0000  0.1189       0.0773  0.0682  0.0871
+        log10 MSA_Neff_L + 4 taxon intercepts         log10 MSA_Neff_L -0.0209 -0.0333 -0.0094          0.0000  0.1246       0.0762  0.0670  0.0859
+        log10 MSA_Neff_L + 4 taxon intercepts             taxon: Human -0.0042 -0.0277  0.0200          0.3555  0.1246       0.0762  0.0670  0.0859
+        log10 MSA_Neff_L + 4 taxon intercepts         taxon: Eukaryote  0.0117 -0.0163  0.0418          0.7865  0.1246       0.0762  0.0670  0.0859
+        log10 MSA_Neff_L + 4 taxon intercepts        taxon: Prokaryote  0.0035 -0.0306  0.0374          0.5980  0.1246       0.0762  0.0670  0.0859
+        log10 MSA_Neff_L + 4 taxon intercepts             taxon: Virus  0.0930  0.0416  0.1475          1.0000  0.1246       0.0762  0.0670  0.0859
+log10 (num_seqs / N_eff) + 4 taxon intercepts log10 (num_seqs / N_eff)  0.0464  0.0001  0.0926          0.9750  0.1081       0.0788  0.0699  0.0886
+log10 (num_seqs / N_eff) + 4 taxon intercepts             taxon: Human -0.0729 -0.1219 -0.0237          0.0015  0.1081       0.0788  0.0699  0.0886
+log10 (num_seqs / N_eff) + 4 taxon intercepts         taxon: Eukaryote -0.0603 -0.1073 -0.0127          0.0040  0.1081       0.0788  0.0699  0.0886
+log10 (num_seqs / N_eff) + 4 taxon intercepts        taxon: Prokaryote -0.0691 -0.1132 -0.0240          0.0000  0.1081       0.0788  0.0699  0.0886
+log10 (num_seqs / N_eff) + 4 taxon intercepts             taxon: Virus  0.0316 -0.0133  0.0814          0.9105  0.1081       0.0788  0.0699  0.0886
+          depth_variable               contrast    diff      lo     hi  boot_frac_gt_0
+      log10 MSA_num_seqs      Eukaryote - Human  0.0108 -0.0214 0.0428          0.7605
+      log10 MSA_num_seqs     Prokaryote - Human -0.0051 -0.0379 0.0260          0.4030
+      log10 MSA_num_seqs          Virus - Human  0.0946  0.0426 0.1514          1.0000
+      log10 MSA_num_seqs Prokaryote - Eukaryote -0.0158 -0.0553 0.0224          0.2015
+      log10 MSA_num_seqs      Virus - Eukaryote  0.0839  0.0291 0.1428          1.0000
+      log10 MSA_num_seqs     Virus - Prokaryote  0.0997  0.0435 0.1614          1.0000
+         log10 MSA_N_eff      Eukaryote - Human  0.0121 -0.0206 0.0434          0.7855
+         log10 MSA_N_eff     Prokaryote - Human  0.0036 -0.0290 0.0349          0.6165
+         log10 MSA_N_eff          Virus - Human  0.1006  0.0498 0.1546          1.0000
+         log10 MSA_N_eff Prokaryote - Eukaryote -0.0086 -0.0474 0.0308          0.3365
+         log10 MSA_N_eff      Virus - Eukaryote  0.0885  0.0337 0.1450          1.0000
+         log10 MSA_N_eff     Virus - Prokaryote  0.0970  0.0440 0.1538          1.0000
+        log10 MSA_Neff_L      Eukaryote - Human  0.0159 -0.0171 0.0471          0.8570
+        log10 MSA_Neff_L     Prokaryote - Human  0.0078 -0.0266 0.0400          0.6915
+        log10 MSA_Neff_L          Virus - Human  0.0972  0.0478 0.1512          1.0000
+        log10 MSA_Neff_L Prokaryote - Eukaryote -0.0082 -0.0469 0.0307          0.3360
+        log10 MSA_Neff_L      Virus - Eukaryote  0.0813  0.0290 0.1362          1.0000
+        log10 MSA_Neff_L     Virus - Prokaryote  0.0894  0.0379 0.1452          1.0000
+log10 (num_seqs / N_eff)      Eukaryote - Human  0.0126 -0.0226 0.0477          0.7715
+log10 (num_seqs / N_eff)     Prokaryote - Human  0.0038 -0.0315 0.0375          0.5880
+log10 (num_seqs / N_eff)          Virus - Human  0.1045  0.0502 0.1550          1.0000
+log10 (num_seqs / N_eff) Prokaryote - Eukaryote -0.0088 -0.0494 0.0297          0.3215
+log10 (num_seqs / N_eff)      Virus - Eukaryote  0.0919  0.0376 0.1445          1.0000
+log10 (num_seqs / N_eff)     Virus - Prokaryote  0.1007  0.0486 0.1539          1.0000
+     taxon  n  mean_g      lo      hi
+     Human 96 -0.0263 -0.0461 -0.0074
+ Eukaryote 40 -0.0160 -0.0427  0.0096
+Prokaryote 49 -0.0362 -0.0645 -0.0111
+     Virus 31  0.0673  0.0203  0.1198
+                                         0                      1                                            2
+gain                       ESM2 15B - 650M  ProGen2 xlarge - base  corr(ESM2 gain, ProGen2 gain) across assays
+mean_viral                          0.0673                 0.0836                                          NaN
+v_lo                                0.0203                 0.0389                                          NaN
+v_hi                                0.1198                 0.1347                                          NaN
+mean_nonviral                      -0.0267                 0.0049                                          NaN
+nv_lo                              -0.0394                -0.0133                                          NaN
+nv_hi                               -0.013                 0.0254                                          NaN
+diff_viral_minus_nonviral            0.094                 0.0788                                          NaN
+d_lo                                0.0448                 0.0295                                          NaN
+d_hi                                0.1489                 0.1343                                          NaN
+corr_with_log10_Neff_L             -0.2224                 0.0863                                       0.0716
+c_lo                                -0.339                -0.0637                                      -0.0663
+c_hi                               -0.1111                 0.2434                                       0.2104
+viral_coef_given_depth              0.0918                 0.0801                                          NaN
+vc_lo                                0.045                 0.0299                                          NaN
+vc_hi                               0.1445                 0.1345                                          NaN
+done

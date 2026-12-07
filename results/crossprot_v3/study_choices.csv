@@ -1,0 +1,22 @@
+split,method,lg,lt,inner,cfg,stage,fixed
+study_fold0,A1,10.0,inf,0.5589783799423452,,,
+study_fold0,A2,3.1622776601683795,inf,0.561223787911748,,,
+study_fold0,A3,,,0.5629173734932122,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",200.0,False
+study_fold1,A1,31.622776601683793,inf,0.5937827306029824,,,
+study_fold1,A2,10.0,10.0,0.6097257072715244,,,
+study_fold1,A3,,,0.6011155459251849,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",100.0,False
+study_fold2,A1,31.622776601683793,inf,0.5821545222756722,,,
+study_fold2,A2,31.622776601683793,100.0,0.5917782427752912,,,
+study_fold2,A3,,,0.5860865346966385,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",50.0,False
+study_fold3,A1,31.622776601683793,inf,0.5960350954324626,,,
+study_fold3,A2,10.0,10.0,0.6142337779152255,,,
+study_fold3,A3,,,0.6031284784488723,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",50.0,False
+study_fold4,A1,31.622776601683793,inf,0.5886141443696987,,,
+study_fold4,A2,10.0,10.0,0.5977285347519493,,,
+study_fold4,A3,,,0.5929381335953654,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",50.0,False
+train_without_Tsuboyama (= study_fold0),A1,10.0,inf,0.5589783799423452,,,
+train_without_Tsuboyama (= study_fold0),A2,3.1622776601683795,inf,0.561223787911748,,,
+train_without_Tsuboyama (= study_fold0),A3,,,0.5629173734932122,"{'max_leaf_nodes': 15, 'min_samples_leaf': 200}",200.0,False
+train_only_Tsuboyama,A1,3.1622776601683795,inf,0.7468821283274817,,,
+train_only_Tsuboyama,A2,10.0,10.0,0.7477571308295733,,,
+train_only_Tsuboyama,A3,,,0.7909330592489117,"{'max_leaf_nodes': 63, 'min_samples_leaf': 1000}",200.0,False

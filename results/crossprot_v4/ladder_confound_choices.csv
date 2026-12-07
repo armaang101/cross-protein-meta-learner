@@ -1,0 +1,21 @@
+split,method,lg,lt,inner
+uniprot_fold0,A2|c (as before),10.0,10.0,0.5506443664446169
+uniprot_fold0,A2|c + VenusREM only,10.0,10.0,0.5767699933793636
+uniprot_fold0,A2|d minus VenusREM,31.622776601683793,10.0,0.6058765190042461
+uniprot_fold0,A2|e minus VenusREM,31.622776601683793,10.0,0.6066375451060272
+uniprot_fold1,A2|c (as before),31.622776601683793,10.0,0.5494289491896871
+uniprot_fold1,A2|c + VenusREM only,10.0,10.0,0.5783787284541779
+uniprot_fold1,A2|d minus VenusREM,10.0,10.0,0.6099644748149111
+uniprot_fold1,A2|e minus VenusREM,10.0,10.0,0.611309843223357
+uniprot_fold2,A2|c (as before),10.0,10.0,0.560456980356321
+uniprot_fold2,A2|c + VenusREM only,10.0,10.0,0.5845438993253902
+uniprot_fold2,A2|d minus VenusREM,10.0,10.0,0.6147776902388986
+uniprot_fold2,A2|e minus VenusREM,10.0,10.0,0.6166837050994942
+uniprot_fold3,A2|c (as before),10.0,10.0,0.5580766285119062
+uniprot_fold3,A2|c + VenusREM only,10.0,10.0,0.583777468147839
+uniprot_fold3,A2|d minus VenusREM,10.0,10.0,0.6133617783552905
+uniprot_fold3,A2|e minus VenusREM,10.0,10.0,0.6143263975970862
+uniprot_fold4,A2|c (as before),31.622776601683793,10.0,0.5579565126379655
+uniprot_fold4,A2|c + VenusREM only,10.0,10.0,0.5847562396311242
+uniprot_fold4,A2|d minus VenusREM,31.622776601683793,10.0,0.6117928132457521
+uniprot_fold4,A2|e minus VenusREM,31.622776601683793,10.0,0.6129176439665063

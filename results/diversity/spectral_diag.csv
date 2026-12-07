@@ -1,0 +1,7 @@
+quantity,median_over_assays,ci,mean_over_assays
+"cos(beta_B2, w0) signed",0.3032707487952175,"[0.2878, 0.3262]",0.3055440578907079
+"|cos(beta_B2, v1)|",0.2998663406644441,"[0.2827, 0.3203]",0.30271641758298945
+"|cos(w0, v1)|",0.989198992201542,"[0.9881, 0.9903]",0.9843571214521855
+deflated ridge (top eigen-direction of labeled Z removed): mean Spearman,,"0.3420 [0.3221, 0.3627]",0.34196204830360016
+deflated: fraction of B2's gain over B0 retained,,"-2.1239 [-2.5819, -1.7017]",-2.12386106488123
+deflated minus B2,,"-0.2818 [-0.3002, -0.2642]",-0.28176068370072266

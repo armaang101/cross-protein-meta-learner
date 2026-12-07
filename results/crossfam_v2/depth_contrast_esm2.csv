@@ -1,0 +1,6 @@
+item,n_assays,n_proteins,estimate,ci_lo,ci_hi,est_ci,label
+Q1 mean d (15B - 650M),55,48,0.03352727272727271,0.0014635375494071049,0.0683556289308176,"+0.0335 [+0.0015, +0.0684]",EXPLORATORY: contrast chosen after seeing the argmax table
+Q2 mean d (15B - 650M),53,41,-0.012867924528301896,-0.04402386489479515,0.021420557692307676,"-0.0129 [-0.0440, +0.0214]",EXPLORATORY: contrast chosen after seeing the argmax table
+Q3 mean d (15B - 650M),55,51,-0.024327272727272743,-0.0452655362144858,-0.003282075471698131,"-0.0243 [-0.0453, -0.0033]",EXPLORATORY: contrast chosen after seeing the argmax table
+Q4 mean d (15B - 650M),53,47,-0.05039622641509434,-0.08820010204081632,-0.01591149749373435,"-0.0504 [-0.0882, -0.0159]",EXPLORATORY: contrast chosen after seeing the argmax table
+OLS slope of d on z (per 1 SD log10 Neff_L),216,186,-0.02407675722920766,-0.040277577223231026,-0.008898847706073833,"-0.0241 [-0.0403, -0.0089]",EXPLORATORY: contrast chosen after seeing the argmax table

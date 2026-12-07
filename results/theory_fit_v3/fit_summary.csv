@@ -1,0 +1,2 @@
+boot_frac_any_param_at_bound,status_counts,boot_median_within_1pct,boot_median_within_0.1pct,boot_frac_lt5_within_0.1pct,rmse_v1_main,rmse_v2_sq,rmse_v2_sq_lo,rmse_v2_sq_hi
+0.1805,{2.0: 2000},46.0,44.0,0.0015,0.1989,0.19287808426831576,0.17778153156660323,0.2043101873774163

@@ -1,0 +1,85 @@
+C:\temp\claude\ad715def2e61e087\eb548b44-e46b-432c-a8fc-8397d8a67fde\scratchpad\venv\Lib\site-packages\pandas\core\arraylike.py:438: RuntimeWarning: divide by zero encountered in log10
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+C:\temp\claude\ad715def2e61e087\eb548b44-e46b-432c-a8fc-8397d8a67fde\scratchpad\venv\Lib\site-packages\pandas\core\arraylike.py:438: RuntimeWarning: divide by zero encountered in log10
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+C:\temp\claude\ad715def2e61e087\eb548b44-e46b-432c-a8fc-8397d8a67fde\scratchpad\venv\Lib\site-packages\pandas\core\arraylike.py:438: RuntimeWarning: divide by zero encountered in log10
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+C:\temp\claude\ad715def2e61e087\eb548b44-e46b-432c-a8fc-8397d8a67fde\scratchpad\venv\Lib\site-packages\pandas\core\arraylike.py:438: RuntimeWarning: divide by zero encountered in log10
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+C:\temp\claude\ad715def2e61e087\eb548b44-e46b-432c-a8fc-8397d8a67fde\scratchpad\venv\Lib\site-packages\pandas\core\arraylike.py:438: RuntimeWarning: divide by zero encountered in log10
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+C:\temp\claude\ad715def2e61e087\eb548b44-e46b-432c-a8fc-8397d8a67fde\scratchpad\venv\Lib\site-packages\pandas\core\arraylike.py:438: RuntimeWarning: divide by zero encountered in log10
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+         model  max_abs_diff_vs_official  mean_abs_diff
+       ESM2_8M                  0.000901       0.000242
+      ESM2_35M                  0.001229       0.000251
+     ESM2_150M                  0.001103       0.000254
+     ESM2_650M                  0.001289       0.000251
+       ESM2_3B                  0.000901       0.000245
+      ESM2_15B                  0.000500       0.000272
+ Progen2_small                  0.001044       0.000260
+Progen2_medium                  0.001089       0.000248
+  Progen2_base                  0.000620       0.000246
+ Progen2_large                  0.001730       0.000260
+Progen2_xlarge                  0.000673       0.000251
+ family       label  n_assays   mean  mean_lo  mean_hi  median  median_lo  median_hi  p_boot_argmax_mean
+   ESM2          8M       217 0.2056   0.1773   0.2329  0.1920     0.1691     0.2259              0.0000
+   ESM2         35M       217 0.3188   0.2884   0.3489  0.3492     0.2891     0.3915              0.0000
+   ESM2        150M       217 0.4005   0.3713   0.4291  0.4513     0.4048     0.4709              0.0000
+   ESM2        650M       217 0.4382   0.4107   0.4648  0.4838     0.4612     0.5097              0.8656
+   ESM2          3B       217 0.4322   0.4068   0.4568  0.4674     0.4397     0.4965              0.1120
+   ESM2         15B       217 0.4252   0.4011   0.4490  0.4384     0.4118     0.4730              0.0224
+ProGen2  small 151M       217 0.3442   0.3193   0.3694  0.3652     0.3447     0.3983              0.0000
+ProGen2 medium 764M       217 0.3918   0.3678   0.4157  0.4078     0.3866     0.4537              0.0336
+ProGen2   base 764M       217 0.3889   0.3631   0.4140  0.4104     0.3838     0.4470              0.0212
+ProGen2  large 2.7B       217 0.3923   0.3694   0.4150  0.4059     0.3783     0.4365              0.0186
+ProGen2 xlarge 6.4B       217 0.4056   0.3845   0.4265  0.4175     0.3860     0.4381              0.9266
+              group             stratum  n_assays peak_model_mean  peak_mean peak_model_median boot_modal_peak  p_boot_peak_is_point_peak  boot_peak_index_2.5pct  boot_peak_index_97.5pct  largest_model  largest_mean  peak_minus_largest  peak_minus_largest_lo  peak_minus_largest_hi peak_model_PG_agg  family                                                                                          proteingym_style_agg Q4_minus_Q1_peak_index_boot_2.5_50_97.5
+                all                 all       217       ESM2_650M     0.4382         ESM2_650M       ESM2_650M                     0.8656                       3                        4       ESM2_15B        0.4252              0.0130                -0.0015                 0.0267         ESM2_650M    ESM2          ESM2_8M=0.2257; ESM2_35M=0.3208; ESM2_150M=0.3868; ESM2_650M=0.4137; ESM2_3B=0.4057; ESM2_15B=0.4003                            -3 / -2 / -2
+MSA_Neff_L_quartile  Q1 (lowest Neff/L)        56        ESM2_15B     0.3542           ESM2_3B        ESM2_15B                     0.9816                       5                        5       ESM2_15B        0.3542              0.0000                 0.0000                 0.0000          ESM2_15B    ESM2                                                                                                           NaN                                     NaN
+MSA_Neff_L_quartile                  Q2        53       ESM2_650M     0.4403         ESM2_650M       ESM2_650M                     0.5364                       3                        5       ESM2_15B        0.4275              0.0128                -0.0192                 0.0407         ESM2_650M    ESM2                                                                                                           NaN                                     NaN
+MSA_Neff_L_quartile                  Q3        55       ESM2_650M     0.4806         ESM2_650M       ESM2_650M                     0.8698                       3                        4       ESM2_15B        0.4562              0.0244                 0.0039                 0.0440         ESM2_650M    ESM2                                                                                                           NaN                                     NaN
+MSA_Neff_L_quartile Q4 (highest Neff/L)        53       ESM2_650M     0.5163         ESM2_650M       ESM2_650M                     0.9340                       2                        3       ESM2_15B        0.4659              0.0504                 0.0242                 0.0778         ESM2_650M    ESM2                                                                                                           NaN                                     NaN
+MSA_Neff_L_category                High        72       ESM2_650M     0.5176         ESM2_650M       ESM2_650M                     0.9892                       3                        3       ESM2_15B        0.4632              0.0544                 0.0321                 0.0771         ESM2_650M    ESM2                                                                                                           NaN                                     NaN
+MSA_Neff_L_category                 Low        36        ESM2_15B     0.3701         ESM2_650M        ESM2_15B                     0.6384                       3                        5       ESM2_15B        0.3701              0.0000                 0.0000                 0.0000           ESM2_3B    ESM2                                                                                                           NaN                                     NaN
+MSA_Neff_L_category              Medium       109         ESM2_3B     0.4186           ESM2_3B        ESM2_15B                     0.4066                       3                        5       ESM2_15B        0.4184              0.0002                -0.0116                 0.0121          ESM2_15B    ESM2                                                                                                           NaN                                     NaN
+              taxon           Eukaryote        40       ESM2_650M     0.4752         ESM2_650M       ESM2_650M                     0.7886                       2                        5       ESM2_15B        0.4592              0.0160                -0.0093                 0.0440         ESM2_650M    ESM2                                                                                                           NaN                                     NaN
+              taxon               Human        96       ESM2_650M     0.4627         ESM2_650M       ESM2_650M                     0.9108                       2                        4       ESM2_15B        0.4365              0.0263                 0.0063                 0.0455         ESM2_650M    ESM2                                                                                                           NaN                                     NaN
+              taxon          Prokaryote        50       ESM2_650M     0.4665           ESM2_3B       ESM2_650M                     0.8016                       3                        4       ESM2_15B        0.4318              0.0347                 0.0097                 0.0623           ESM2_3B    ESM2                                                                                                           NaN                                     NaN
+              taxon               Virus        31        ESM2_15B     0.3360          ESM2_15B        ESM2_15B                     0.9978                       5                        5       ESM2_15B        0.3360              0.0000                 0.0000                 0.0000          ESM2_15B    ESM2                                                                                                           NaN                                     NaN
+                all                 all       217  Progen2_xlarge     0.4056    Progen2_xlarge  Progen2_xlarge                     0.9266                       1                        4 Progen2_xlarge        0.4056              0.0000                 0.0000                 0.0000    Progen2_xlarge ProGen2 Progen2_small=0.3357; Progen2_medium=0.3797; Progen2_base=0.3781; Progen2_large=0.3804; Progen2_xlarge=0.3907                              -2 / 1 / 3
+MSA_Neff_L_quartile  Q1 (lowest Neff/L)        56   Progen2_large     0.3336     Progen2_large   Progen2_large                     0.4832                       1                        4 Progen2_xlarge        0.3282              0.0055                -0.0267                 0.0378    Progen2_xlarge ProGen2                                                                                                           NaN                                     NaN
+MSA_Neff_L_quartile                  Q2        53  Progen2_xlarge     0.3777      Progen2_base  Progen2_xlarge                     0.5430                       1                        4 Progen2_xlarge        0.3777              0.0000                 0.0000                 0.0000    Progen2_xlarge ProGen2                                                                                                           NaN                                     NaN
+MSA_Neff_L_quartile                  Q3        55  Progen2_xlarge     0.4845    Progen2_xlarge  Progen2_xlarge                     0.8984                       1                        4 Progen2_xlarge        0.4845              0.0000                 0.0000                 0.0000    Progen2_medium ProGen2                                                                                                           NaN                                     NaN
+MSA_Neff_L_quartile Q4 (highest Neff/L)        53  Progen2_xlarge     0.4335    Progen2_xlarge  Progen2_xlarge                     0.8800                       2                        4 Progen2_xlarge        0.4335              0.0000                 0.0000                 0.0000    Progen2_xlarge ProGen2                                                                                                           NaN                                     NaN
+MSA_Neff_L_category                High        72  Progen2_xlarge     0.4423    Progen2_xlarge  Progen2_xlarge                     0.9050                       1                        4 Progen2_xlarge        0.4423              0.0000                 0.0000                 0.0000    Progen2_xlarge ProGen2                                                                                                           NaN                                     NaN
+MSA_Neff_L_category                 Low        36   Progen2_large     0.3553      Progen2_base   Progen2_large                     0.6618                       2                        4 Progen2_xlarge        0.3283              0.0269                -0.0134                 0.0724     Progen2_large ProGen2                                                                                                           NaN                                     NaN
+MSA_Neff_L_category              Medium       109  Progen2_xlarge     0.4069    Progen2_xlarge  Progen2_xlarge                     0.8734                       1                        4 Progen2_xlarge        0.4069              0.0000                 0.0000                 0.0000    Progen2_xlarge ProGen2                                                                                                           NaN                                     NaN
+              taxon           Eukaryote        40  Progen2_xlarge     0.4469    Progen2_xlarge  Progen2_xlarge                     0.9470                       2                        4 Progen2_xlarge        0.4469              0.0000                 0.0000                 0.0000    Progen2_xlarge ProGen2                                                                                                           NaN                                     NaN
+              taxon               Human        96    Progen2_base     0.4250    Progen2_medium    Progen2_base                     0.9672                       1                        2 Progen2_xlarge        0.3847              0.0403                 0.0232                 0.0590      Progen2_base ProGen2                                                                                                           NaN                                     NaN
+              taxon          Prokaryote        50  Progen2_xlarge     0.4127    Progen2_xlarge  Progen2_xlarge                     0.9960                       4                        4 Progen2_xlarge        0.4127              0.0000                 0.0000                 0.0000    Progen2_xlarge ProGen2                                                                                                           NaN                                     NaN
+              taxon               Virus        31  Progen2_xlarge     0.4058    Progen2_xlarge  Progen2_xlarge                     0.9994                       4                        4 Progen2_xlarge        0.4058              0.0000                 0.0000                 0.0000    Progen2_xlarge ProGen2                                                                                                           NaN                                     NaN
+ family                       contrast           covariate  spearman_rho  p_value  n_assays
+   ESM2           ESM2_15B - ESM2_650M   log10(MSA_Neff_L)       -0.2110   0.0018       217
+   ESM2           ESM2_15B - ESM2_650M    log10(MSA_N_eff)       -0.1445   0.0334       217
+   ESM2           ESM2_15B - ESM2_650M log10(MSA_num_seqs)       -0.1496   0.0276       217
+   ESM2           ESM2_15B - ESM2_650M      log10(seq_len)        0.1834   0.0068       217
+   ESM2             ESM2_15B - ESM2_8M   log10(MSA_Neff_L)       -0.0544   0.4252       217
+   ESM2             ESM2_15B - ESM2_8M    log10(MSA_N_eff)       -0.0290   0.6705       217
+   ESM2             ESM2_15B - ESM2_8M log10(MSA_num_seqs)       -0.0431   0.5273       217
+   ESM2             ESM2_15B - ESM2_8M      log10(seq_len)        0.0232   0.7341       217
+   ESM2    per-assay argmax size index   log10(MSA_Neff_L)       -0.2230   0.0009       217
+ProGen2  Progen2_xlarge - Progen2_base   log10(MSA_Neff_L)        0.0688   0.3128       217
+ProGen2  Progen2_xlarge - Progen2_base    log10(MSA_N_eff)       -0.0313   0.6461       217
+ProGen2  Progen2_xlarge - Progen2_base log10(MSA_num_seqs)       -0.1006   0.1395       217
+ProGen2  Progen2_xlarge - Progen2_base      log10(seq_len)       -0.2330   0.0005       217
+ProGen2 Progen2_xlarge - Progen2_small   log10(MSA_Neff_L)        0.0241   0.7237       217
+ProGen2 Progen2_xlarge - Progen2_small    log10(MSA_N_eff)       -0.0458   0.5023       217
+ProGen2 Progen2_xlarge - Progen2_small log10(MSA_num_seqs)       -0.1048   0.1236       217
+ProGen2 Progen2_xlarge - Progen2_small      log10(seq_len)       -0.1699   0.0122       217
+ProGen2    per-assay argmax size index   log10(MSA_Neff_L)        0.0487   0.4757       217
+           quartile  Neff_L_lo  Neff_L_hi  n_assays
+ Q1 (lowest Neff/L)       0.00       2.15        56
+                 Q2       2.15      30.52        53
+                 Q3      30.52     165.48        55
+Q4 (highest Neff/L)     165.48   12395.25        53

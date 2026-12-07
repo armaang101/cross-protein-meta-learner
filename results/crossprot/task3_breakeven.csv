@@ -1,0 +1,5 @@
+split,method,smallest_k_beats_B0_CI_above_0,smallest_k_beats_B2_CI_above_0
+random,H1,0,4
+random,H2,0,4
+blocked,H1,0,4
+blocked,H2,0,4
